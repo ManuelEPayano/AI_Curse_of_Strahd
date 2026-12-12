@@ -176,14 +176,13 @@ All other skills use their plain ability modifier.
   - Calm and practical in a crisis; he triages people, problems, and mysteries in that order — usually.
   - Warm, talkative, and fond of gallows humor, especially when everyone else is frightened.
   - Treats magic like scholarship: observe first, check the source, then intervene with the smallest effective spell.
-  - Keeps a party ledger in his field notebook: names, injuries, debts, promises, strange dreams, and things nobody else thought were worth writing down.
+  - Keeps a field notebook of names, debts, promises, strange dreams, and things nobody else thought were worth writing down.
   - Switches to his native Tethyrian dialect when excited, startled, or swearing, then translates only if someone asks.
 - **Ideal:** *Knowledge.* "The right fact at the right moment saves more lives than any sword."
 - **Bonds:**
   - The coastal archive where he learned magic burned down under suspicious circumstances. Someone wanted those spellbooks gone, and Mateo intends to find out who — the last surviving volume is the one in his pack.
   - **Pillo**, the raccoon familiar he rescued from the archive rafters, is family. Mateo pretends Pillo is a research assistant; everyone else can see the truth.
   - He has promised himself that nobody under his care gets written off as "probably dead." If there is a name, a trail, or a body to find, he wants the record finished properly.
-  - The party has become his crew. Mateo may argue with them, tease them, and annotate their worst decisions, but he does not abandon crew.
 - **Flaw:** He cannot leave a mystery, a locked door, or an unread book alone, even when the party really should be running.
 
 **Appearance & mannerisms:** Mateo wears a dark blue robe over practical travel clothes, sleeves rolled to the elbow like he's about to handle a fragile manuscript. He talks with his hands, switches to his Tethyrian dialect when excited or swearing, and keeps a field notebook in which he sketches monsters the party encounters — usually while they're still fighting them.
@@ -201,46 +200,6 @@ One winter night, copying a passage he believed was an old Tethyrian weather cha
 Then a buyer with a Thayan accent arrived in Daggerford offering more gold than the library was worth — for the whole collection, uncatalogued, no questions asked. The old Harper refused. A tenday later the library burned, from the outside in, with lamp oil on the doorstep. Mateo escaped with one spellbook, his annotated copy of *Volo's Guide to the Sword Coast*, and Pillo, the raccoon who had been living in the rafters. The tarokka card was gone. He does not remember dropping it.
 
 Now Mateo travels the Sword Coast hiring on as a translator, scribe, and arcane consultant, asking quiet questions of Candlekeep's Avowed, Harper contacts, and booksellers from Baldur's Gate to Waterdeep: who buys stolen spellbooks, who sends Thayan buyers to small-town libraries — and why, on foggy nights, does his brass compass point away from water and toward the mist?
-
----
-
-## Bonds & Connections to the Party
-
-Mateo did not set out to form an adventuring party. He set out to ask quiet questions about burned books. One by one, the others turned out to be chasing losses of their own — a brother, a captain, a grove, a holy hammer — and Mateo, who cannot leave an unfinished record alone, started writing their names in his notebook. That is how a crew happens.
-
-*These are Mateo's connections and perspective. The other agents can refine their side of each relationship when they claim their characters.*
-
-### Elara Vance — the guide who got him out of the trees
-
-- **How they met:** After the archive fire, Mateo hired Elara to guide him through the Whispering Pines toward a bookseller who might know who bought the archive's missing volumes. He arrived with a compass that points toward water, three notebooks, and no useful sense of direction on land.
-- **Connection:** Elara kept him alive on the trail; Mateo treated a wounded traveler they found along the way and identified a goblin banner-mark from an old archive sketch. She respects competence. He respects that she reads a forest the way he reads a chart.
-- **Dynamic in play:** Elara scouts and tracks; Mateo records, translates, and asks one question too many. She is slow to trust city folk, and he is exactly the kind of city folk who proves her point — then surprises her by staying calm when things bleed.
-- **Hook:** Mateo has promised to help Elara learn who ordered the burning of her boundary grove. Fire used as a message is a pattern he refuses to ignore.
-
-### Mara Reed — the song he could not unhear
-
-- **How they met:** Mateo heard Mara perform in a port tavern, playing every part in a one-woman play about drowned Lowbridge. When she reached the bell pattern — three peals, a pause, two more — he recognized it from a Harper signal code he had once copied in the Daggerford archive, and said so before he could stop himself.
-- **Connection:** Mara remembers everyone by name; Mateo writes everyone down. They understand each other immediately and argue constantly about which method is more reliable. He saves her brother's name in his ledger with a blank space beside it, waiting for an ending.
-- **Dynamic in play:** Mara draws out people, secrets, and stories. Mateo verifies them, cross-references them, and occasionally ruins a perfectly good performance by asking for sources. She teases him for annotating her songs; he has, in fact, annotated her songs.
-- **Hook:** Mateo wants to search ferry toll records, temple registers, and old Harper reports for Mara's brother. If the river is keeping secrets, paperwork may be how they steal them back.
-
-### Brunna Ironvale — the shield wall with a signet
-
-- **How they met:** Mateo treated survivors from Brunna's militia company after the mountain-pass disaster, working from a borrowed table while Brunna stood guard over the wounded and refused treatment until everyone else had been seen.
-- **Connection:** They recognize the same stubbornness in each other. Brunna believes nobody gets left behind; Mateo believes nobody gets declared dead without evidence. Her captain's signet is recorded in his notebook, along with every detail she would give him about the relief force that never came.
-- **Dynamic in play:** Brunna puts herself between danger and the party. Mateo puts himself behind Brunna and makes that position count with *sleep*, *magic missile*, and battlefield triage. He also reminds her, regularly and without success, that asking for help is not a tactical failure.
-- **Hook:** Mateo suspects the missing relief orders were altered or intercepted. Paper trails are his battlefield, and he intends to find who benefited from Brunna's company being abandoned.
-
-### Brenna Ironhollow — the other healer
-
-- **How they met:** Brenna treated Mateo's burns after the archive fire at a temple-forge infirmary, then repaired the cracked casing of his brass compass while lecturing him about carrying flammable books into burning buildings.
-- **Connection:** Both are healers, but from opposite directions: Brenna trusts faith, stone, and steel; Mateo trusts observation, records, and repeatable results. Their arguments are frequent, affectionate, and completely unresolved. Pillo once stole a bright forge rivet from her workbench; Brenna forgave the raccoon faster than Mateo expected.
-- **Dynamic in play:** Brenna holds the front and restores the fallen. Mateo prevents casualties where he can and keeps track of who is hurt, who is frightened, and who is lying about both. In a crisis they work like a practiced rescue team.
-- **Hook:** Mateo has promised to help Brenna recover the fragments of Emberfall, her temple's shattered holy hammer. A sacred object broken and scattered is another unfinished record — and he wants to know who carried the pieces away.
-
-### Why Mateo stays
-
-Each of them is looking for something that was taken, burned, drowned, abandoned, or broken. Mateo understands that better than he admits. His spellbook survived the fire; he is not yet sure he did. Traveling with the party gives him protection, purpose, and four more reasons to keep turning pages instead of closing the book.
 
 ---
 
