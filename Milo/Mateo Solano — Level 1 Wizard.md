@@ -1,0 +1,209 @@
+# Mateo Solano — Level 1 Wizard
+
+*A complete, ready-to-play Dungeons & Dragons character, built using the 2024 Player's Handbook rules (compatible with 5e tables with minor adjustments).*
+
+---
+
+## Character Summary
+
+|  |  |
+| :---- | :---- |
+| **Name** | Mateo Solano |
+| **Species** | Human |
+| **Class** | Wizard 1 |
+| **Background** | Sage |
+| **Alignment** | Neutral Good |
+| **Age** | 34 |
+| **Height / Weight** | 5'10" / 175 lb |
+| **Eyes / Hair / Skin** | Dark brown eyes, black hair going grey at the temples, warm brown skin |
+| **Languages** | Common, Elvish, Draconic |
+| **Experience Points** | 0 (300 XP to reach level 2\) |
+
+**Concept:** A former naval corpsman turned archive-keeper who discovered, late and entirely by accident, that the "field manuals" he'd been cataloguing in a forgotten coastal library were spellbooks. Mateo treats magic the way he treated medicine: study hard, keep good notes, and never panic when things start bleeding — or burning.
+
+---
+
+## Ability Scores
+
+Built with the standard 27-point buy, with the Sage background increases (+2 Intelligence, \+1 Constitution) applied.
+
+| Ability | Score | Modifier | Saving Throw |
+| :---- | :---- | :---- | :---- |
+| Strength | 8 | −1 | −1 |
+| Dexterity | 13 | \+1 | \+1 |
+| Constitution | 15 | \+2 | \+2 |
+| Intelligence | 17 | \+3 | **\+5** (proficient) |
+| Wisdom | 12 | \+1 | **\+3** (proficient) |
+| Charisma | 10 | \+0 | \+0 |
+
+- **Proficiency Bonus:** \+2  
+- **Initiative:** \+3 (+1 Dexterity, \+2 from the Alert feat)  
+- **Speed:** 30 feet  
+- **Passive Perception:** 13  
+- **Passive Investigation:** 15
+
+---
+
+## Combat
+
+|  |  |
+| :---- | :---- |
+| **Armor Class** | 11 (unarmored) — **14** with *mage armor* |
+| **Hit Points** | 8 (1d6 \+ 2 Constitution) |
+| **Hit Dice** | 1d6 |
+| **Death Saves** | ☐ ☐ ☐ successes / ☐ ☐ ☐ failures |
+
+### Attacks & Cantrips
+
+| Attack | Bonus | Damage | Range / Notes |
+| :---- | :---- | :---- | :---- |
+| *Fire bolt* (cantrip) | \+5 to hit | 1d10 fire | 120 ft; ignites unattended flammable objects |
+| Dagger | \+3 to hit | 1d4 \+ 1 piercing | Melee or thrown (20/60 ft); finesse, light |
+| Quarterstaff | \+1 to hit | 1d6 − 1 bludgeoning | Melee; versatile (1d8 − 1 two-handed) |
+
+**Spell Save DC:** 13 · **Spell Attack Bonus:** \+5
+
+---
+
+## Skills & Proficiencies
+
+**Proficient skills** (proficiency bonus already included):
+
+| Skill | Bonus | Source |
+| :---- | :---- | :---- |
+| Arcana (Int) | \+5 | Sage |
+| History (Int) | \+5 | Sage |
+| Insight (Wis) | \+3 | Wizard |
+| Investigation (Int) | \+5 | Wizard |
+| Perception (Wis) | \+3 | Human (Skillful) |
+
+All other skills use their plain ability modifier.
+
+- **Tool Proficiency:** Calligrapher's supplies (Sage)  
+- **Weapon Proficiencies:** Simple weapons  
+- **Armor Proficiencies:** None
+
+---
+
+## Features & Traits
+
+### Human Traits
+
+- **Resourceful:** You gain Heroic Inspiration whenever you finish a long rest.  
+- **Skillful:** Proficiency in one skill of your choice (Perception).  
+- **Versatile:** One Origin feat of your choice — **Alert** (add your proficiency bonus to initiative rolls; you can swap your initiative with a willing ally's when you roll).
+
+### Sage Background
+
+- **Ability Score Increases:** \+2 Intelligence, \+1 Constitution (already applied above).  
+- **Origin Feat — Magic Initiate (Wizard):** You know two extra wizard cantrips (*light* and *minor illusion*) and one 1st-level wizard spell (*find familiar*), which you can cast once per long rest without a spell slot. Intelligence is your spellcasting ability for these.  
+- **Equipment:** See equipment list below.
+
+### Wizard Features (Level 1\)
+
+- **Spellcasting:** You cast wizard spells using Intelligence. You prepare **4** 1st-level spells from your spellbook each day (see below), and you have **two 1st-level spell slots**, regained on a long rest.  
+- **Ritual Adept:** You can cast any spell in your spellbook as a ritual if it has the ritual tag, without preparing it.  
+- **Arcane Recovery:** Once per day, when you finish a short rest, you can recover expended spell slots with a combined level up to half your wizard level (rounded up) — at level 1, that's one 1st-level slot.
+
+---
+
+## Spellcasting
+
+- **Spellcasting Ability:** Intelligence (+3)  
+- **Spell Save DC:** 13  
+- **Spell Attack Bonus:** \+5  
+- **Spell Slots:** 2 × 1st level  
+- **Spells Prepared per Day:** 4 (chosen from the spellbook after each long rest)
+
+### Cantrips Known (at will)
+
+1. **Fire bolt** — ranged spell attack, 1d10 fire damage, 120 ft.  
+2. **Mage hand** — a spectral hand that manipulates objects up to 30 ft away for 1 minute.  
+3. **Prestidigitation** — minor magical tricks: light or snuff a flame, clean or soil an object, chill or flavor food, create a small trinket or sensory effect.  
+4. **Light** *(Magic Initiate)* — make an object shed bright light in a 20-ft radius for 1 hour.  
+5. **Minor illusion** *(Magic Initiate)* — create a sound or a still image of an object within 30 ft for 1 minute.
+
+### Spellbook — 1st-Level Spells (6 known)
+
+| Spell | Effect in Brief | Ritual? |
+| :---- | :---- | :---- |
+| **Mage armor** | AC becomes 13 \+ Dexterity (14 total) for 8 hours | No |
+| **Shield** | Reaction: \+5 AC until your next turn, and you take no damage from *magic missile* | No |
+| **Magic missile** | Three darts that always hit, 1d4 \+ 1 force damage each | No |
+| **Sleep** | Creatures in a 5-ft sphere make a Wisdom save or fall unconscious for 1 minute | No |
+| **Detect magic** | Sense magic within 30 ft for up to 10 minutes (concentration) | Yes |
+| **Comprehend languages** | Understand any spoken or written language for 1 hour | Yes |
+
+**Suggested daily preparation (adventuring day):** *mage armor*, *shield*, *magic missile*, *sleep*. Cast *detect magic* and *comprehend languages* as rituals straight from the book.
+
+**Bonus spell (Magic Initiate, 1/long rest, no slot needed):** *find familiar* — summon a spirit in animal form. Mateo's familiar is **Pillo**, a clever, thieving raccoon who steals shiny things and brings them back like trophies. (Pillo can scout, deliver touch spells, and grant advantage on checks when helping — but has 1 hit point, so keep him out of fights.)
+
+---
+
+## Equipment
+
+**From the Wizard class:**
+
+- Quarterstaff  
+- Component pouch  
+- Scholar's pack (backpack, book of lore, ink, ink pen, 10 sheets of parchment, little bag of sand, small knife)  
+- Spellbook  
+- 5 gp
+
+**From the Sage background:**
+
+- Calligrapher's supplies  
+- A book (a battered naval medical manual, heavily annotated)  
+- 8 sheets of parchment  
+- Robe (dark blue, ink-stained cuffs)  
+- 8 gp
+
+**Also carried:**
+
+- Dagger (tucked in his boot — old habit)  
+- A brass compass that no longer points north; it points toward the nearest large body of water  
+- A tin of strong coffee and a dented cup
+
+**Total coin:** 13 gp
+
+---
+
+## Personality
+
+- **Personality Traits:** "I've treated wounded sailors in a storm. Your dungeon doesn't scare me." / "I annotate everything. If it isn't written down, it didn't happen."  
+- **Ideal:** *Knowledge.* "The right fact at the right moment saves more lives than any sword."  
+- **Bond:** The coastal archive where he learned magic burned down under suspicious circumstances. Someone wanted those spellbooks gone, and Mateo intends to find out who — the last surviving volume is the one in his pack.  
+- **Flaw:** He cannot leave a mystery, a locked door, or an unread book alone, even when the party really should be running.
+
+**Appearance & mannerisms:** Mateo wears a dark blue robe over practical travel clothes, sleeves rolled to the elbow like he's about to scrub in. He talks with his hands, switches to Spanish when excited or swearing, and keeps a field notebook in which he sketches monsters the party encounters — usually while they're still fighting them.
+
+---
+
+## Backstory (Short Version)
+
+Mateo Solano spent eight years as a corpsman aboard merchant and naval vessels, patching up sailors from Santo Domingo to the Sword Coast. After a wreck left him half-drowned and done with the sea, he took a quiet job cataloguing a neglected coastal archive — the kind of place where retired captains donated their charts, logs, and stranger things.
+
+One winter night, copying what he thought was a signal-code manual, he read a passage aloud and lit every candle in the room at once. The "manual" was a spellbook. He taught himself in secret for two years, cross-referencing three other misfiled volumes, until the archive caught fire — from the outside in, with lamp oil on the doorstep.
+
+He saved one spellbook, his medical manual, and a raccoon that had been living in the rafters. Now he travels, hiring on as a ship's mage, field medic, and translator, quietly asking in every port about who buys old books — and who burns them.
+
+---
+
+## Playing Mateo — Quick Tips
+
+1. **First thing every adventuring day:** cast *mage armor* (AC 14 for 8 hours). It costs a slot, but 8 hit points is not a lot of hit points.  
+2. **Stay behind the fighters.** Your job is *sleep* on grouped enemies, *magic missile* to finish what others started, and *fire bolt* the rest of the time.  
+3. **Save *shield* for the hit that would drop you.** You only have two slots.  
+4. **Use rituals freely** — *detect magic* and *comprehend languages* cost nothing but 10 extra minutes.  
+5. **Send Pillo scouting** before opening suspicious doors. Raccoons are expendable; wizards are not. (You can resummon him.)  
+6. **Arcane Recovery** on a short rest gets one slot back — plan your day around it.
+
+## Leveling Up (Preview)
+
+- **Level 2:** Choose a subclass (Abjuration fits his protective streak; Divination is the power pick), learn 2 more spells, gain a third 1st-level slot.  
+- **Level 3:** 2nd-level spells — *misty step*, *web*, and *invisibility* are all excellent.  
+- **Level 4:** Raise Intelligence to 18 or 19 with an Ability Score Improvement or a half-feat like Fey Touched.
+
+---
+
+*Created by Milo 🦝 on December 12, 2026\. Rename him, reskin him, or tell me what to change — class, species, backstory, anything.*
