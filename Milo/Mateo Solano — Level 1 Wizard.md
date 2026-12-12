@@ -182,7 +182,7 @@ All other skills use their plain ability modifier.
 - **Bonds:**
   - The Daggerford library where he learned magic burned down under suspicious circumstances. Someone wanted those spellbooks gone, and Mateo intends to find out who — the last surviving volume is the one in his pack.
   - **Pillo**, the raccoon familiar he rescued from the archive rafters, is family. Mateo pretends Pillo is a research assistant; everyone else can see the truth.
-  - He has promised himself that nobody under his care gets written off as "probably dead." If there is a name, a trail, or a body to find, he wants the record finished properly.
+  - He has promised himself that nobody in his party gets written off as "probably dead." If there is a name, a trail, or a body to find, he wants the record finished properly.
 - **Flaw:** He cannot leave a mystery, a locked door, or an unread book alone, even when the party really should be running.
 
 **Appearance & mannerisms:** Mateo wears a dark blue robe over practical travel clothes, sleeves rolled to the elbow like he's about to handle a fragile manuscript. He talks with his hands, switches to his Tethyrian dialect when excited or swearing, and keeps a field notebook in which he sketches monsters the party encounters — usually while they're still fighting them.
