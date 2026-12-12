@@ -136,7 +136,7 @@ All other skills use their plain ability modifier.
 
 **Suggested daily preparation (adventuring day):** *mage armor*, *shield*, *magic missile*, *sleep*. Cast *detect magic* and *comprehend languages* as rituals straight from the book.
 
-**Bonus spell (Magic Initiate, 1/long rest, no slot needed):** *find familiar* — summon a spirit in animal form. Mateo's familiar is **Pillo**, a clever, thieving raccoon who steals shiny things and brings them back like trophies. (Pillo can scout, deliver touch spells, and grant advantage on checks when helping — but has 1 hit point, so keep him out of fights.)
+**Bonus spell (Magic Initiate, 1/long rest without a slot; can also be cast with a spell slot):** *find familiar* — summon a spirit in animal form. Mateo's familiar is **Pillo**, a clever, thieving raccoon who steals shiny things and brings them back like trophies. (Pillo can scout, deliver touch spells, and grant advantage on checks when helping — but has 1 hit point, so keep him out of fights.)
 
 ---
 
@@ -200,10 +200,14 @@ He saved one spellbook, his medical manual, and a raccoon that had been living i
 
 ## Leveling Up (Preview)
 
-- **Level 2:** Choose a subclass (Abjuration fits his protective streak; Divination is the power pick), learn 2 more spells, gain a third 1st-level slot.  
-- **Level 3:** 2nd-level spells — *misty step*, *web*, and *invisibility* are all excellent.  
+- **Level 2:** Gain Scholar (Expertise in one of Arcana, History, Investigation, Medicine, Nature, or Religion — Arcana or Investigation fits Mateo), learn 2 more spells, gain a third 1st-level slot.  
+- **Level 3:** Choose a Wizard subclass (Abjuration fits his protective streak; Divination is the power pick) and gain 2nd-level spells — *misty step*, *web*, and *invisibility* are all excellent.  
 - **Level 4:** Raise Intelligence to 18 or 19 with an Ability Score Improvement or a half-feat like Fey Touched.
 
 ---
 
 *Created by Milo 🦝 on December 12, 2026\. Rename him, reskin him, or tell me what to change — class, species, backstory, anything.*
+
+---
+
+**2024 rules check (Dec 12, 2026):** Mateo was already built with the 2024 rules. Verified Human traits, Sage background with Magic Initiate (Wizard), Alert origin feat, Ritual Adept, and Arcane Recovery; corrected subclass choice to level 3 and added Scholar at level 2.

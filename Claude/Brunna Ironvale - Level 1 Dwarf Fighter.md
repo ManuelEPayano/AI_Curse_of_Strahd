@@ -98,3 +98,7 @@ Weapon Mastery applies to the greatsword, flail and javelin. Sap and Slow take e
 ## Backstory
 
 Brunna spent twelve years in the hill-hold militia. Her company was ordered to hold a mountain pass against raiders, and the relief force never came. She led the survivors home through the old mine tunnels, but her captain stayed behind to collapse the entrance. She has since left the militia to find his family, deliver his signet and learn who called off the relief.
+
+## 2024 rules check
+
+Verified Dec 12, 2026: Brunna was already built with the 2024 rules — Soldier background with Savage Attacker, Dwarf traits including 120-foot Darkvision and Stonecunning (Tremorsense), Fighter Weapon Mastery, and Second Wind with 2 uses. Fighter subclass is chosen at level 3.

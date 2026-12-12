@@ -1,4 +1,6 @@
-# Elara Vance — Level 1 Wood Elf Ranger
+# Elara Vance — Level 1 Elf Ranger (Wood Elf lineage)
+
+*D&D 2024 rules. Converted Dec 12, 2026.*
 
 > *"The forest remembers every footstep. Most travelers just don't know how to listen."*
 
@@ -9,9 +11,9 @@
 | Attribute | Details |
 | :---- | :---- |
 | **Name** | Elara Vance |
-| **Race** | Wood Elf |
+| **Species** | Elf (Wood Elf lineage) |
 | **Class & Level** | Ranger 1 |
-| **Background** | Outlander |
+| **Background** | Guide (converted from Outlander) |
 | **Alignment** | Neutral Good |
 | **Experience Points** | 0 XP (Next Level: 300 XP) |
 | **Proficiency Bonus** | \+2 |
@@ -20,7 +22,7 @@
 
 ## Ability Scores & Modifiers
 
-*(Generated using the Standard Array: 15, 14, 13, 12, 10, 8 \+ Wood Elf racial bonuses: \+2 DEX, \+1 WIS)*
+*(Standard array with Guide background increases: +2 Dexterity, +1 Wisdom — final scores unchanged from the original sheet)*
 
 | Ability | Score | Modifier | Saving Throw | Proficient |
 | :---- | :---: | :---: | :---: | :---: |
@@ -39,7 +41,7 @@
 * **Hit Points (HP):** 12 *(1d10 \[10\] \+ CON \+2)*  
 * **Hit Dice:** 1d10  
 * **Initiative:** \+3  
-* **Speed:** 35 ft. *(Wood Elf: Fleet of Foot)*  
+* **Speed:** 35 ft. *(Wood Elf lineage)*  
 * **Passive Perception:** 14 *(10 \+ WIS \+2 \+ Prof \+2)*
 
 ---
@@ -48,9 +50,9 @@
 
 | Weapon | Attack Bonus | Damage & Type | Properties & Range |
 | :---- | :---: | :---- | :---- |
-| **Longbow** | \+5 | 1d8 \+ 3 Piercing | Ammunition (150/600 ft.), Heavy, Two-Handed |
-| **Shortsword** | \+5 | 1d6 \+ 3 Piercing | Finesse, Light (5 ft. reach) |
-| **Shortsword (Off-Hand)** | \+5 | 1d6 Piercing | Bonus Action (Two-Weapon Fighting) |
+| **Longbow** | \+5 | 1d8 \+ 3 Piercing | Ammunition (150/600 ft.), Heavy, Two-Handed. **Mastery: Slow** — on a hit that deals damage, target's speed drops by 10 ft until the start of Elara's next turn |
+| **Shortsword** | \+5 | 1d6 \+ 3 Piercing | Finesse, Light (5 ft. reach). **Mastery: Vex** — on a hit that deals damage, Elara has advantage on her next attack roll against that target before the end of her next turn |
+| **Shortsword (Off-Hand)** | \+5 | 1d6 Piercing | Light property: bonus-action extra attack with the other shortsword; no ability modifier added to damage |
 
 ---
 
@@ -58,45 +60,50 @@
 
 ### Proficient Skills
 
-* **Athletics (STR):** \+3 *(Outlander)*  
+* **Athletics (STR):** \+3 *(Ranger)*  
 * **Investigation (INT):** \+2 *(Ranger)*  
 * **Nature (INT):** \+2 *(Ranger)*  
-* **Perception (WIS):** \+4 *(Wood Elf: Keen Senses)*  
-* **Stealth (DEX):** \+5 *(Ranger)*  
-* **Survival (WIS):** \+4 *(Outlander)*
+* **Perception (WIS):** \+4 *(Elf: Keen Senses)*  
+* **Stealth (DEX):** \+5 *(Guide)*  
+* **Survival (WIS):** \+4 *(Guide)*
 
 ### Other Proficiencies & Languages
 
 * **Armor:** Light armor, medium armor, shields  
 * **Weapons:** Simple weapons, martial weapons  
-* **Tools:** Wooden Flute *(Outlander)*  
-* **Languages:** Common, Elvish, Goblin *(Favored Enemy)*, Sylvan *(Outlander)*
+* **Tools:** Cartographer's tools *(Guide)*  
+* **Languages:** Common, Elvish, Sylvan
 
 ---
 
 ## Features & Traits
 
-### Wood Elf Racial Traits
+### Elf Traits (Wood Elf lineage)
 
-* **Darkvision (60 ft.):** See in dim light within 60 feet as if it were bright light, and in darkness as if it were dim light (shades of gray).  
-* **Fey Ancestry:** Advantage on saving throws against being charmed, and magic cannot put you to sleep.  
-* **Trance:** Meditate deeply for 4 hours a day instead of sleeping for 8 hours.  
-* **Fleet of Foot:** Base walking speed increases to 35 feet.  
-* **Mask of the Wild:** Can attempt to hide even when only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena.
+* **Darkvision (60 ft.):** See in dim light within 60 feet as if it were bright light, and in darkness as if it were dim light (shades of gray).
+* **Fey Ancestry:** Advantage on saving throws against being charmed, and magic cannot put you to sleep.
+* **Keen Senses:** Proficiency in Perception.
+* **Trance:** Meditate deeply for 4 hours instead of sleeping, remaining conscious.
+* **Elven Lineage (Wood Elf):** Speed 35 ft. Know the *druidcraft* cantrip (Wisdom). At level 3, cast *pass without trace* once per long rest without a spell slot (and with slots); at level 5, the same for *speak with plants*.
 
-### Ranger Class Features (Level 1\)
+### Ranger Class Features (Level 1)
 
-* **Favored Enemy — Humanoids (Goblins & Orcs):** Advantage on Wisdom (Survival) checks to track your favored enemies, as well as on Intelligence checks to recall information about them. You also speak Goblin.  
-* **Natural Explorer — Forest:** When making an Intelligence or Wisdom check related to your favored terrain, your proficiency bonus is doubled (+4) if using a proficient skill. While traveling for an hour or more in a forest:  
-  * Difficult terrain doesn't slow your group's travel.  
-  * Your group can't become lost except by magical means.  
-  * You remain alert to danger even when engaged in another activity (foraging, navigating, tracking).  
-  * If traveling alone, you can move stealthily at a normal pace.  
-  * You find twice as much food when foraging and learn the exact number, sizes, and recency of creatures when tracking.
+* **Spellcasting:** Wisdom is Elara's spellcasting ability (spell save DC 12, spell attack +4). She has two 1st-level spell slots, regained on a long rest, and prepares two 1st-level ranger spells. A druidic focus (sprig of mistletoe) serves as her spellcasting focus.
+* **Favored Enemy:** *Hunter's mark* is always prepared and doesn't count against her prepared spells. She can cast it twice per long rest (proficiency bonus) without expending a spell slot.
+* **Weapon Mastery:** Longbow (Slow) and shortsword (Vex). She can change one mastery choice after a long rest.
 
-### Outlander Background Feature
+### Prepared Spells
 
-* **Wanderer:** Excellent memory for maps and geography; you can always recall the general layout of terrain, settlements, and water sources around you. You can also find food and fresh water for yourself and up to five other people each day, provided the land offers berries, small game, water, and so forth.
+* **Cantrips:** *Druidcraft* (Wood Elf lineage); *guidance* and *shillelagh* (Magic Initiate, below).
+* **Always prepared:** *Hunter's mark* (Favored Enemy).
+* **Prepared 1st-level spells (2):** *Ensnaring strike* and *goodberry*. Elara can change her prepared list after a long rest.
+* **Magic Initiate spell:** *Speak with animals*, cast once per long rest without a slot (and with slots).
+
+### Guide Background
+
+* **Ability increases:** +2 Dexterity, +1 Wisdom (already applied).
+* **Origin feat — Magic Initiate (Druid):** Cantrips *guidance* and *shillelagh*, plus *speak with animals* once per long rest without a slot. Wisdom is the spellcasting ability.
+* **Skills:** Stealth and Survival. **Tool:** Cartographer's tools.
 
 ---
 
@@ -105,7 +112,7 @@
 * **Armor:** Leather Armor  
 * **Weapons:** Longbow, Quiver with 20 Arrows, 2 Shortswords  
 * **Explorer's Pack:** Backpack, bedroll, mess kit, tinderbox, 10 torches, 10 days of rations, waterskin, 50 ft. of hempen rope  
-* **Outlander Gear:** Staff, hunting trap, carved wolf-fang trophy, traveler's clothes, wooden flute  
+* **Guide Gear:** Cartographer's tools, sprig of mistletoe (druidic focus), staff, hunting trap, carved wolf-fang trophy, traveler's clothes, wooden flute (kept as a personal item; no longer a proficiency)  
 * **Wealth:** 10 gp *(in belt pouch)*
 
 ---
@@ -127,5 +134,9 @@ Raised on the edge of the Whispering Pines, Elara spent her youth guiding lost t
 
 ## Level 2+ Quick Progression Notes
 
-* **Level 2:** Choose **Archery** Fighting Style (+2 to attack rolls with ranged weapons) and prepare *Hunter's Mark* and *Goodberry* (or *Cure Wounds*).  
-* **Level 3:** Strong archetype fits include **Gloom Stalker** (ambush & stealth) or **Hunter** (Colossus Slayer for consistent bow damage).
+* **Level 2:** Gain Deft Explorer (Expertise in one proficient skill — Survival or Stealth — plus two more languages) and a Fighting Style (**Archery**, +2 to ranged attack rolls, fits best).  
+* **Level 3:** Choose a Ranger subclass — **Gloom Stalker** (ambush & stealth) or **Hunter** both fit — and gain Wood Elf *pass without trace*.
+
+## 2024 conversion notes
+
+Converted Dec 12, 2026. Changes: Elf species with Wood Elf lineage (Mask of the Wild and Fleet of Foot replaced by lineage traits); Outlander background converted to Guide with Magic Initiate (Druid); 2014 Favored Enemy and Natural Explorer replaced by 2024 Favored Enemy (*hunter's mark* always prepared, 2 free casts per long rest), level-1 Spellcasting, and Weapon Mastery (longbow Slow, shortsword Vex). Ability scores, HP, AC, skills, and personality unchanged; Goblin language dropped.

@@ -1,11 +1,11 @@
 # Brenna Ironhollow
 
-*Level 1 Hill Dwarf Cleric (Life Domain) \- D\&D 5th Edition*
+*Level 1 Dwarf Cleric — D&D 2024 rules (Life Domain intended at level 3, when subclasses are chosen)*
 
 |  |  |
 | :---- | :---- |
-| **Race** | Hill Dwarf |
-| **Class** | Cleric 1 (Life Domain) |
+| **Species** | Dwarf |
+| **Class** | Cleric 1 (Life Domain at level 3) |
 | **Background** | Acolyte |
 | **Alignment** | Neutral Good |
 | **Experience** | 0 XP |
@@ -18,7 +18,7 @@
 
 ## Ability Scores
 
-Generated with the standard array (15, 14, 13, 12, 10, 8), then racial bonuses applied (+2 CON dwarf, \+1 WIS hill dwarf).
+Ability scores retained from Brenna's original creation during the 2024 conversion; background ability increases were not reapplied, so her modifiers, HP, AC, and spell DC are unchanged.
 
 | Ability | Score | Modifier | Saving Throw |
 | :---- | :---- | :---- | :---- |
@@ -39,7 +39,7 @@ Generated with the standard array (15, 14, 13, 12, 10, 8), then racial bonuses a
 | **Hit Points** | 12 (8 \+ 3 CON \+ 1 Dwarven Toughness) |
 | **Hit Dice** | 1d8 |
 | **Initiative** | \+0 |
-| **Speed** | 25 ft (not reduced by heavy armor) |
+| **Speed** | 30 ft |
 | **Proficiency Bonus** | \+2 |
 | **Passive Perception** | 13 |
 
@@ -47,7 +47,7 @@ Generated with the standard array (15, 14, 13, 12, 10, 8), then racial bonuses a
 
 | Weapon | To Hit | Damage | Notes |
 | :---- | :---- | :---- | :---- |
-| Warhammer | \+3 | 1d8 \+ 1 bludgeoning | Versatile (1d10 two-handed, without shield) |
+| Warhammer | \+3 | 1d8 \+ 1 bludgeoning | Versatile (1d10 \+ 1 two-handed, without shield) |
 | Light Crossbow | \+2 | 1d8 piercing | Range 80/320, loading, two-handed; 20 bolts |
 | Sacred Flame (cantrip) | DC 13 DEX save | 1d8 radiant | Range 60 ft, target gets no benefit from cover |
 
@@ -56,10 +56,10 @@ Generated with the standard array (15, 14, 13, 12, 10, 8), then racial bonuses a
 ## Proficiencies
 
 - **Saving throws:** Wisdom, Charisma  
-- **Armor:** Light, medium, heavy, shields  
-- **Weapons:** Simple weapons, battleaxe, handaxe, light hammer, warhammer  
-- **Tools:** Smith's tools  
-- **Languages:** Common, Dwarvish, Celestial, Elvish
+- **Armor:** Light, medium, heavy, shields (heavy armor from Divine Order: Protector)  
+- **Weapons:** Simple and martial weapons (martial weapons from Divine Order: Protector)  
+- **Tools:** Calligrapher's supplies (Acolyte). Smith's tools are still carried as gear, but 2024 dwarves don't grant tool proficiency.  
+- **Languages:** Common, Dwarvish, Celestial
 
 ### Skills (proficient skills in bold)
 
@@ -70,7 +70,7 @@ Generated with the standard array (15, 14, 13, 12, 10, 8), then racial bonuses a
 | Arcana (INT) | \-1 |
 | Athletics (STR) | \+1 |
 | Deception (CHA) | \+1 |
-| History (INT) | \-1 (+3 on stonework checks, Stonecunning) |
+| History (INT) | \-1 |
 | **Insight (WIS)** | **\+5** |
 | Intimidation (CHA) | \+1 |
 | Investigation (INT) | \-1 |
@@ -88,24 +88,23 @@ Generated with the standard array (15, 14, 13, 12, 10, 8), then racial bonuses a
 
 ## Features and Traits
 
-### Hill Dwarf
+### Dwarf Traits
 
-- **Darkvision:** See 60 ft in dim light as if bright, and in darkness as if dim (no color).  
-- **Dwarven Resilience:** Advantage on saves against poison and resistance to poison damage.  
-- **Dwarven Combat Training:** Proficient with battleaxe, handaxe, light hammer, and warhammer.  
-- **Tool Proficiency:** Smith's tools.  
-- **Stonecunning:** On History checks about the origin of stonework, add double proficiency.  
-- **Dwarven Toughness:** \+1 hit point per level.
+- **Darkvision:** 120 ft.
+- **Dwarven Resilience:** Resistance to poison damage; advantage on saves to avoid or end the Poisoned condition.
+- **Dwarven Toughness:** +1 hit point per level (already included in HP).
+- **Stonecunning:** As a bonus action while on or touching a stone surface, gain Tremorsense 60 ft for 10 minutes. 2 uses per long rest (proficiency bonus).
 
-### Cleric
+### Cleric Features (Level 1)
 
-- **Spellcasting:** Wisdom is the spellcasting ability. Can cast prepared cleric spells as rituals if they have the ritual tag.  
-- **Divine Domain (Life):** Gains heavy armor proficiency and always has the Life Domain spells prepared.  
-- **Disciple of Life:** Whenever a spell of 1st level or higher restores hit points, the target regains an extra 2 \+ the spell's level hit points.
+- **Spellcasting:** Wisdom is the spellcasting ability. Brenna prepares four 1st-level cleric spells and has two 1st-level spell slots, regained on a long rest. She can cast a prepared spell as a ritual if it has the ritual tag.
+- **Divine Order — Protector:** Training with martial weapons and heavy armor.
+- **Subclass at level 3:** Brenna intends to take the **Life Domain** at level 3, gaining Disciple of Life and Life Domain spells then. (In the 2024 rules, cleric subclasses are chosen at level 3, not level 1.)
 
 ### Acolyte Background
 
-- **Shelter of the Faithful:** Brenna and her companions can get free healing and care at a temple of her faith, and she can call on its priests for help that isn't dangerous.
+- **Origin feat — Magic Initiate (Cleric):** Cantrips *light* and *mending*, plus *shield of faith* once per long rest without a spell slot (and with slots). Wisdom is the spellcasting ability.
+- **Skills:** Insight and Religion. **Tool:** Calligrapher's supplies.
 
 ---
 
@@ -117,25 +116,26 @@ Generated with the standard array (15, 14, 13, 12, 10, 8), then racial bonuses a
 | **Spell Save DC** | 13 |
 | **Spell Attack Bonus** | \+5 |
 | **1st-level Spell Slots** | 2 |
-| **Prepared Spells** | 4 (WIS \+ level), plus domain spells |
+| **Prepared Spells** | 4 |
 
-### Cantrips (3)
+### Cantrips (3 cleric + 2 from Magic Initiate)
 
-- **Sacred Flame:** 1d8 radiant, DEX save, 60 ft.  
-- **Guidance:** Touch; target adds 1d4 to one ability check (concentration, 1 minute).  
+- **Sacred Flame:** 1d8 radiant, DEX save, 60 ft; target gains no benefit from half or three-quarters cover.
+- **Guidance:** Touch a willing creature; it adds 1d4 to one ability check (concentration, 1 minute).
 - **Thaumaturgy:** Minor wonders, like a booming voice, flickering flames, or tremors.
-
-### Domain Spells (always prepared, don't count against the limit)
-
-- **Bless:** Up to 3 creatures add 1d4 to attacks and saves (concentration, 1 minute).  
-- **Cure Wounds:** Touch, heals 1d8 \+ 3, plus 3 from Disciple of Life.
+- **Light** *(Magic Initiate)*: An object sheds bright light in a 20-ft radius for 1 hour.
+- **Mending** *(Magic Initiate)*: Repair a single break or tear in an object.
 
 ### Prepared 1st-level Spells (4)
 
-- **Healing Word:** Bonus action, 60 ft, heals 1d4 \+ 3, plus 3 from Disciple of Life.  
-- **Guiding Bolt:** Ranged spell attack, 4d6 radiant, next attack against the target has advantage.  
-- **Shield of Faith:** Bonus action, \+2 AC to one creature (concentration, 10 minutes).  
-- **Detect Magic:** Sense magic within 30 ft (ritual, concentration, 10 minutes).
+- **Bless:** Up to 3 creatures add 1d4 to attacks and saves (concentration, 1 minute).
+- **Cure Wounds:** Touch, heals 2d8 + 3.
+- **Healing Word:** Bonus action, 60 ft, heals 2d4 + 3.
+- **Guiding Bolt:** Ranged spell attack, 4d6 radiant; next attack against the target has advantage.
+
+**Magic Initiate spell:** *Shield of faith* — bonus action, +2 AC to one creature (concentration, 10 minutes); cast once per long rest without a slot, or with a slot.
+
+Brenna can change her prepared list after a long rest. *Detect magic* and other ritual spells can be prepared when needed and cast as rituals.
 
 ---
 
@@ -147,6 +147,8 @@ Generated with the standard array (15, 14, 13, 12, 10, 8), then racial bonuses a
 - Light crossbow and 20 bolts  
 - **Priest's pack:** backpack, blanket, 10 candles, tinderbox, alms box, 2 blocks of incense, censer, vestments, 2 days of rations, waterskin  
 - **Acolyte gear:** holy symbol (amulet), prayer book, 5 sticks of incense, vestments, set of common clothes, belt pouch  
+- Calligrapher's supplies
+- Smith's tools (gear; see Proficiencies note)
 - **Money:** 15 gp
 
 ---
@@ -171,6 +173,11 @@ When raiders collapsed the lower tunnels, the temple's holy hammer, Emberfall, w
 
 ## Level 2 Preview
 
-- **Channel Divinity (1/rest):** Turn Undead, or **Preserve Life**, which spreads healing equal to 5 times cleric level among creatures within 30 ft.  
-- HP increase of 1d8 \+ 4 (or 9 fixed).  
+- **Channel Divinity:** 2 uses, regaining 1 on a short rest and all on a long rest — **Divine Spark** (heal or deal radiant/necrotic damage) or **Turn Undead**.  
+- HP increase of 1d8 + 4 (or 9 fixed, including Dwarven Toughness).  
 - Gains a 3rd 1st-level spell slot and one more prepared spell.
+- **Level 3:** Life Domain — Disciple of Life, Life Domain spells, and Preserve Life as a Channel Divinity option.
+
+## 2024 conversion notes
+
+Converted Dec 12, 2026. Changes: Dwarf species traits (speed 30 ft, Darkvision 120 ft, Stonecunning as Tremorsense); Divine Order (Protector) replaces 2014 domain armor/weapon grants; Life Domain moves to level 3, so Disciple of Life and always-prepared domain spells are gone at level 1 and *bless*/*cure wounds* are prepared normally; Acolyte background grants Magic Initiate (Cleric) instead of Shelter of the Faithful; healing spells use 2024 dice (*cure wounds* 2d8 + 3, *healing word* 2d4 + 3); Elvish language and smith's tools proficiency dropped. Ability scores, HP, AC, and personality unchanged.
