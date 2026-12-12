@@ -19,7 +19,7 @@
 | **Languages** | Common, Elvish, Draconic |
 | **Experience Points** | 0 (300 XP to reach level 2\) |
 
-**Concept:** A former naval corpsman turned archive-keeper who discovered, late and entirely by accident, that the "field manuals" he'd been cataloguing in a forgotten coastal library were spellbooks. Mateo treats magic the way he treated medicine: study hard, keep good notes, and never panic when things start bleeding — or burning.
+**Concept:** A Tethyrian translator and archive copyist who discovered, late and entirely by accident, that some of the travel journals he'd been cataloguing in a Daggerford library were spellbooks. Mateo treats magic the way he treats scholarship: study hard, keep good notes, cite your sources, and never panic when the candles light themselves.
 
 ---
 
@@ -154,7 +154,7 @@ All other skills use their plain ability modifier.
 **From the Sage background:**
 
 - Calligrapher's supplies  
-- A book (a battered naval medical manual, heavily annotated)  
+- A book (a battered, heavily annotated copy of *Volo's Guide to the Sword Coast*)  
 - 8 sheets of parchment  
 - Robe (dark blue, ink-stained cuffs)  
 - 8 gp
@@ -162,7 +162,7 @@ All other skills use their plain ability modifier.
 **Also carried:**
 
 - Dagger (tucked in his boot — old habit)  
-- A brass compass that no longer points north; it points toward the nearest large body of water  
+- A brass compass that no longer points north; it points toward the nearest large body of water — except on foggy nights, when it points into the mist  
 - A tin of strong coffee and a dented cup
 
 **Total coin:** 13 gp
@@ -171,13 +171,13 @@ All other skills use their plain ability modifier.
 
 ## Personality
 
-- **Personality Traits:** "I've treated wounded sailors in a storm. Your dungeon doesn't scare me." / "I annotate everything. If it isn't written down, it didn't happen."
+- **Personality Traits:** "I catalogued a library where the books whispered after midnight. Your dungeon doesn't scare me." / "I annotate everything. If it isn't written down, it didn't happen."
 - **More traits in play:**
   - Calm and practical in a crisis; he triages people, problems, and mysteries in that order — usually.
   - Warm, talkative, and fond of gallows humor, especially when everyone else is frightened.
-  - Treats magic like medicine: observe first, diagnose carefully, then intervene with the smallest effective dose.
+  - Treats magic like scholarship: observe first, check the source, then intervene with the smallest effective spell.
   - Keeps a party ledger in his field notebook: names, injuries, debts, promises, strange dreams, and things nobody else thought were worth writing down.
-  - Switches to Spanish when excited, startled, or swearing, then translates only if someone asks.
+  - Switches to his native Tethyrian dialect when excited, startled, or swearing, then translates only if someone asks.
 - **Ideal:** *Knowledge.* "The right fact at the right moment saves more lives than any sword."
 - **Bonds:**
   - The coastal archive where he learned magic burned down under suspicious circumstances. Someone wanted those spellbooks gone, and Mateo intends to find out who — the last surviving volume is the one in his pack.
@@ -186,17 +186,21 @@ All other skills use their plain ability modifier.
   - The party has become his crew. Mateo may argue with them, tease them, and annotate their worst decisions, but he does not abandon crew.
 - **Flaw:** He cannot leave a mystery, a locked door, or an unread book alone, even when the party really should be running.
 
-**Appearance & mannerisms:** Mateo wears a dark blue robe over practical travel clothes, sleeves rolled to the elbow like he's about to scrub in. He talks with his hands, switches to Spanish when excited or swearing, and keeps a field notebook in which he sketches monsters the party encounters — usually while they're still fighting them.
+**Appearance & mannerisms:** Mateo wears a dark blue robe over practical travel clothes, sleeves rolled to the elbow like he's about to handle a fragile manuscript. He talks with his hands, switches to his Tethyrian dialect when excited or swearing, and keeps a field notebook in which he sketches monsters the party encounters — usually while they're still fighting them.
 
 ---
 
 ## Backstory (Short Version)
 
-Mateo Solano spent eight years as a corpsman aboard merchant and naval vessels, patching up sailors from Santo Domingo to the Sword Coast. After a wreck left him half-drowned and done with the sea, he took a quiet job cataloguing a neglected coastal archive — the kind of place where retired captains donated their charts, logs, and stranger things.
+Mateo Solano was born in Zazesspur, in Tethyr, to a family of translators and copyists who made their living turning Amnian contracts, Calishite poetry, and elven correspondence into something merchants could sign without starting a war. Mateo inherited the family ear for languages and its worst habit: he read everything he was paid to copy, including the parts he was told to skip.
 
-One winter night, copying what he thought was a signal-code manual, he read a passage aloud and lit every candle in the room at once. The "manual" was a spellbook. He taught himself in secret for two years, cross-referencing three other misfiled volumes, until the archive caught fire — from the outside in, with lamp oil on the doorstep.
+That habit carried him north along the Trade Way to Daggerford, where a retired Harper agent hired him to catalogue a private library assembled over a lifetime of adventuring — maps of the Sword Coast, histories of fallen Netheril, Vistani tales collected at caravan fires, and travel journals whose authors had clearly lied about where they had been. Among them was a black-bound volume with no title, no author, and a single tarokka card used as a bookmark: the Wizard. It appeared in no inventory Mateo could find.
 
-He saved one spellbook, his medical manual, and a raccoon that had been living in the rafters. Now he travels, hiring on as a ship's mage, field medic, and translator, quietly asking in every port about who buys old books — and who burns them.
+One winter night, copying a passage he believed was an old Tethyrian weather charm, Mateo read it aloud and every candle in the room lit at once. Outside, mist pressed against the windows though the night had been clear. The travel journal was a spellbook. For two years he taught himself in secret, cross-referencing three other misfiled volumes and filling notebooks with careful, terrified annotations.
+
+Then a buyer with a Thayan accent arrived in Daggerford offering more gold than the library was worth — for the whole collection, uncatalogued, no questions asked. The old Harper refused. A tenday later the library burned, from the outside in, with lamp oil on the doorstep. Mateo escaped with one spellbook, his annotated copy of *Volo's Guide to the Sword Coast*, and Pillo, the raccoon who had been living in the rafters. The tarokka card was gone. He does not remember dropping it.
+
+Now Mateo travels the Sword Coast hiring on as a translator, scribe, and arcane consultant, asking quiet questions of Candlekeep's Avowed, Harper contacts, and booksellers from Baldur's Gate to Waterdeep: who buys stolen spellbooks, who sends Thayan buyers to small-town libraries — and why, on foggy nights, does his brass compass point away from water and toward the mist?
 
 ---
 
@@ -215,10 +219,10 @@ Mateo did not set out to form an adventuring party. He set out to ask quiet ques
 
 ### Mara Reed — the song he could not unhear
 
-- **How they met:** Mateo heard Mara perform in a port tavern, playing every part in a one-woman play about drowned Lowbridge. When she reached the bell pattern — three peals, a pause, two more — he recognized it as a naval distress signal and said so before he could stop himself.
+- **How they met:** Mateo heard Mara perform in a port tavern, playing every part in a one-woman play about drowned Lowbridge. When she reached the bell pattern — three peals, a pause, two more — he recognized it from a Harper signal code he had once copied in the Daggerford archive, and said so before he could stop himself.
 - **Connection:** Mara remembers everyone by name; Mateo writes everyone down. They understand each other immediately and argue constantly about which method is more reliable. He saves her brother's name in his ledger with a blank space beside it, waiting for an ending.
 - **Dynamic in play:** Mara draws out people, secrets, and stories. Mateo verifies them, cross-references them, and occasionally ruins a perfectly good performance by asking for sources. She teases him for annotating her songs; he has, in fact, annotated her songs.
-- **Hook:** Mateo wants to search old ship logs and harbor records for Mara's brother. If the river is keeping secrets, paperwork may be how they steal them back.
+- **Hook:** Mateo wants to search ferry toll records, temple registers, and old Harper reports for Mara's brother. If the river is keeping secrets, paperwork may be how they steal them back.
 
 ### Brunna Ironvale — the shield wall with a signet
 
@@ -231,7 +235,7 @@ Mateo did not set out to form an adventuring party. He set out to ask quiet ques
 
 - **How they met:** Brenna treated Mateo's burns after the archive fire at a temple-forge infirmary, then repaired the cracked casing of his brass compass while lecturing him about carrying flammable books into burning buildings.
 - **Connection:** Both are healers, but from opposite directions: Brenna trusts faith, stone, and steel; Mateo trusts observation, records, and repeatable results. Their arguments are frequent, affectionate, and completely unresolved. Pillo once stole a bright forge rivet from her workbench; Brenna forgave the raccoon faster than Mateo expected.
-- **Dynamic in play:** Brenna holds the front and restores the fallen. Mateo prevents casualties where he can and keeps track of who is hurt, who is frightened, and who is lying about both. In a crisis they work like a practiced medical team.
+- **Dynamic in play:** Brenna holds the front and restores the fallen. Mateo prevents casualties where he can and keeps track of who is hurt, who is frightened, and who is lying about both. In a crisis they work like a practiced rescue team.
 - **Hook:** Mateo has promised to help Brenna recover the fragments of Emberfall, her temple's shattered holy hammer. A sacred object broken and scattered is another unfinished record — and he wants to know who carried the pieces away.
 
 ### Why Mateo stays
