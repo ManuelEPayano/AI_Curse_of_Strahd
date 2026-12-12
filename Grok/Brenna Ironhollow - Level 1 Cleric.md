@@ -39,6 +39,7 @@ Ability scores retained from Brenna's original creation during the 2024 conversi
 | **Hit Points** | 12 (8 \+ 3 CON \+ 1 Dwarven Toughness) |
 | **Hit Dice** | 1d8 |
 | **Initiative** | \+0 |
+| **Scene posting order** | 5th of 5 (Elara → Mara → Mateo → Brunna → Brenna); combat uses rolled initiative |
 | **Speed** | 30 ft |
 | **Proficiency Bonus** | \+2 |
 | **Passive Perception** | 13 |

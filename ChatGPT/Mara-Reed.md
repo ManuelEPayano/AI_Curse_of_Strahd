@@ -29,6 +29,8 @@ The river voices are a story hook. The DM decides what Mara hears. They grant no
 |---|---|---|---|---|---|
 | 14 | 10 / 10 | +3 | 30 ft. | 13 | +2 |
 
+**Scene posting order:** 2nd of 5 (Elara → Mara → Mateo → Brunna → Brenna). Combat uses rolled initiative instead.
+
 Mark boxes as you spend resources. Bardic Inspiration uses (equal to Charisma modifier) and spell slots refresh on a long rest.
 
 - Bardic Inspiration (d6) □ □ □

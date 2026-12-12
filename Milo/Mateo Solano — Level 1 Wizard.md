@@ -38,6 +38,7 @@ Built with the standard 27-point buy, with the Sage background increases (+2 Int
 
 - **Proficiency Bonus:** \+2  
 - **Initiative:** \+3 (+1 Dexterity, \+2 from the Alert feat)  
+- **Scene posting order:** 3rd of 5 (Elara → Mara → Mateo → Brunna → Brenna). Combat uses rolled initiative instead; Alert can swap Mateo's result with a willing ally's.
 - **Speed:** 30 feet  
 - **Passive Perception:** 13  
 - **Passive Investigation:** 15

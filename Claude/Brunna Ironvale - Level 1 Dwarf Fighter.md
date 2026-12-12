@@ -15,6 +15,7 @@
 | Hit Points | 13 |
 | Hit Dice | 1d10 |
 | Initiative | \+1 |
+| Scene posting order | 4th of 5 (Elara → Mara → Mateo → Brunna → Brenna); combat uses rolled initiative |
 | Speed | 30 ft |
 | Proficiency Bonus | \+2 |
 | Passive Perception | 13 |

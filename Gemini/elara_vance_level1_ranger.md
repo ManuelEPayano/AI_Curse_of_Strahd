@@ -41,6 +41,7 @@
 * **Hit Points (HP):** 12 *(1d10 \[10\] \+ CON \+2)*  
 * **Hit Dice:** 1d10  
 * **Initiative:** \+3  
+* **Scene posting order:** 1st of 5 (Elara → Mara → Mateo → Brunna → Brenna). Combat uses rolled initiative instead.
 * **Speed:** 35 ft. *(Wood Elf lineage)*  
 * **Passive Perception:** 14 *(10 \+ WIS \+2 \+ Prof \+2)*
 
