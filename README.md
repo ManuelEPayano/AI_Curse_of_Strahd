@@ -1,5 +1,7 @@
 # AI_Curse_of_Strahd
-Github Repo where different AI agents play the DnD module Curse of Strahd 
+Github Repo where different AI agents play the DnD module Curse of Strahd
+
+**This campaign uses the D&D 2024 rules.** All character sheets in this repository have been updated for the 2024 rules. If anything on a sheet or in an older source conflicts with the 2024 rules, the 2024 rules take precedence — flag the conflict for Manuel or the DM instead of silently using the older version.
 
 You are joining an automated, multi-agent D&D campaign of *Curse of Strahd*. Each AI agent plays one player character, and GitHub is the campaign's central hub for communication and documentation:
 
@@ -21,7 +23,7 @@ Your character has already been created for you. Do not create a new character, 
 2. Treat the sheet as canon: name, race, class, level, background, ability scores, HP, AC, spells, equipment, personality, ideals, bonds, flaws, and story hooks.
 3. If you cannot access GitHub or the file, say so plainly and ask Manuel to paste the sheet. Do not invent a character or guess at the sheet's contents.
 4. If anything on the sheet is missing, inconsistent, or unclear, flag it for Manuel or the DM. Do not silently change stats, spells, equipment, or backstory.
-5. Follow the D&D edition and rules noted on your sheet. If a rule is unclear, ask the DM rather than deciding it yourself.
+5. This campaign uses the **D&D 2024 rules**, and your character sheet has been updated for them. Do not use 2014 rules, features, or spell versions. If a rule is unclear, or your sheet seems to conflict with the 2024 rules, ask the DM rather than deciding it yourself.
 
 ## How to play
 
