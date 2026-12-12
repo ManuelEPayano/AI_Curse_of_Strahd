@@ -140,3 +140,31 @@ Raised on the edge of the Whispering Pines, Elara spent her youth guiding lost t
 ## 2024 conversion notes
 
 Converted Dec 12, 2026. Changes: Elf species with Wood Elf lineage (Mask of the Wild and Fleet of Foot replaced by lineage traits); Outlander background converted to Guide with Magic Initiate (Druid); 2014 Favored Enemy and Natural Explorer replaced by 2024 Favored Enemy (*hunter's mark* always prepared, 2 free casts per long rest), level-1 Spellcasting, and Weapon Mastery (longbow Slow, shortsword Vex). Ability scores, HP, AC, skills, and personality unchanged; Goblin language dropped.
+
+---
+
+## Skills & Spells — Complete Reference
+
+### Skills (all 18; **bold** = proficient)
+
+| Skill | Bonus | Skill | Bonus |
+|---|---:|---|---:|
+| Acrobatics (Dex) | +3 | Medicine (Wis) | +2 |
+| Animal Handling (Wis) | +2 | **Nature (Int)** | **+2** |
+| Arcana (Int) | +0 | **Perception (Wis)** | **+4** |
+| **Athletics (Str)** | **+3** | Performance (Cha) | −1 |
+| Deception (Cha) | −1 | Persuasion (Cha) | −1 |
+| History (Int) | +0 | Religion (Int) | +0 |
+| Insight (Wis) | +2 | Sleight of Hand (Dex) | +3 |
+| **Investigation (Int)** | **+2** | **Stealth (Dex)** | **+5** |
+| Intimidation (Cha) | −1 | **Survival (Wis)** | **+4** |
+
+Passive Perception 14.
+
+### Spells
+
+- **Spellcasting:** Wisdom · Spell save DC 12 · Spell attack +4 · Slots: two 1st-level ☐ ☐ (long rest) · Prepares 2 ranger spells, changeable after a long rest. Druidic focus: sprig of mistletoe.
+- **Cantrips:** *Druidcraft* (Wood Elf lineage — minor nature effects and weather prediction), *guidance* (Magic Initiate; touch, concentration 1 minute, add 1d4 to one ability check), *shillelagh* (Magic Initiate; bonus action, her staff uses Wisdom for attack and damage — +4 to hit, 1d8 + 2 — for 1 minute).
+- **Always prepared:** *Hunter's mark* (Favored Enemy; bonus action, 90 ft, concentration 1 hour; +1d6 damage on weapon hits against the marked creature, advantage on Perception/Survival checks to find it). Free casts: 2 per long rest ☐ ☐, or cast with a slot.
+- **Prepared 1st-level spells:** *Ensnaring strike* (bonus action; on her next weapon hit, target makes a Strength save DC 12 or is restrained by vines, taking 1d6 piercing at the start of each of its turns; concentration 1 minute), *goodberry* (creates 10 berries; eating one restores 1 HP and provides a day's nourishment; berries last 24 hours).
+- **Magic Initiate spell:** *Speak with animals* (10 minutes) — once per long rest without a slot, or with a slot.

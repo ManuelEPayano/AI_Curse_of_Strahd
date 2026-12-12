@@ -211,3 +211,31 @@ He saved one spellbook, his medical manual, and a raccoon that had been living i
 ---
 
 **2024 rules check (Dec 12, 2026):** Mateo was already built with the 2024 rules. Verified Human traits, Sage background with Magic Initiate (Wizard), Alert origin feat, Ritual Adept, and Arcane Recovery; corrected subclass choice to level 3 and added Scholar at level 2.
+
+---
+
+## Skills & Spells — Complete Reference
+
+### Skills (all 18; **bold** = proficient)
+
+| Skill | Bonus | Skill | Bonus |
+|---|---:|---|---:|
+| Acrobatics (Dex) | +1 | Medicine (Wis) | +1 |
+| Animal Handling (Wis) | +1 | Nature (Int) | +3 |
+| **Arcana (Int)** | **+5** | **Perception (Wis)** | **+3** |
+| Athletics (Str) | −1 | Performance (Cha) | +0 |
+| Deception (Cha) | +0 | Persuasion (Cha) | +0 |
+| **History (Int)** | **+5** | Religion (Int) | +3 |
+| **Insight (Wis)** | **+3** | Sleight of Hand (Dex) | +1 |
+| Intimidation (Cha) | +0 | Stealth (Dex) | +1 |
+| **Investigation (Int)** | **+5** | Survival (Wis) | +1 |
+
+Passive Perception 13 · Passive Investigation 15.
+
+### Spells
+
+- **Spellcasting:** Intelligence · Spell save DC 13 · Spell attack +5 · Slots: two 1st-level ☐ ☐ (long rest) · Prepares 4 spells per day from his spellbook.
+- **Cantrips:** *Fire bolt* (+5, 1d10 fire, 120 ft), *mage hand*, *prestidigitation*, *light* (Magic Initiate), *minor illusion* (Magic Initiate).
+- **Spellbook (1st level):** *Mage armor*, *shield*, *magic missile*, *sleep*, *detect magic* (ritual), *comprehend languages* (ritual). Suggested daily preparation: *mage armor*, *shield*, *magic missile*, *sleep*; rituals can be cast from the book without preparing them (Ritual Adept).
+- **Magic Initiate spell:** *Find familiar* — once per long rest without a slot, or with a slot.
+- **Arcane Recovery:** On a short rest, once per day, recover one 1st-level slot.

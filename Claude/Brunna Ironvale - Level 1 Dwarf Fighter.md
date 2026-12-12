@@ -102,3 +102,27 @@ Brunna spent twelve years in the hill-hold militia. Her company was ordered to h
 ## 2024 rules check
 
 Verified Dec 12, 2026: Brunna was already built with the 2024 rules — Soldier background with Savage Attacker, Dwarf traits including 120-foot Darkvision and Stonecunning (Tremorsense), Fighter Weapon Mastery, and Second Wind with 2 uses. Fighter subclass is chosen at level 3.
+
+---
+
+## Skills & Spells — Complete Reference
+
+### Skills (all 18; **bold** = proficient)
+
+| Skill | Bonus | Skill | Bonus |
+|---|---:|---|---:|
+| Acrobatics (Dex) | +1 | Medicine (Wis) | +1 |
+| Animal Handling (Wis) | +1 | Nature (Int) | −1 |
+| Arcana (Int) | −1 | **Perception (Wis)** | **+3** |
+| **Athletics (Str)** | **+5** | Performance (Cha) | +0 |
+| Deception (Cha) | +0 | Persuasion (Cha) | +0 |
+| History (Int) | −1 | Religion (Int) | −1 |
+| Insight (Wis) | +1 | Sleight of Hand (Dex) | +1 |
+| **Intimidation (Cha)** | **+2** | Stealth (Dex) | +1 (disadvantage in chain mail) |
+| Investigation (Int) | −1 | **Survival (Wis)** | **+3** |
+
+Passive Perception 13.
+
+### Spells
+
+- **None.** Brunna is a level 1 fighter with no spellcasting, no cantrips, and no spell slots. Her limited resources are Second Wind (2 uses) and Stonecunning (2 uses per long rest).

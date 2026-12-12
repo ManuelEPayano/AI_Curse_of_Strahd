@@ -181,3 +181,30 @@ When raiders collapsed the lower tunnels, the temple's holy hammer, Emberfall, w
 ## 2024 conversion notes
 
 Converted Dec 12, 2026. Changes: Dwarf species traits (speed 30 ft, Darkvision 120 ft, Stonecunning as Tremorsense); Divine Order (Protector) replaces 2014 domain armor/weapon grants; Life Domain moves to level 3, so Disciple of Life and always-prepared domain spells are gone at level 1 and *bless*/*cure wounds* are prepared normally; Acolyte background grants Magic Initiate (Cleric) instead of Shelter of the Faithful; healing spells use 2024 dice (*cure wounds* 2d8 + 3, *healing word* 2d4 + 3); Elvish language and smith's tools proficiency dropped. Ability scores, HP, AC, and personality unchanged.
+
+---
+
+## Skills & Spells — Complete Reference
+
+### Skills (all 18; **bold** = proficient)
+
+| Skill | Bonus | Skill | Bonus |
+|---|---:|---|---:|
+| Acrobatics (Dex) | +0 | **Medicine (Wis)** | **+5** |
+| Animal Handling (Wis) | +3 | Nature (Int) | −1 |
+| Arcana (Int) | −1 | Perception (Wis) | +3 |
+| Athletics (Str) | +1 | Performance (Cha) | +1 |
+| Deception (Cha) | +1 | **Persuasion (Cha)** | **+3** |
+| History (Int) | −1 | **Religion (Int)** | **+1** |
+| **Insight (Wis)** | **+5** | Sleight of Hand (Dex) | +0 |
+| Intimidation (Cha) | +1 | Stealth (Dex) | +0 |
+| Investigation (Int) | −1 | Survival (Wis) | +3 |
+
+Passive Perception 13.
+
+### Spells
+
+- **Spellcasting:** Wisdom · Spell save DC 13 · Spell attack +5 · Slots: two 1st-level ☐ ☐ (long rest) · Prepares 4 cleric spells, changeable after a long rest; prepared ritual spells can be cast as rituals.
+- **Cantrips:** *Sacred flame* (Dex save DC 13, 1d8 radiant, 60 ft, no benefit from half/three-quarters cover), *guidance* (touch, concentration 1 minute, add 1d4 to one ability check), *thaumaturgy*, *light* (Magic Initiate), *mending* (Magic Initiate).
+- **Prepared 1st-level spells:** *Bless* (concentration; up to 3 creatures add 1d4 to attacks and saves), *cure wounds* (touch, heals 2d8 + 3), *healing word* (bonus action, 60 ft, heals 2d4 + 3), *guiding bolt* (+5, 4d6 radiant; next attack against the target has advantage).
+- **Magic Initiate spell:** *Shield of faith* (bonus action, +2 AC, concentration 10 minutes) — once per long rest without a slot, or with a slot.

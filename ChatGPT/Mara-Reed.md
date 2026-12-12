@@ -98,3 +98,30 @@ Leather armor, shortbow with 20 arrows, dagger, flute and lute (spellcasting foc
 ## 2024 conversion notes
 
 Converted Dec 12, 2026. Changes: Elf (High Elf lineage) species traits in place of 2014 half-elf traits; Entertainer background now grants the Musician origin feat instead of By Popular Demand; bard spells are prepared rather than known; *healing word* heals 2d4 + 3; weapon training is simple weapons, so the rapier became a shortbow; Investigation proficiency dropped. Ability scores, HP, AC, and personality unchanged. Bard subclass is chosen at level 3; at level 2 Mara gains Expertise and Jack of All Trades.
+
+---
+
+## Skills & Spells — Complete Reference
+
+### Skills (all 18; **bold** = proficient)
+
+| Skill | Bonus | Skill | Bonus |
+|---|---:|---|---:|
+| **Acrobatics (Dex)** | **+5** | Medicine (Wis) | +1 |
+| Animal Handling (Wis) | +1 | Nature (Int) | +0 |
+| Arcana (Int) | +0 | **Perception (Wis)** | **+3** |
+| Athletics (Str) | −1 | **Performance (Cha)** | **+5** |
+| **Deception (Cha)** | **+5** | **Persuasion (Cha)** | **+5** |
+| History (Int) | +0 | Religion (Int) | +0 |
+| **Insight (Wis)** | **+3** | Sleight of Hand (Dex) | +3 |
+| Intimidation (Cha) | +3 | Stealth (Dex) | +3 |
+| Investigation (Int) | +0 | Survival (Wis) | +1 |
+
+Passive Perception 13.
+
+### Spells
+
+- **Spellcasting:** Charisma · Spell save DC 13 · Spell attack +5 · Slots: two 1st-level ☐ ☐ (long rest) · Prepares 4 spells; after a long rest she can replace one prepared spell with another 1st-level bard spell.
+- **Cantrips:** *Prestidigitation* (High Elf lineage), *minor illusion*, *vicious mockery* (Wis save DC 13, 1d4 psychic and disadvantage on the target's next attack roll).
+- **Prepared 1st-level spells:** *Healing word* (bonus action, 60 ft, heals 2d4 + 3), *dissonant whispers* (Wis save, 3d6 psychic and forced movement on a failure), *faerie fire* (concentration; Dex save or outlined, attacks against affected creatures have advantage), *speak with animals* (ritual; 10 minutes).
+- **Bardic Inspiration:** Bonus action, d6, 3 uses ☐ ☐ ☐ (long rest).
