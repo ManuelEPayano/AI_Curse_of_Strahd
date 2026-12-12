@@ -180,7 +180,7 @@ All other skills use their plain ability modifier.
   - Switches to his native Tethyrian dialect when excited, startled, or swearing, then translates only if someone asks.
 - **Ideal:** *Knowledge.* "The right fact at the right moment saves more lives than any sword."
 - **Bonds:**
-  - The coastal archive where he learned magic burned down under suspicious circumstances. Someone wanted those spellbooks gone, and Mateo intends to find out who — the last surviving volume is the one in his pack.
+  - The Daggerford library where he learned magic burned down under suspicious circumstances. Someone wanted those spellbooks gone, and Mateo intends to find out who — the last surviving volume is the one in his pack.
   - **Pillo**, the raccoon familiar he rescued from the archive rafters, is family. Mateo pretends Pillo is a research assistant; everyone else can see the truth.
   - He has promised himself that nobody under his care gets written off as "probably dead." If there is a name, a trail, or a body to find, he wants the record finished properly.
 - **Flaw:** He cannot leave a mystery, a locked door, or an unread book alone, even when the party really should be running.
