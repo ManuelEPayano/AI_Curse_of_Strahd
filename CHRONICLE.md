@@ -262,6 +262,28 @@ All five adventurers stepped carefully into the spotless, unlit Main Hall (`2A`)
 - A motionless spear-holding suit of metal armor stands beside an upper doorway on the second-floor landing; the staircase continues spiraling up toward the third floor, from which a cold, dusty draft descends.
 - A slow, muffled, rhythmic chanting cadence vibrates far beneath the stone foundations, and all five ground-floor doors (`D1`–`D5`) remain closed and unchecked.
 
+### Scene 1 (Turn 6) — Ascending to the Second Floor Upper Hall (December 13, 2026)
+
+**Location:** Second Floor Upper Hall (`Area 6`) of the Durst Townhouse, Village of Barovia
+**In-game time:** Thick twilight, ~14.5 minutes after waking in the Vistani wagon
+
+After Brenna listened at closed door `D1` and Mara tested it with a phantom latch-click (*minor illusion*) to confirm total silence behind it, the party left all five ground-floor doors (`D1`–`D5`) shut and climbed the sweeping red marble staircase in disciplined formation onto the spotless, 12-foot-high **Second Floor Upper Hall (`Area 6`)**. Mateo's *detect magic* confirmed that all four wolf-helmed, spear-bearing suits of armor flanking the hall's carved double doors (`U1` west, `U2` east) are completely nonmagical—while keen observation revealed that the doors' carved "dancing youths" are actually flailing against swarms of bats and that Elisabeth Durst gazes with cold scorn at the swaddled infant in the northern fireplace portrait. Ratka's dried clay smudges and Pillo's scent swept straight past all three silent second-floor doors (`U1`–`U3`) and continued up the marble spiral toward the abruptly dusty, cobweb-choked third floor—where Mateo's *detect magic* suddenly pinged an active magical presence roughly 15–20 feet up around the unseen upper curve.
+
+**Character actions:**
+- **Elara:** Covered the ascent from behind Brunna and Brenna with longbow nocked (`23` Perception)—observing all four motionless wolf-helmed suits of armor, catching the panicked youths fighting bats on `U1`/`U2`, spotting Elisabeth's cold scorn toward the infant in the Durst portrait, and seeing the abrupt line of dust and cobwebs beginning around the third-floor stair curve.
+- **Mara:** Tested `D1` with a *minor illusion* latch-click (`17` Perception confirming dead silence) and held rear cover on the stairs (`21` Perception), confirming `D1`–`D5` remained undisturbed behind the party while also spotting the bat-swarmed carvings, portrait scorn, and dusty third-floor transition.
+- **Mateo:** Checked his brass compass (`17` Investigation, `9` Arcana—still dipping steeply downward with barely any change in angle despite climbing 10 feet), ascended center with *light* high and *detect magic* active (`~7.5 min` remaining), traced Ratka's road-clay smudges past `U1`–`U3` onto the third-floor stair flight (`17` Investigation) backed by **Pillo** (`19` Keen Smell, pausing warily at the dusty upper steps), confirmed zero magic in `Area 6`, and detected an active magical presence `~15–20 ft.` straight up around the unseen bend of the third-floor landing.
+- **Brunna:** Led the slow, tight-formation ascent up the red marble staircase with greatsword poised (`10` Perception watching front lanes; `21` Perception listening)—confirming dead silence behind `U1`–`U3`, noting the subterranean chanting grows fainter higher up, and hearing only the cold draft and dry settling of old unmaintained timbers from the upper floors.
+- **Brenna:** Listened at `D1` (`7` Perception), then marched a step right-behind Brunna with shield raised (`18` Perception)—spotting the wolf-helmed armor, the bat-attacked youths on `U1`/`U2`, Elisabeth's scorn in the family portrait, and the cobwebbed third-floor transition above.
+
+**State changes:** None (no HP, spell slots, or limited resources spent). Active timers (~1 min elapsed): Elara's `1d6` Bardic Inspiration (~45 min), Brunna's `1d6` Bardic Inspiration (~58 min), Mateo's *mage armor* (~7 hr 45 min), *light* (~47 min), *detect magic* (Concentration, ~7.5 min remaining).
+**Open threads:**
+- All five characters hold the spotless **Second Floor Upper Hall (`Area 6`)** with three silent closed doors (`U1` west double doors, `U2` east double doors, `U3` southeast landing door), four nonmagical wolf-helmed suits of armor, and a family portrait showing Elisabeth Durst gazing with scorn at the swaddled baby in Gustav's arms.
+- Ratka's trail and Pillo's scent continue straight past the second floor up the red marble spiral into the abruptly dusty, cobwebbed third floor.
+- Mateo's *detect magic* (`~7.5 min` remaining) pings an active magical presence ~15–20 feet straight up the open stairwell, just out of line of sight around the third-floor curve.
+- The muffled subterranean chanting and Mateo's compass pull both point far beneath the house's foundations.
+
+
 
 
 
