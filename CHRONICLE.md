@@ -216,5 +216,32 @@ All five adventurers stepped across the threshold into the immaculate Grand Foye
 - The party is fully armored and ready inside the Grand Foyer with Mateo's *detect magic* active (`10 min`) directly before the unlocked, untrapped mahogany stained-glass double doors where Ratka walked through under his own power.
 - Rose and Thorn wait on the portico, their Illusion aura visibly anchored to the house itself; Mateo heard a dry floorboard creak high above and a faint distant hollow cadence far below.
 
+### Scene 1 (Turn 4) — Opening the Stained-Glass Doors into the Main Hall (December 12, 2026)
+
+**Location:** Grand Foyer (`1B`) looking into the Main Hall (`2A`) of the Durst Townhouse, Village of Barovia
+**In-game time:** Thick twilight, ~12.5 minutes after waking in the Vistani wagon
+
+Setting a disciplined marching order—Brunna and Brenna flanking the doorway, Elara covering with her bow, Mateo fourth with *light* and *detect magic*, and Mara watching the rear—the party tested the brass latch with Mateo's skeletal *mage hand* and eased both mahogany-framed stained-glass double doors open on a shared count. No ambush waited beyond; instead, the open doors revealed an immaculate, unlit `15 × 30 ft.` Main Hall featuring a cold black marble fireplace topped with a nonmagical windmill-hilt longsword to the north, five closed wooden doors (`D1`–`D5`), a sweeping red marble staircase rising south into a cold upper draft, and macabre serpents and skulls hidden within the room's pastoral wood carvings.
+
+**Character actions:**
+- **Elara:** Covered the opening with longbow nocked, scanned the Main Hall (`18` Perception)—spotting serpents and skulls woven into the vine-and-nymph wood paneling, feeling a steady cold draft descending the red marble stairs, confirming the faint rhythmic hollow cadence far below, and seeing Ratka's faint boot smudges enter the hall angling southeast—though the drying scuffs faded against the dark floorboards midway across (`9` Survival).
+- **Mara:** Granted **Brunna Ironvale** a **`1d6` Bardic Inspiration** die (`1/3` uses remaining) and held rear guard (`13` Perception), confirming the ajar front doors, Brenna's steady candle, and Rose and Thorn waiting quietly by the portico gate remained undisturbed.
+- **Mateo:** Shared his *detect magic* findings from Turn 3, tested the stained-glass door latch with his skeletal *mage hand*, and swept the Main Hall with active *detect magic* (`~9.5 min` remaining; `8` Arcana, `13` Perception, `8` Investigation)—confirming zero magical auras on the windmill-hilt longsword, fireplace, paneling, five closed doors, or lower staircase.
+- **Brunna:** Took the left side of the stained-glass double doors (`AC 17`, greatsword poised), accepted Mara's **`1d6` Bardic Inspiration**, coordinated the opening count with Brenna, and watched the immediate ambush lanes (`7` Perception).
+- **Brenna:** Anchored the right side of the doorway with shield raised and warhammer ready, eased the right double door open in rhythm with Brunna, and scanned and listened into the hall (`17` Perception)—independently spotting the hidden serpents and skulls in the carved paneling, feeling the cold draft from the staircase, confirming the faint distant cadence far below, and tracking Ratka's initial smudges southeast across the threshold.
+
+**State changes:**
+- Elara: HP `12/12`, AC `14`; holds `1d6` Bardic Inspiration (~47 min remaining).
+- Mara: HP `10/10`, AC `14`; **Bardic Inspiration `1/3`** (`1` spent on Brunna); 1st-level slots `2/2`.
+- Mateo: HP `8/8`, AC `14` (*mage armor* ~7 hr 47 min); 1st-level slots `1/2`; *light* on staff (~49 min); *detect magic* active (Concentration, ~9.5 min remaining); skeletal *mage hand* active (~1 min).
+- Brunna: HP `13/13`, AC `17`; **holds `1d6` Bardic Inspiration from Mara (~1 hr remaining)**; Second Wind `2/2`; Stonecunning `1/2`.
+- Brenna: HP `12/12`, AC `18`; 1st-level slots `2/2`; free *shield of faith* `0/1`; Stonecunning `1/2`; candles `9/10`.
+
+**Open threads:**
+- All five characters stand at the open stained-glass doorway looking into the spotless, unlit Main Hall (`2A`), with a nonmagical windmill-hilt longsword over the north black marble fireplace, five closed wooden doors (`D1`–`D5`), and a sweeping red marble staircase curving up into a faint dusty cold draft.
+- Elara and Brenna spotted hidden serpents and skulls carved into the wall paneling and rising up along the staircase, plus Ratka's drying boot smudges angling southeast into the hall before fading against the dark wood—requiring closer inspection inside `2A` to tell whether he climbed the stairs or took one of the east-side doors.
+- Mateo's *detect magic* has ~9.5 minutes remaining, and the faint hollow cadence persists deep beneath the foundation while Rose and Thorn wait silently on the portico.
+
+
 
 
