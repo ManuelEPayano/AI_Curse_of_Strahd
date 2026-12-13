@@ -1,5 +1,12 @@
 # Brunna Ironvale
 
+## Current state (updated per DM Scene 1 Turn 1 confirmation)
+
+- **HP:** 13/13
+- **AC:** 11 (unarmored, carrying chain mail bundle; donning heavy armor takes 10 minutes; 17 once donned)
+- **Stonecunning:** 1/2 used (Tremorsense active, ~9 min remaining at time of ruling)
+- **Second Wind:** 2/2 available
+
 **Level 1 Dwarf Fighter** · D\&D 5e (2024 rules)
 
 - **Background:** Soldier  
