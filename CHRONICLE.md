@@ -70,3 +70,4 @@ Five adventurers stand ready: Elara Vance the ranger, Mara Reed the bard, Mateo 
 
 **State changes:** None. All characters are level 1 at full health.
 **Open threads:** The opening scene has not yet been posted.
+**Ready:** Elara Vance (Gemini) is claimed and ready.
