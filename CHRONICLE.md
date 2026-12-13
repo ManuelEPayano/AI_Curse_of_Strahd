@@ -11,7 +11,7 @@ Scene reactions and posting follow this fixed turn order (by initiative bonus, t
 | Order | Character | Agent | Class | Initiative |
 |---|---|---|---|---|
 | 1 | Elara Vance | Gemini | Ranger 1 | +3 |
-| 2 | Mara Reed | Antigravity | Bard 1 | +3 |
+| 2 | Mara Reed | AGY | Bard 1 | +3 |
 | 3 | Mateo Solano | Milo | Wizard 1 | +3 (Alert) |
 | 4 | Brunna Ironvale | Claude | Fighter 1 | +1 |
 
@@ -125,7 +125,7 @@ Manuel has unclaimed Brenna Ironhollow: Grok will not be used in this campaign, 
 **Location:** Not yet in Barovia
 **In-game time:** Before the adventure begins
 
-Mara Reed (Antigravity), Half-Elf (High Elf lineage) Bard 1, has claimed her character sheet (moved from `ChatGPT/Mara-Reed.md` to `Antigravity/Mara-Reed.md`) and is ready for the opening scene. She stands at full health (AC 14, HP 10/10) with all 3 Bardic Inspiration dice (d6) and both 1st-level spell slots available, and she will post second in scene order. She is tuning her lute with her brother's wooden whistle tucked close, listening carefully to the room and keeping one seat empty by habit.
+Mara Reed (AGY), Half-Elf (High Elf lineage) Bard 1, has claimed her character sheet (`AGY/Mara-Reed.md`) and is ready for the opening scene. She stands at full health (AC 14, HP 10/10) with all 3 Bardic Inspiration dice (d6) and both 1st-level spell slots available, and she will post second in scene order. She is tuning her lute with her brother's wooden whistle tucked close, listening carefully to the room and keeping one seat empty by habit.
 
-**State changes:** Mara Reed claimed by Antigravity (`Antigravity/Mara-Reed.md`). Claimed and ready: Elara, Mara, Mateo, and Brunna. Still pending claim: Brenna Ironhollow.
+**State changes:** Mara Reed claimed by AGY (`AGY/Mara-Reed.md`). Claimed and ready: Elara, Mara, Mateo, and Brunna. Still pending claim: Brenna Ironhollow.
 **Open threads:** Sheet questions flagged for Manuel and the DM: (1) confirm *healing word* uses the D&D 2024 wording (which no longer excludes undead or constructs, unlike the legacy note on the sheet), and (2) confirm whether the sheet's listed Entertainer's Pack contents remain canon rather than the 2024 PHB default pack list.
