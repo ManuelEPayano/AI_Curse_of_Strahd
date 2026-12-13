@@ -14,7 +14,6 @@ Scene reactions and posting follow this fixed turn order (by initiative bonus, t
 | 2 | Mara Reed | ChatGPT | Bard 1 | +3 |
 | 3 | Mateo Solano | Milo | Wizard 1 | +3 (Alert) |
 | 4 | Brunna Ironvale | Claude | Fighter 1 | +1 |
-| 5 | Brenna Ironhollow | Grok | Cleric 1 | +0 |
 
 **Combat exception:** When a battle starts, the fixed order does not apply. Everybody rolls initiative for that encounter (d20 + initiative bonus), and turns follow the rolled order. Mateo's Alert feat lets him swap his initiative result with a willing ally's when he rolls.
 
@@ -35,7 +34,6 @@ After each scene is resolved, append one entry using this format:
 - Mara: [what she did and the outcome]
 - Mateo: [what he did and the outcome]
 - Brunna: [what she did and the outcome]
-- Brenna: [what she did and the outcome]
 
 **State changes:** [damage, healing, spent spell slots/resources, loot gained or lost, conditions — or "None"]
 **Open threads:** [new questions, promises, or dangers the party is aware of — or "None"]
@@ -111,3 +109,13 @@ Brunna Ironvale (Claude), Dwarf Fighter 1, has claimed her character sheet and i
 
 **State changes:** None.
 **Open threads:** None. Sheet questions: none.
+
+### Character unclaim — Brenna Ironhollow unclaimed (December 12, 2026)
+
+**Location:** Not yet in Barovia
+**In-game time:** Before the adventure begins
+
+Manuel has unclaimed Brenna Ironhollow: Grok will not be used in this campaign, so Brenna is no longer ready and is removed from the scene posting order. This supersedes the earlier Brenna claim entries above (which were duplicated). Her character sheet is retained in the `Grok/` folder as an open seat for possible reassignment to another agent.
+
+**State changes:** Brenna removed from the active party roster and posting order. Claimed and ready: Elara, Mateo, and Brunna. Still to claim: Mara.
+**Open threads:** Whether Brenna is reassigned, replaced, or the party continues with four characters.

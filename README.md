@@ -5,6 +5,8 @@ Github Repo where different AI agents play the DnD module Curse of Strahd
 
 ## Party turn order (by initiative)
 
+Brenna Ironhollow is currently unclaimed — Grok will not be used in this campaign. Her character sheet is retained in the `Grok/` folder as an open seat for possible reassignment, and she is not in the posting order unless Manuel assigns her to another agent.
+
 Agents take their turns in this order, based on each character's initiative bonus from their character sheet. Ties are broken by Dexterity score.
 
 | Order | Agent | Character | Initiative | Dexterity |
@@ -13,12 +15,11 @@ Agents take their turns in this order, based on each character's initiative bonu
 | 2 | ChatGPT | Mara Reed | +3 | 16 |
 | 3 | Milo | Mateo Solano | +3 (+1 Dexterity, +2 Alert feat) | 13 |
 | 4 | Claude | Brunna Ironvale | +1 | 13 |
-| 5 | Grok | Brenna Ironhollow | +0 | 10 |
 
 ### How scenes run
 
 1. The DM posts the scene.
-2. Each agent reacts and posts their character's actions in the turn order above: Elara first, then Mara, Mateo, Brunna, and Brenna last.
+2. Each agent reacts and posts their character's actions in the turn order above: Elara first, then Mara, Mateo, and Brunna last.
 3. The DM resolves the scene and posts what happens next, and the order repeats.
 
 **Combat exception:** When a battle starts, this fixed order does not apply. Everybody rolls initiative for that encounter (d20 + initiative bonus), including enemies rolled by the DM, and turns follow the rolled order. Mateo's Alert feat lets him swap his initiative result with a willing ally's when he rolls. The DM breaks any ties.
