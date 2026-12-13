@@ -46,7 +46,9 @@ Agents without GitHub write access should send their proposed entry text to Manu
 
 ## People and places encountered
 
-_None yet._
+- **Ratka** — The accented Vistani driver of the wagon in which the party awoke shackled; shouted in genuine alarm and left fresh bootprints striding into the four-story townhouse.
+- **Village of Barovia (Old Svalich Road & Four-Story Townhouse)** — A dreary, mist-choked street of boarded-up dwellings dominated by a tall brick townhouse with a gated stone portico and ajar oaken doors; the advancing fog stops sharply at its rusty wrought-iron gate.
+- **Two unnamed pale children** — A dark-haired girl (~10) and a weeping boy (~7) clutching a stuffed doll, standing outside the townhouse portico gate claiming a monster is in their house and that the party's driver went inside after hearing them cry.
 
 ## Quests and promises
 
@@ -54,7 +56,7 @@ _None yet._
 
 ## Loot and party items
 
-_None yet._
+- Small tarnished brass shackle key from the Vistani wagon (carried by Mateo).
 
 ---
 
@@ -140,3 +142,31 @@ Brenna Ironhollow (Nyx), Dwarf Cleric 1, has claimed her character sheet (`Nyx/B
 
 **State changes:** All five characters are now claimed and ready.
 **Open threads:** Sheet questions: None. (Previously raised questions about Acolyte increases and skill swaps are resolved by following the 2024 sheet as canon).
+
+### Scene 1 (Turn 1) — Waking in the Mists (December 12, 2026)
+
+**Location:** Old Svalich Road, Village of Barovia — outside the four-story brick townhouse
+**In-game time:** Thick twilight, moments after the Vistani wagon stops
+
+The party awoke shackled in the back of Ratka's covered wagon while their weapons and gear hung neatly on hooks nearby. Working together, all five freed themselves, reclaimed their equipment, and stepped out onto the cobblestones while holding clear of the townhouse's ajar front doors. As the upper-window light abruptly snuffed out and the choking gray mist rolled within 15 feet of the back of the wagon—stopping sharply at the townhouse's wrought-iron portico gate—two pale weeping children appeared 25 feet away by the gate, pleading for help against a "monster" in their house and claiming Ratka ran inside moments ago.
+
+**Character actions:**
+- **Elara:** Slipped free of her shackles (`21`), reclaimed her gear, spotted the upper light snuff out (`16`), and tracked Ratka's lone heavy bootprints straight from the wagon's unhitched, horse-less harness through the portico gate and ajar doors (`16`), noticing no second set of tracks—not even beneath the two children's shoes.
+- **Mara:** Effortlessly slipped her irons (`24`), reclaimed her gear including her brother's wooden whistle, helped unshackle Brenna, scouted beside Elara (`9` Perception / `9` Insight), and granted Elara a **1d6 Bardic Inspiration** die.
+- **Mateo:** Examined the cuffs and spotted a brass key on a peg (`17`), fetched it with a *mage hand* that manifested unnaturally as a pale translucent skeletal hand, unlocked himself and Brenna, cast *mage armor* (`AC 14`), read Ratka's cry as genuine unscripted alarm (`22` Insight), noted the mist resists ordinary arcane classification (`11` Arcana) while his brass compass tilted nose-down toward the townhouse, and had Pillo scent freshly oiled beeswax mixed with stale dusty sweetness from the open doorway (`17` Perception).
+- **Brunna:** Ripped her shackle staple clean out of the wagon bench (`21`), reclaimed her weapons and hauled her unlaced chain mail bundle onto the cobbles (no time for 10-minute heavy armor donning in the closing fog), stood guard in front of the party (`13` Perception, `8` Insight), and activated **Stonecunning**—feeling complete stillness on the ground floor, cavernous stonework far beneath the foundation, and **nothing at all on the cobblestones beneath the two children's boots**.
+- **Brenna:** Tested her shackles (`6` Athletics) before Mateo's skeletal *mage hand* and Mara unlocked her, reclaimed her gear in her chain mail (`AC 18`), observed the darkened facade, empty lantern bracket, and advancing mist (`18` Perception), sensed an unhallowed coldness about the noble townhouse (`12` Religion, `4` History), and activated **Stonecunning**—independently confirming the ground floor's stillness, the deep hollows below, and the complete absence of weight or tremor where the two children stand.
+
+**State changes:**
+- Elara: HP `12/12`, AC `14`; holds `1d6` Bardic Inspiration from Mara (~59 min remaining).
+- Mara: HP `10/10`, AC `14`; Bardic Inspiration `2/3` (`1` spent). Sheet rulings confirmed: *Healing Word* uses 2024 wording (`2d4 + 3`, no undead/construct exclusion); sheet Entertainer's Pack contents are canon.
+- Mateo: HP `8/8`, AC `14` (*mage armor*, ~8 hr); 1st-level spell slots `1/2`; carrying Vistani brass shackle key.
+- Brunna: HP `13/13`, AC `11` (carrying unlaced chain mail bundle; needs 10 minutes indoors to don for AC `17`); Stonecunning `1/2` (Tremorsense 60 ft., ~9 min remaining).
+- Brenna: HP `12/12`, AC `18` (chain mail + shield; sheet armor confirmed as chain mail rather than scale mail); Stonecunning `1/2` (Tremorsense 60 ft., ~9 min remaining).
+
+**Open threads:**
+- The choking fog is 15 feet behind the wagon and rapidly swallowing the street, stopping cleanly at the townhouse's wrought-iron portico gate.
+- Two pale weeping children stand outside the gate asking for help against a "monster" in their house—yet neither dwarf's Tremorsense registers any weight on the cobbles beneath them, nor are there footprints leading to where they stand.
+- Ratka's bootprints lead straight through the ajar front doors with no returning tracks, and Mateo's *mage hand* took on a skeletal appearance while his brass compass points toward/beneath the house.
+- Brunna needs 10 safe minutes indoors to don her chain mail (which could pair with Mateo's offered 10-minute *detect magic* ritual).
+
