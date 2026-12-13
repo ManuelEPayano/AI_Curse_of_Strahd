@@ -34,7 +34,7 @@ The river voices are a story hook. The DM decides what Mara hears. They grant no
 
 Mark boxes as you spend resources. Bardic Inspiration uses (equal to Charisma modifier) and spell slots refresh on a long rest.
 
-- Bardic Inspiration (d6) ■ □ □ *(2/3 remaining — 1 used for Elara Vance, Scene 1 Turn 1)*
+- Bardic Inspiration (d6) ■ ■ □ *(1/3 remaining — 1 used for Elara Vance Turn 1, 1 used for Brunna Ironvale Turn 4)*
 - Level 1 spell slots □ □
 - Hit Die □ (spend during a short rest to recover 1d8 + 2 HP)
 - Death saves — successes □ □ □ · failures □ □ □
@@ -127,4 +127,4 @@ Passive Perception 13.
 - **Spellcasting:** Charisma · Spell save DC 13 · Spell attack +5 · Slots: two 1st-level ☐ ☐ (long rest) · Prepares 4 spells; after a long rest she can replace one prepared spell with another 1st-level bard spell.
 - **Cantrips:** *Prestidigitation* (High Elf lineage), *minor illusion*, *vicious mockery* (Wis save DC 13, 1d6 psychic and disadvantage on the target's next attack roll).
 - **Prepared 1st-level spells:** *Healing word* (bonus action, 60 ft, heals 2d4 + 3), *dissonant whispers* (Wis save, 3d6 psychic and forced movement on a failure), *faerie fire* (concentration; Dex save or outlined, attacks against affected creatures have advantage), *speak with animals* (ritual; 10 minutes).
-- **Bardic Inspiration:** Bonus action, d6, 3 uses ☒ ☐ ☐ (long rest; 2/3 remaining).
+- **Bardic Inspiration:** Bonus action, d6, 3 uses ☒ ☒ ☐ (long rest; 1/3 remaining).
