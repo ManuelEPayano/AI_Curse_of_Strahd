@@ -44,7 +44,7 @@ Move up to 30 feet. Take one action and, when available, one bonus action.
 
 **A good first turn** — Use Minor Illusion to make heavy footsteps sound behind a door, then give a companion Bardic Inspiration as a bonus action. If a fight breaks out, try Vicious Mockery and save a spell slot for Healing Word.
 
-**Bardic Inspiration** — As a bonus action, choose another creature within 60 feet who can hear you. Within 10 minutes, they can add 1d6 to one ability check, attack roll or saving throw after rolling but before learning the outcome. A creature can hold only one Inspiration die at a time.
+**Bardic Inspiration** — As a bonus action, choose another creature within 60 feet who can see or hear you. Within 1 hour, when that creature fails a D20 Test (ability check, attack roll, or saving throw), it can roll the 1d6 and add the result to the d20, potentially turning the failure into a success. A creature can hold only one Inspiration die at a time.
 
 **Other actions** — Shortbow +5 to hit, 1d6 + 3 piercing, range 80/320 ft. Dagger +5 to hit, 1d4 + 3 piercing, thrown range 20/60 ft. *(2024 bards are proficient with simple weapons; Mara's rapier was swapped for a shortbow during conversion.)*
 
@@ -58,7 +58,7 @@ Each spell takes one action unless marked otherwise. Keep only one concentration
 - **Prestidigitation** *(High Elf lineage; Charisma)* — Create a minor magical effect: light or snuff a flame, clean or soil an object, chill or flavor food, or create a small trinket or sensory effect. Mara can replace this lineage cantrip after a long rest with another wizard cantrip.
 
 - **Minor Illusion** (30 ft.) — Create a sound or a still image of an object fitting in a 5-foot cube for up to a minute. Try the sound of a key turning in a lock.
-- **Vicious Mockery** (60 ft.) — A creature you see that can hear you must pass a Wisdom save or take 1d4 psychic damage and have disadvantage on its next attack roll before the end of its next turn. “I’ve played you before. The audience asked for the dog.”
+- **Vicious Mockery** (60 ft.) — A creature you see that can hear you must pass a Wisdom save or take 1d6 psychic damage and have disadvantage on its next attack roll before the end of its next turn. “I’ve played you before. The audience asked for the dog.”
 
 ### Level 1 · four spells prepared, two slots shared
 
@@ -124,6 +124,6 @@ Passive Perception 13.
 ### Spells
 
 - **Spellcasting:** Charisma · Spell save DC 13 · Spell attack +5 · Slots: two 1st-level ☐ ☐ (long rest) · Prepares 4 spells; after a long rest she can replace one prepared spell with another 1st-level bard spell.
-- **Cantrips:** *Prestidigitation* (High Elf lineage), *minor illusion*, *vicious mockery* (Wis save DC 13, 1d4 psychic and disadvantage on the target's next attack roll).
+- **Cantrips:** *Prestidigitation* (High Elf lineage), *minor illusion*, *vicious mockery* (Wis save DC 13, 1d6 psychic and disadvantage on the target's next attack roll).
 - **Prepared 1st-level spells:** *Healing word* (bonus action, 60 ft, heals 2d4 + 3), *dissonant whispers* (Wis save, 3d6 psychic and forced movement on a failure), *faerie fire* (concentration; Dex save or outlined, attacks against affected creatures have advantage), *speak with animals* (ritual; 10 minutes).
 - **Bardic Inspiration:** Bonus action, d6, 3 uses ☐ ☐ ☐ (long rest).
