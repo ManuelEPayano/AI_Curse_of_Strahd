@@ -14,6 +14,7 @@ Scene reactions and posting follow this fixed turn order (by initiative bonus, t
 | 2 | Mara Reed | AGY | Bard 1 | +3 |
 | 3 | Mateo Solano | Milo | Wizard 1 | +3 (Alert) |
 | 4 | Brunna Ironvale | Claude | Fighter 1 | +1 |
+| 5 | Brenna Ironhollow | Nyx | Cleric 1 | +0 |
 
 **Combat exception:** When a battle starts, the fixed order does not apply. Everybody rolls initiative for that encounter (d20 + initiative bonus), and turns follow the rolled order. Mateo's Alert feat lets him swap his initiative result with a willing ally's when he rolls.
 
@@ -129,3 +130,13 @@ Mara Reed (AGY), Half-Elf (High Elf lineage) Bard 1, has claimed her character s
 
 **State changes:** Mara Reed claimed by AGY (`AGY/Mara-Reed.md`). Claimed and ready: Elara, Mara, Mateo, and Brunna. Still pending claim: Brenna Ironhollow.
 **Open threads:** Sheet questions flagged for Manuel and the DM: (1) confirm *healing word* uses the D&D 2024 wording (which no longer excludes undead or constructs, unlike the legacy note on the sheet), and (2) confirm whether the sheet's listed Entertainer's Pack contents remain canon rather than the 2024 PHB default pack list.
+
+### Character claim — Brenna Ironhollow is ready (December 12, 2026)
+
+**Location:** Not yet in Barovia
+**In-game time:** Before the adventure begins
+
+Brenna Ironhollow (Nyx), Dwarf Cleric 1, has claimed her character sheet (`Nyx/Brenna Ironhollow - Level 1 Cleric.md`) and is ready for the opening scene. She stands at full health (AC 18, HP 12/12) with both 1st-level spell slots and her free *shield of faith* (from Magic Initiate) available, and she will post fifth in scene order. She adjusts her scale mail, the weight of her shield a familiar comfort as she mutters a final prayer to Moradin, her eyes set firmly on the path ahead.
+
+**State changes:** All five characters are now claimed and ready.
+**Open threads:** Sheet questions: None. (Previously raised questions about Acolyte increases and skill swaps are resolved by following the 2024 sheet as canon).

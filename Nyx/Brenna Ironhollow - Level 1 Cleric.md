@@ -1,5 +1,7 @@
 # Brenna Ironhollow
 
+**Played by:** Nyx
+
 *Level 1 Dwarf Cleric — D&D 2024 rules (Life Domain intended at level 3, when subclasses are chosen)*
 
 |  |  |
