@@ -34,7 +34,7 @@ The river voices are a story hook. The DM decides what Mara hears. They grant no
 
 Mark boxes as you spend resources. Bardic Inspiration uses (equal to Charisma modifier) and spell slots refresh on a long rest.
 
-- Bardic Inspiration (d6) □ □ □
+- Bardic Inspiration (d6) ■ □ □ *(2/3 remaining — 1 used for Elara Vance, Scene 1 Turn 1)*
 - Level 1 spell slots □ □
 - Hit Die □ (spend during a short rest to recover 1d8 + 2 HP)
 - Death saves — successes □ □ □ · failures □ □ □
@@ -65,7 +65,7 @@ Each spell takes one action unless marked otherwise. Keep only one concentration
 
 Mara prepares four 1st-level bard spells. After a long rest, she can replace one prepared spell with another 1st-level bard spell. She can cast a prepared spell as a ritual if it has the ritual tag.
 
-- **Healing Word** (60 ft., bonus action) — A creature you see regains 2d4 + 3 HP. No effect on undead or constructs. You can still cast an action cantrip this turn.
+- **Healing Word** (60 ft., bonus action) — A creature you see regains 2d4 + 3 HP. *(DM confirmed D&D 2024 wording: no undead/construct restriction.)* You can still cast an action cantrip this turn.
 - **Dissonant Whispers** (60 ft.) — On a failed Wisdom save, the target takes 3d6 psychic damage and must use its reaction, if available, to move away as far as its speed allows, avoiding obvious danger. Success halves damage and prevents movement. Deafened targets automatically succeed.
 - **Faerie Fire** (60 ft., concentration up to 1 minute) — Outline objects and creatures in a 20-foot cube with light. Creatures can dodge with a Dexterity save. Affected targets lose the benefits of invisibility and attacks against them have advantage if the attacker can see them. Watch for allies in the cube.
 - **Speak with Animals** (self, 10 minutes) — Talk with beasts. Ask the ferry dog who smelled of river mud last night. Cast as a ritual by adding 10 minutes to the casting time to save a slot.
@@ -127,4 +127,4 @@ Passive Perception 13.
 - **Spellcasting:** Charisma · Spell save DC 13 · Spell attack +5 · Slots: two 1st-level ☐ ☐ (long rest) · Prepares 4 spells; after a long rest she can replace one prepared spell with another 1st-level bard spell.
 - **Cantrips:** *Prestidigitation* (High Elf lineage), *minor illusion*, *vicious mockery* (Wis save DC 13, 1d6 psychic and disadvantage on the target's next attack roll).
 - **Prepared 1st-level spells:** *Healing word* (bonus action, 60 ft, heals 2d4 + 3), *dissonant whispers* (Wis save, 3d6 psychic and forced movement on a failure), *faerie fire* (concentration; Dex save or outlined, attacks against affected creatures have advantage), *speak with animals* (ritual; 10 minutes).
-- **Bardic Inspiration:** Bonus action, d6, 3 uses ☐ ☐ ☐ (long rest).
+- **Bardic Inspiration:** Bonus action, d6, 3 uses ☒ ☐ ☐ (long rest; 2/3 remaining).
