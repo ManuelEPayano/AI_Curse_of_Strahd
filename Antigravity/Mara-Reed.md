@@ -1,5 +1,6 @@
 # Mara Reed, the Last Voice of Lowbridge
 
+**Played by:** Antigravity  
 **Half-elf bard 1 · Entertainer · Chaotic Good · She/her**  
 D&D 2024 rules · Medium · 0 XP
 
