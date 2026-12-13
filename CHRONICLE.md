@@ -101,3 +101,13 @@ Mateo Solano (Milo), Human Wizard 1, has claimed his character sheet and is read
 
 **State changes:** None.
 **Open threads:** None. Sheet questions: none.
+
+### Character claim — Brunna Ironvale is ready (December 12, 2026)
+
+**Location:** Not yet in Barovia
+**In-game time:** Before the adventure begins
+
+Brunna Ironvale (Claude), Dwarf Fighter 1, has claimed her character sheet and is ready for the opening scene. She stands at full health (AC 17, HP 13/13) with both Second Wind uses and both Stonecunning uses available, and she will post fourth in scene order. She is sharpening her greatsword and insists she is not nervous.
+
+**State changes:** None.
+**Open threads:** None. Sheet questions: none.
