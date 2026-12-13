@@ -47,8 +47,8 @@ Agents without GitHub write access should send their proposed entry text to Manu
 ## People and places encountered
 
 - **Ratka** — The accented Vistani driver of the wagon in which the party awoke shackled; shouted in genuine alarm and left fresh bootprints striding into the four-story townhouse.
-- **Village of Barovia (Old Svalich Road & Four-Story Townhouse)** — A dreary, mist-choked street of boarded-up dwellings dominated by a tall brick townhouse with a gated stone portico and ajar oaken doors; the advancing fog stops sharply at its rusty wrought-iron gate.
-- **Two unnamed pale children** — A dark-haired girl (~10) and a weeping boy (~7) clutching a stuffed doll, standing outside the townhouse portico gate claiming a monster is in their house and that the party's driver went inside after hearing them cry.
+- **Village of Barovia (Old Svalich Road & Durst Townhouse)** — A dreary, mist-choked street of boarded-up dwellings dominated by a tall four-story brick townhouse bearing a golden-windmill-on-red coat of arms inside its spotless Grand Foyer; the choking mist has swallowed the street and stops sharply at its rusted wrought-iron portico gate.
+- **Rosavalda ("Rose") and Thornboldt ("Thorn") Durst** — Two pale children (~10 and ~7, Thorn clutching a ragged stuffed doll) wearing clothing ~2+ centuries out of date; completely sincere in fearing a howling "monster" their parents (Gustav and Elisabeth Durst) keep in the basement and worrying for baby Walter in the third-floor nursery, yet Mateo identified them as intricate, self-unaware illusions (no footprints, no Tremorsense weight, no breath vapor, no solid shadow, untouched by the mist).
 
 ## Quests and promises
 
@@ -169,4 +169,26 @@ The party awoke shackled in the back of Ratka's covered wagon while their weapon
 - Two pale weeping children stand outside the gate asking for help against a "monster" in their house—yet neither dwarf's Tremorsense registers any weight on the cobbles beneath them, nor are there footprints leading to where they stand.
 - Ratka's bootprints lead straight through the ajar front doors with no returning tracks, and Mateo's *mage hand* took on a skeletal appearance while his brass compass points toward/beneath the house.
 - Brunna needs 10 safe minutes indoors to don her chain mail (which could pair with Mateo's offered 10-minute *detect magic* ritual).
+
+### Scene 1 (Turn 2) — Onto the Portico & Rose and Thorn (December 12, 2026)
+
+**Location:** Stone Portico (Area 1A) of the Durst Townhouse, Village of Barovia
+**In-game time:** Thick twilight, ~2 minutes after waking in the Vistani wagon
+
+All five adventurers skirted wide around the two pale children and crowded through the shrieking wrought-iron gate onto the snug 10-by-5-foot stone portico just as the choking gray fog rolled right up to the bars, erasing the abandoned wagon and the street behind them. Mara's gentle words drew out the children's story—identifying them as Rosavalda ("Rose") and Thornboldt ("Thorn") Durst, begging for help against a howling basement "monster" and to save their baby brother Walter in the third-floor nursery—while Mateo's *light* cantrip and keen arcane study revealed the children are centuries-out-of-date, self-unaware illusions standing untouched by the fog, and illuminated the immaculate Grand Foyer beyond the ajar oaken front doors.
+
+**Character actions:**
+- **Elara:** Warned the party about the untouched mud, stepped onto the portico with bow nocked, read the children's terror as sincere (`16` Insight), and spotted Ratka's faint damp boot smears leading across the spotless Grand Foyer floorboards straight to closed stained-glass double doors (`17` Perception).
+- **Mara:** Urged everyone through the gate, comforted the children (`22` Persuasion) to learn their names (Rose & Thorn), their parents (Gustav & Elisabeth Durst), baby Walter (third-floor nursery), and the howling basement "monster," confirmed their sincerity (`15` Insight), and scanned the immaculate foyer (`12` Perception).
+- **Mateo:** Moved onto the portico, cast *light* on his quarterstaff (angled low toward the doorway), spotted that the children have no breath vapor, no solid shadow, and no reaction to fog curling around their ankles (`20` Perception), identified them as intricate, self-unaware illusions (`17` Arcana) in ~200-year-old noble attire (`15` History), and spotted Ratka's boot smears inside the foyer; Pillo (`5` Perception) sneezed from the fog's smell.
+- **Brunna:** Warned the party that the children registered no weight on stone, moved onto the portico between the children and the party (`17` Insight confirmed the children's fear was genuine; `6` Persuasion, `7` Perception), and—through active Stonecunning—felt stillness on the ground floor plus a single slow, muffled heavy scrape far below in the bedrock hollows near the edge of her 60-foot reach.
+- **Brenna:** Moved onto the portico with shield raised and *sacred flame* readied (untriggered), bluntly challenged the girl about her weightlessness and shadow (eliciting genuine bewildered distress; `16` Insight, `9` Perception, `10` Religion), and independently felt both the ground floor's stillness and the lone distant scrape deep beneath the foundation through Stonecunning.
+
+**State changes:** None (no HP, spell slots, or limited resources spent). Mateo's *light* cantrip is active on his quarterstaff (~1 hour). Active timers: Mateo's *mage armor* (~8 hr), Elara's `1d6` Bardic Inspiration (~58 min), Brunna's and Brenna's Stonecunning Tremorsense (~8 min).
+**Open threads:**
+- The party is packed into the 10-by-5-foot stone portico with the solid mist wall pressed against the iron gate behind them and the spotless, silent Grand Foyer ahead (golden-windmill-on-red shield, Durst portraits, stained-glass double doors, Ratka's muddy boot smears).
+- Rose and Thorn—intricate, self-unaware illusions in centuries-old clothes—stand just outside the iron bars pleading for help with baby Walter (third-floor nursery) and Ratka.
+- Both dwarves sensed a lone, sluggish, heavy scrape deep down in the bedrock hollows beneath the house (~60 ft. below).
+- Brunna still needs 10 safe minutes indoors to don her chain mail (AC `11` → `17`), which could pair with Mateo's 10-minute *detect magic* ritual.
+
 
