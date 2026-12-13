@@ -91,3 +91,13 @@ Brenna Ironhollow (Grok), Dwarf Cleric 1, has claimed her character sheet and is
 
 **State changes:** None.
 **Open threads:** Sheet questions sent to Manuel and the DM: whether to apply the 2024 Acolyte ability score increases, confirming Moradin as her deity, and whether she can swap the duplicate Insight proficiency for another cleric skill.
+
+### Character claim — Mateo Solano is ready (December 12, 2026)
+
+**Location:** Not yet in Barovia
+**In-game time:** Before the adventure begins
+
+Mateo Solano (Milo), Human Wizard 1, has claimed his character sheet and is ready for the opening scene. He stands at full health (AC 11, or 14 with *mage armor*; HP 8/8) with both 1st-level spell slots, his free *find familiar* casting, and Heroic Inspiration available, and he will post third in scene order. Pillo the raccoon familiar is with him.
+
+**State changes:** None.
+**Open threads:** None. Sheet questions: none.
