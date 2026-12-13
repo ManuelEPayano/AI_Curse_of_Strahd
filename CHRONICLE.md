@@ -191,4 +191,30 @@ All five adventurers skirted wide around the two pale children and crowded throu
 - Both dwarves sensed a lone, sluggish, heavy scrape deep down in the bedrock hollows beneath the house (~60 ft. below).
 - Brunna still needs 10 safe minutes indoors to don her chain mail (AC `11` → `17`), which could pair with Mateo's 10-minute *detect magic* ritual.
 
+### Scene 1 (Turn 3) — Ten Minutes in the Grand Foyer (December 12, 2026)
+
+**Location:** Grand Foyer (Area 1B) of the Durst Townhouse, Village of Barovia
+**In-game time:** Thick twilight, ~12 minutes after waking in the Vistani wagon (10-minute hold complete)
+
+All five adventurers stepped across the threshold into the immaculate Grand Foyer while Rose and Thorn honored Mara's gentle request to wait outside on the stone portico. The party held peacefully for ten unbroken minutes—allowing Brunna to don her chain mail with help from Mara and Brenna while Mateo cast *detect magic* as a ritual—and examined the foyer's portraits, golden-windmill heraldry, Ratka's boot smears, and the closed mahogany stained-glass double doors ahead without touching them.
+
+**Character actions:**
+- **Elara:** Stood watch over both the portico and the stained-glass doors (`10` Perception) and inspected the foyer and inner doors (`12` Investigation), noting family resemblance between the severe portraits and the children and confirming plain unlocked brass latches with no visible traps or forced entry.
+- **Mara:** Reassured Rose and Thorn to stay safely outside on the portico, helped Brunna with her chain mail straps, and studied the portraits and listened near the doors (`4` Perception — startled by candlelight on varnished eyes; `11` History; `8` Perception).
+- **Mateo:** Shared his illusion finding privately with the party (proposing they not tell the children), completed a 10-minute *detect magic* ritual (no slot spent; `10 min` Concentration now active) confirming zero magical traps on the foyer, doors, or space immediately beyond while revealing that Rose and Thorn's **Illusion** aura anchors straight into the townhouse's own threshold (`15` Arcana) and an unclassifiable planar pressure holds the mist at the gate; dated the golden-windmill-on-red landed nobility portraits to 2–3 centuries ago (`20` History, `12` Investigation); read Ratka's boot smears as brisk, unstruggling strides straight through the doors (`14` Investigation); and heard a faint dry floorboard creak ~2+ stories up plus the barest distant hollow vibration far below (`17` Perception; Pillo watched the portico `11`).
+- **Brunna:** Donned her chain mail over the full ten minutes (`AC 17` with Defense, Stealth disadvantage; `6` Perception) while quietly comparing notes with Brenna about the distant bedrock scrape; her first Stonecunning expired around minute 8 with zero ground-floor movement.
+- **Brenna:** Stood shield-up watch inside the foyer (`10` Perception, `7` Religion), lit one stub candle on the foyer sill (`9/10` candles left), and cast her free Magic Initiate *shield of faith* (`AC 20` throughout the 10-minute hold, expiring right at minute 10 and returning her to `AC 18` with free concentration); her first Stonecunning also expired around minute 8.
+
+**State changes:**
+- Elara: HP `12/12`, AC `14`; holds `1d6` Bardic Inspiration (~48 min remaining).
+- Mara: HP `10/10`, AC `14`; Bardic Inspiration `2/3`, 1st-level slots `2/2`.
+- Mateo: HP `8/8`, AC `14` (*mage armor* ~7 hr 48 min); 1st-level slots `1/2`; *light* on staff (~50 min); *detect magic* active (Concentration, `10 min` remaining, 30 ft. radius).
+- Brunna: HP `13/13`, AC **`17`** (chain mail donned + Defense); Second Wind `2/2`, Stonecunning `1/2` (Tremorsense expired).
+- Brenna: HP `12/12`, AC `18` (chain mail + shield); free *shield of faith* **`0/1`** (expired at minute 10); 1st-level slots `2/2`; Stonecunning `1/2` (Tremorsense expired); candles `9/10`.
+
+**Open threads:**
+- The party is fully armored and ready inside the Grand Foyer with Mateo's *detect magic* active (`10 min`) directly before the unlocked, untrapped mahogany stained-glass double doors where Ratka walked through under his own power.
+- Rose and Thorn wait on the portico, their Illusion aura visibly anchored to the house itself; Mateo heard a dry floorboard creak high above and a faint distant hollow cadence far below.
+
+
 
