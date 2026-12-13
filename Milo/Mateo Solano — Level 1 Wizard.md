@@ -131,7 +131,7 @@ All other skills use their plain ability modifier.
 | **Mage armor** | AC becomes 13 \+ Dexterity (14 total) for 8 hours | No |
 | **Shield** | Reaction: \+5 AC until your next turn, and you take no damage from *magic missile* | No |
 | **Magic missile** | Three darts that always hit, 1d4 \+ 1 force damage each | No |
-| **Sleep** | Creatures in a 5-ft sphere make a Wisdom save or fall unconscious for 1 minute | No |
+| **Sleep** | Creatures in a 5-ft-radius sphere make a Wisdom save or become Incapacitated until the end of their next turn, repeating the save then or falling Unconscious (concentration, up to 1 minute) | No |
 | **Detect magic** | Sense magic within 30 ft for up to 10 minutes (concentration) | Yes |
 | **Comprehend languages** | Understand any spoken or written language for 1 hour | Yes |
 

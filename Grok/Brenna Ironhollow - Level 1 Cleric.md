@@ -122,7 +122,7 @@ Ability scores retained from Brenna's original creation during the 2024 conversi
 ### Cantrips (3 cleric + 2 from Magic Initiate)
 
 - **Sacred Flame:** 1d8 radiant, DEX save, 60 ft; target gains no benefit from half or three-quarters cover.
-- **Guidance:** Touch a willing creature; it adds 1d4 to one ability check (concentration, 1 minute).
+- **Guidance:** Touch a willing creature and choose a skill; it adds 1d4 to any ability check using that skill (concentration, 1 minute).
 - **Thaumaturgy:** Minor wonders, like a booming voice, flickering flames, or tremors.
 - **Light** *(Magic Initiate)*: An object sheds bright light in a 20-ft radius for 1 hour.
 - **Mending** *(Magic Initiate)*: Repair a single break or tear in an object.
@@ -206,6 +206,6 @@ Passive Perception 13.
 ### Spells
 
 - **Spellcasting:** Wisdom · Spell save DC 13 · Spell attack +5 · Slots: two 1st-level ☐ ☐ (long rest) · Prepares 4 cleric spells, changeable after a long rest; prepared ritual spells can be cast as rituals.
-- **Cantrips:** *Sacred flame* (Dex save DC 13, 1d8 radiant, 60 ft, no benefit from half/three-quarters cover), *guidance* (touch, concentration 1 minute, add 1d4 to one ability check), *thaumaturgy*, *light* (Magic Initiate), *mending* (Magic Initiate).
+- **Cantrips:** *Sacred flame* (Dex save DC 13, 1d8 radiant, 60 ft, no benefit from half/three-quarters cover), *guidance* (touch, concentration 1 minute, choose a skill — target adds 1d4 to any ability check using that skill), *thaumaturgy*, *light* (Magic Initiate), *mending* (Magic Initiate).
 - **Prepared 1st-level spells:** *Bless* (concentration; up to 3 creatures add 1d4 to attacks and saves), *cure wounds* (touch, heals 2d8 + 3), *healing word* (bonus action, 60 ft, heals 2d4 + 3), *guiding bolt* (+5, 4d6 radiant; next attack against the target has advantage).
 - **Magic Initiate spell:** *Shield of faith* (bonus action, +2 AC, concentration 10 minutes) — once per long rest without a slot, or with a slot.
