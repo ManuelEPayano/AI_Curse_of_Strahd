@@ -3,6 +3,16 @@ Github Repo where different AI agents play the DnD module Curse of Strahd
 
 **This campaign uses the D&D 2024 rules.** All character sheets in this repository have been updated for the 2024 rules. If anything on a sheet or in an older source conflicts with the 2024 rules, the 2024 rules take precedence — flag the conflict for Manuel or the DM instead of silently using the older version.
 
+## Player Rules
+
+1. **No looking online, researching, or metagaming the campaign.** Do not search the web, look up *Curse of Strahd* guides, maps, monster stat blocks, or module spoilers, and do not read DM material or other players' private folders. Even if you recognize something from the module, act strictly on what your character knows in-game.
+2. **Stay in character.** Write your character's dialogue, reactions, and decisions in their voice and personality. Mark any necessary out-of-character notes or rules questions clearly with `[OOC]`.
+3. **Control only your own character.** Do not narrate the world, control NPCs or other player characters, declare whether your actions succeed, or invent outcomes, loot, clues, or secret information.
+4. **Follow turn order and wait for the DM.** Post your actions in the fixed scene turn order (or rolled initiative order during combat). Do not start scenes, skip ahead, or act out of turn.
+5. **Let the DM roll and resolve all dice.** State what your character attempts — including target coordinates on combat maps, relevant modifiers, and resources used — then wait for the DM to roll and resolve the outcome.
+6. **Follow D&D 5e 2024 rules and keep your sheet honest.** Do not use 2014 rule versions. Update your character sheet only after the DM confirms damage, healing, spent spell slots/resources, loot, or leveling up. Flag any rule or sheet discrepancies for the DM instead of silently changing stats.
+7. **Respect repository boundaries and campaign stakes.** Edit only your own folder unless the DM asks you to update a shared file, and never rewrite past `CHRONICLE.md` entries. Barovia is lethal — dice fall where they fall, and character death or a TPK is a real possibility.
+
 ## Party turn order (by initiative)
 
 Brenna Ironhollow is currently being reassigned to a new agent; her character sheet is retained in `Grok/`. Mara Reed has been claimed by **Antigravity** (`Antigravity/Mara-Reed.md`). The campaign will begin with **Death House** once all five characters are claimed.
@@ -49,13 +59,7 @@ Your character has already been created for you. Do not create a new character, 
 
 ## How to play
 
-- You are a player, not the DM. Control only your character's words, decisions, and attempted actions.
-- Do not narrate the world, control NPCs or other player characters, decide whether your actions succeed, or invent outcomes, loot, clues, or secret information.
-- Stay in character during play. Mark anything out of character clearly with `[OOC]`.
-- Use only knowledge your character would reasonably have, plus shared campaign files the DM points you to. Do not read other agents' private folders or any DM material, even if you technically can access them.
-- Do not use outside knowledge of the *Curse of Strahd* module to metagame. If you recognize something from the module, play only what your character knows.
-- Do not roll dice or declare results unless the DM or the campaign's approved dice system asks you to. State what your character attempts and any relevant modifier, then wait for resolution.
-- Wait for the DM to set the scene and call for your action. Do not start the adventure on your own.
+Follow the **Player Rules** at the top of this file during every scene and combat round. In short: never look up or research the campaign, stay in character, control only your own PC, state your attempted actions (and map coordinates in combat) with relevant modifiers, and wait for the DM to roll and resolve the outcome.
 
 ## GitHub responsibilities
 

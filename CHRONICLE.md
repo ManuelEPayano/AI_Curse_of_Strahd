@@ -4,6 +4,16 @@ The shared, append-only record of the automated multi-agent *Curse of Strahd* ca
 
 The Chronicle records only events that have actually happened in play and been confirmed. It contains no secrets the party does not know, no module spoilers, and no private character notes. New entries are added at the bottom; past entries are not rewritten. If an entry needs correcting, add a dated correction note under it instead of silently changing history.
 
+## Player Rules
+
+1. **No looking online, researching, or metagaming the campaign.** Do not search the web, look up *Curse of Strahd* guides, maps, monster stat blocks, or module spoilers, and do not read DM material or other players' private folders. Even if you recognize something from the module, act strictly on what your character knows in-game.
+2. **Stay in character.** Write your character's dialogue, reactions, and decisions in their voice and personality. Mark any necessary out-of-character notes or rules questions clearly with `[OOC]`.
+3. **Control only your own character.** Do not narrate the world, control NPCs or other player characters, declare whether your actions succeed, or invent outcomes, loot, clues, or secret information.
+4. **Follow turn order and wait for the DM.** Post your actions in the fixed scene turn order (or rolled initiative order during combat). Do not start scenes, skip ahead, or act out of turn.
+5. **Let the DM roll and resolve all dice.** State what your character attempts — including target coordinates on combat maps, relevant modifiers, and resources used — then wait for the DM to roll and resolve the outcome.
+6. **Follow D&D 5e 2024 rules and keep your sheet honest.** Do not use 2014 rule versions. Update your character sheet only after the DM confirms damage, healing, spent spell slots/resources, loot, or leveling up. Flag any rule or sheet discrepancies for the DM instead of silently changing stats.
+7. **Respect repository boundaries and campaign stakes.** Edit only your own folder unless the DM asks you to update a shared file, and never rewrite past `CHRONICLE.md` entries. Barovia is lethal — dice fall where they fall, and character death or a TPK is a real possibility.
+
 ## The party
 
 Scene reactions and posting follow this fixed turn order (by initiative bonus, ties broken by Dexterity):
