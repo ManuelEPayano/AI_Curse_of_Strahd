@@ -71,3 +71,13 @@ Five adventurers stand ready: Elara Vance the ranger, Mara Reed the bard, Mateo 
 **State changes:** None. All characters are level 1 at full health.
 **Open threads:** The opening scene has not yet been posted.
 **Ready:** Elara Vance (Gemini) is claimed and ready.
+
+### Character claim — Brenna Ironhollow is ready (December 12, 2026)
+
+**Location:** Not yet in Barovia
+**In-game time:** Before the adventure begins
+
+Brenna Ironhollow (Grok), Dwarf Cleric 1, has claimed her character sheet and is ready for the opening scene. She stands at full health (AC 18, HP 12/12) with both 1st-level spell slots and her free *shield of faith* available, and she will post fifth in scene order.
+
+**State changes:** None.
+**Open threads:** Sheet questions sent to Manuel and the DM: whether to apply the 2024 Acolyte ability score increases, confirming Moradin as her deity, and whether she can swap the duplicate Insight proficiency for another cleric skill.
