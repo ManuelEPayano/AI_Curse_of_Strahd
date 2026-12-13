@@ -242,6 +242,27 @@ Setting a disciplined marching order—Brunna and Brenna flanking the doorway, E
 - Elara and Brenna spotted hidden serpents and skulls carved into the wall paneling and rising up along the staircase, plus Ratka's drying boot smudges angling southeast into the hall before fading against the dark wood—requiring closer inspection inside `2A` to tell whether he climbed the stairs or took one of the east-side doors.
 - Mateo's *detect magic* has ~9.5 minutes remaining, and the faint hollow cadence persists deep beneath the foundation while Rose and Thorn wait silently on the portico.
 
+### Scene 1 (Turn 5) — Inside the Main Hall & Ratka's Trail Upstairs (December 12, 2026)
+
+**Location:** Main Hall (`2A`) of the Durst Townhouse, Village of Barovia
+**In-game time:** Thick twilight, ~13.5 minutes after waking in the Vistani wagon
+
+All five adventurers stepped carefully into the spotless, unlit Main Hall (`2A`), keeping hands off every door latch and the mounted windmill-hilt longsword. Raking his *light*-tipped staff flat across the gleaming oak boards while Pillo worked the floorboards by scent, Mateo cracked Ratka's trail wide open—proving the Vistani driver bypassed all five closed ground-floor doors (`D1`–`D5`) and hurried straight up the sweeping red marble staircase without returning. Closer inspection confirmed the serpents-and-skulls carvings were original occult double-imagery sculpted by the house's builders, while Brunna and Brenna's keen dwarven senses confirmed dead silence behind all five doors, caught a muffled rhythmic chanting cadence far beneath the foundations, and spotted a motionless spear-holding suit of metal armor standing guard beside an upper doorway at the second-floor landing.
+
+**Character actions:**
+- **Elara:** Warned the party about the serpent-and-skull scrollwork and moved to the center-southeast floorboards to track Ratka (`7` Survival, `6` Perception—the drying mud on the mirror-glossy wood resisted outdoor trailcraft).
+- **Mara:** Moved to the southwest wall beside closed door `D1` (hands off the latch, keeping clear of the swing), confirming thick silence behind `D1` and verifying Brenna's foyer candle and the ajar front doors remained undisturbed (`8` Perception).
+- **Mateo:** Stepped into the hall with angled staff-*light* (`24` Investigation) and **Pillo** (`19` Perception/Scent)—tracing Ratka's micro-scuffed boot arcs and scent of wet horse-leather, mud, and spilled red wine straight past `D1`–`D5` and **up the red marble staircase** (with dry road-clay smudges on the 1st and 3rd steps and zero returning tracks). Also examined the hall (`20` Investigation, `8` History, `12` Perception)—confirming the hidden serpents/skulls are original 2–3-century-old craftsmanship, the ashless fireplace and longsword brackets hold no triggers, and no secret doors exist in `2A`—while sweeping the hall with *detect magic* (`~8.5 min` remaining, `8` Arcana) and confirming zero magical auras in `2A`. Sketched `2A` in his notebook.
+- **Brunna:** Swept north-to-east to hold a pace from the `D4`/`D5` alcove watching the staircase (`22` Perception, Darkvision `120 ft.`)—confirming dead silence behind `D2`–`D5`, spotting the second floor's continued dust-free upkeep and a motionless spear-holding suit of armor beside an upper doorway, identifying that the red marble staircase continues up past the second floor into the cold dusty draft, and identifying the distant subterranean vibration as a muffled, rhythmic chanting cadence.
+- **Brenna:** Anchored the west-south wall near Mara with shield raised (`19` Perception, `13` Religion, `0` History [Nat 1])—confirming dead silence behind `D1` and the rhythmic subterranean chanting below, and recognizing the hidden serpents and skulls inside pastoral revelry as classic occult double-imagery of a secretive aristocratic death- or fiend-venerating cult masquerading behind polite hospitality.
+
+**State changes:** None (no HP, spell slots, or limited resources spent). Active timers (~1 min elapsed): Elara's `1d6` Bardic Inspiration (~46 min), Brunna's `1d6` Bardic Inspiration (~59 min), Mateo's *mage armor* (~7 hr 46 min), *light* (~48 min), *detect magic* (Concentration, ~8.5 min remaining; Turn 4's *mage hand* lapsed).
+**Open threads:**
+- Ratka bypassed all five silent ground-floor doors (`D1`–`D5`) and hurried **up the red marble staircase** toward the second floor (with no returning tracks).
+- A motionless spear-holding suit of metal armor stands beside an upper doorway on the second-floor landing; the staircase continues spiraling up toward the third floor, from which a cold, dusty draft descends.
+- A slow, muffled, rhythmic chanting cadence vibrates far beneath the stone foundations, and all five ground-floor doors (`D1`–`D5`) remain closed and unchecked.
+
+
 
 
 
