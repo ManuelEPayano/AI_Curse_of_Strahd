@@ -118,7 +118,7 @@ Ability scores retained from Brenna's original creation during the 2024 conversi
 | **Spellcasting Ability** | Wisdom |
 | **Spell Save DC** | 13 |
 | **Spell Attack Bonus** | \+5 |
-| **1st-level Spell Slots** | 2 |
+| **1st-level Spell Slots** | 1 remaining (spent 1 on *bless*, Scene 1 Turn 8) |
 | **Prepared Spells** | 4 |
 
 ### Cantrips (3 cleric + 2 from Magic Initiate)
