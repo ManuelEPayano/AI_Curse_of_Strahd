@@ -356,4 +356,26 @@ Mateo's *fire bolt* scorched the dormant black plate armor awake, drawing it for
 **Open threads:**
 - **Combat Round 2** begins with **Elara (`21`) → Brenna (`16`) → Mateo (`15`)** up before the Animated Armor (`14`).
 
+### Scene 1 (Combat Round 2) — Animated Armor Destroyed (December 13, 2026)
+
+**Location:** Third-Floor Balcony (`Area 11`), Durst Townhouse
+**In-game time:** Thick twilight, ~15.5 minutes after waking — Combat complete
+
+Before the Animated Armor could swing a second time, Elara, Brenna, and Mateo dismantled it in a rapid flurry on the top marble step: Elara drew twin shortswords and drove a *Hunter's Mark* strike through the dented breastplate, Brenna crushed its chest inward with a thunderous critical hit from her warhammer, and Mateo finished the staggering construct with a *fire bolt* straight through its cracked visor. The black plate collapsed into a lifeless smoking heap—leaving the entire party unharmed and in full control of the dusty Third Floor Balcony (`Area 11`).
+
+**Round 2 actions (rolled Initiative order):**
+- **Elara (`21`, `G5`):** Slung longbow, drew twin shortswords; main-hand **hit** (`18`) for **`7` piercing** (w/ *Hunter's Mark*, triggering Vex); off-hand (Advantage) missed (`9`, `9`).
+- **Brenna (`16`, `F5`):** Warhammer **CRITICAL HIT (`Nat 20`, total `27` w/ *Bless*)** for **`11` bludgeoning damage**, leaving the armor hanging by a thread (kept *Bless* Concentration intact).
+- **Mateo (`15`, `D7 → H5 → D7`):** Stepped up and **hit** with *fire bolt* (`19`) for **`6` fire damage**, **destroying the Animated Armor** (`0 HP`).
+
+**State changes:**
+- **XP Awarded:** **`+40 XP` each** (`200 XP` total ÷ `5`; all 5 PCs now at `40/300 XP`).
+- **HP:** All 5 characters remain at **full HP** (zero damage taken).
+- Combat ended; returning to fixed turn order (`Elara → Mara → Mateo → Brunna → Brenna`).
+
+**Open threads:**
+- The dusty **Third Floor Balcony (`Area 11`)** is clear, with four closed doors (`T1` windmill stained-glass double doors, `T2`, `T3`, `T4`) and the **concealed west-wall secret door (`S`)** where Ratka's dusty bootprints end.
+- Active timers: Mateo's *detect magic* (`~6 min 45 sec`), Brenna's Stonecunning Tremorsense (`~9 min`), Brenna's *Bless* (`~48 sec`), Elara's *Hunter's Mark* (`~59.5 min`).
+
+
 
