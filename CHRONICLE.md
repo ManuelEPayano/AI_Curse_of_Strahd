@@ -333,3 +333,27 @@ Elara whispered her reconnaissance of the third-floor balcony and west-wall secr
 **Open threads:**
 - **Combat Round 1** against the **Animated Armor** on `Area 11` is underway; top-of-round order is **Elara (`21`) → Brenna (`16`) → Mateo (`15`)** before the armor acts at `14`.
 
+### Scene 1 (Combat Round 1) — Clash on the Red Marble Stairs (December 13, 2026)
+
+**Location:** Third-Floor Balcony (`Area 11`) & Red Marble Staircase, Durst Townhouse
+**In-game time:** Thick twilight, ~15 minutes after waking — Combat Round 1 complete
+
+Mateo's *fire bolt* scorched the dormant black plate armor awake, drawing it forward onto the top marble step (`F4`) where Brenna's raised shield deflected both of its heavy iron slams without a scratch. Brunna surged up beside the construct and tore a deep, sparking gouge across its breastplate with her greatsword, leaving the armor visibly wounded as Mara's *faerie fire* lit the west balcony in pale blue—though the construct twisted free of the spell's outline.
+
+**Round 1 actions (rolled Initiative order):**
+- **Elara (`21`, `G5`):** Cast *Hunter's Mark* (`1/2` free Favored Enemy casts left, Concentration) on the Animated Armor; Longbow missed (`17` vs AC `18`).
+- **Brenna (`16`, `G6 → F5`):** Advanced to `F5` with shield raised, maintaining *Bless* Concentration (`+1d4` on Brenna, Brunna, Mara) and readying a warhammer strike that missed (`Nat 1`) as the armor closed.
+- **Mateo (`15`, `F7 → H5 → D7`):** Peeked around the stair curve, **hit** with *fire bolt* (`23`) for **`2` fire damage** (awakening the construct), and retreated to `D7`.
+- **Animated Armor (`14`, `D3 → F4`):** Strode onto the top marble step and swung twice at Brenna (`AC 18`); **both Slams missed (`14`, `14`)**.
+- **Brunna (`10`, `F6 → G4`):** Charged around Elara to `G4` beside the armor and **hit** with her greatsword (`23` w/ *Bless*) for **`12` slashing damage** (Savage Attacker), leaving the construct Wounded.
+- **Mara (`8`, `E7 → F6 → E7`):** Cast *faerie fire* (`1st-level slot`, `1/2` left) on `C1:F4` cleanly excluding all allies; the armor rolled a **Nat 20** DEX save and shed the outline, leaving only the west balcony walls and floor glowing dim blue.
+
+**State changes:**
+- Elara: Free *Hunter's Mark* `1/2` remaining (Concentration active on `BA`).
+- Mara: **1st-level spell slots `1/2`** remaining.
+- All 5 PCs remain at **full HP**; the Animated Armor has taken `14` total damage (`Wounded`).
+
+**Open threads:**
+- **Combat Round 2** begins with **Elara (`21`) → Brenna (`16`) → Mateo (`15`)** up before the Animated Armor (`14`).
+
+
