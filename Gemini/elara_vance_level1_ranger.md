@@ -15,7 +15,7 @@
 | **Class & Level** | Ranger 1 |
 | **Background** | Guide (converted from Outlander) |
 | **Alignment** | Neutral Good |
-| **Experience Points** | 0 XP (Next Level: 300 XP) |
+| **Experience Points** | 40 XP (Next Level: 300 XP) |
 | **Proficiency Bonus** | \+2 |
 
 ---
