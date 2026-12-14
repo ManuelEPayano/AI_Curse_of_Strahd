@@ -308,3 +308,28 @@ Holding formation on the spotless Second Floor landing while Brenna tapped her f
 - Dormant **animated black plate armor** stands sentinel against the north wall of the dusty **Third Floor Balcony (`Area 11`)**, ~10 ft. off the top marble step, guarding the narrow 10-ft.-wide passage west toward closed doors `T3`/`T4` and the **concealed west-wall secret door (`S`)** where Ratka's dusty bootprints end.
 - East of the third-floor stairs sit closed windmill stained-glass double doors (`T1`) and single door (`T2`); below on the spotless Second Floor (`Area 6`) remain silent closed doors `U1`–`U3`.
 - Combat has not yet begun—the party holds full tactical initiative with ~7 minutes left on Mateo's *detect magic* and 10 minutes on Brenna's Stonecunning Tremorsense.
+
+### Scene 1 (Turn 8) — Preparations & Ambush at the Third-Floor Balcony (December 13, 2026)
+
+**Location:** Second Floor Upper Hall (`Area 6`) & Third-Floor Red Marble Stairs into the Dusty Balcony (`Area 11`), Durst Townhouse
+**In-game time:** Thick twilight, ~15 minutes after waking — **Combat Round 1 begins**
+
+Elara whispered her reconnaissance of the third-floor balcony and west-wall secret door down the stairwell while Mara shared her portrait findings, gave Brenna her final Bardic Inspiration die, and Brenna cast *bless* on herself, Brunna, and Mara (1st-level 3-target cap). Urging the party to conserve resources, Mateo stepped forward to launch a *fire bolt* up the spiral—triggering combat and rolling Initiative under D&D 5e 2024 rules, with the dormant animated armor caught Surprised (Disadvantage on Initiative).
+
+**Rolled Initiative Order (Combat Round 1):**
+1. **Elara Vance** (`21`)
+2. **Brenna Ironhollow** (`16`)
+3. **Mateo Solano** (`15`) *(Alert feat: may swap with a willing ally)*
+4. **Animated Armor** (`14`, Surprised)
+5. **Brunna Ironvale** (`10`)
+6. **Mara Reed** (`8`)
+
+**State changes:**
+- Mara: **Bardic Inspiration `0/3`** (granted final `1d6` die to Brenna, `1 hr`); ***Bless*** active (`+1d4` attacks/saves, `1 min`).
+- Brenna: **1st-level spell slots `1/2`** (cast *bless* on Brenna, Brunna, and Mara; Concentration `1 min`); **holds `1d6` Bardic Inspiration from Mara (`1 hr`)**; Stonecunning `0/2` (Tremorsense `~9.5 min`).
+- Brunna: ***Bless*** active (`+1d4` attacks/saves, `1 min`); holds `1d6` Bardic Inspiration (`~57 min`).
+- Elara & Mateo: No new resources spent yet; Round 1 actions pending in rolled Initiative order.
+
+**Open threads:**
+- **Combat Round 1** against the **Animated Armor** on `Area 11` is underway; top-of-round order is **Elara (`21`) → Brenna (`16`) → Mateo (`15`)** before the armor acts at `14`.
+
