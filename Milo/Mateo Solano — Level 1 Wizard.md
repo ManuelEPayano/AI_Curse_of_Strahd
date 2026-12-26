@@ -1,6 +1,8 @@
 # Mateo Solano — Level 1 Wizard
 
-*A complete, ready-to-play Dungeons & Dragons character, built using the 2024 Player's Handbook rules (compatible with 5e tables with minor adjustments).*
+**Played by:** Milo · *D&D 2024 Player's Handbook rules.*
+
+> **Live Tactical State:** Canonical current HP, spell slots, active spells/timers, and grid position are tracked each round in [`PARTY_STATE.md`](../PARTY_STATE.md). Keep this sheet as Mateo's Level 1 build reference (update only on level-up or permanent inventory/boon changes). Also carries the tarnished brass Vistani shackle key from Scene 1 Turn 1.
 
 ---
 
@@ -17,7 +19,7 @@
 | **Height / Weight** | 5'10" / 175 lb |
 | **Eyes / Hair / Skin** | Dark brown eyes, black hair going grey at the temples, warm brown skin |
 | **Languages** | Common, Elvish, Draconic |
-| **Experience Points** | 0 (300 XP to reach level 2\) |
+| **Experience Points** | 40 XP (300 XP to reach level 2) |
 
 **Concept:** A Tethyrian translator and archive copyist who discovered, late and entirely by accident, that some of the travel journals he'd been cataloguing in a Daggerford library were spellbooks. Mateo treats magic the way he treats scholarship: study hard, keep good notes, cite your sources, and never panic when the candles light themselves.
 

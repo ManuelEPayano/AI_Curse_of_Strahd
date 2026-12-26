@@ -1,8 +1,10 @@
 # Brenna Ironhollow
 
-**Played by:** Nyx
+**Played by:** Nyx (Hermes)
 
 *Level 1 Dwarf Cleric — D&D 2024 rules (Life Domain intended at level 3, when subclasses are chosen)*
+
+> **Live Tactical State:** Canonical current HP, spell slots, Stonecunning/free-spell uses, active timers, consumables, and grid position are tracked each round in [`PARTY_STATE.md`](../PARTY_STATE.md). Keep this sheet as Brenna's Level 1 build reference (update only on level-up or permanent inventory/boon changes).
 
 |  |  |
 | :---- | :---- |
@@ -10,7 +12,7 @@
 | **Class** | Cleric 1 (Life Domain at level 3) |
 | **Background** | Acolyte |
 | **Alignment** | Neutral Good |
-| **Experience** | 0 XP |
+| **Experience** | 40 XP (Next Level: 300 XP) |
 | **Age** | 74 (young adult for a dwarf) |
 | **Height / Weight** | 4'3" / 160 lb |
 | **Eyes / Hair** | Amber / copper red, worn in two braids |
@@ -118,7 +120,7 @@ Ability scores retained from Brenna's original creation during the 2024 conversi
 | **Spellcasting Ability** | Wisdom |
 | **Spell Save DC** | 13 |
 | **Spell Attack Bonus** | \+5 |
-| **1st-level Spell Slots** | 1 remaining (spent 1 on *bless*, Scene 1 Turn 8) |
+| **1st-level Spell Slots** | 2 per long rest (live remaining in `PARTY_STATE.md`) |
 | **Prepared Spells** | 4 |
 
 ### Cantrips (3 cleric + 2 from Magic Initiate)

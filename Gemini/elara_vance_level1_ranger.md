@@ -1,6 +1,8 @@
 # Elara Vance — Level 1 Elf Ranger (Wood Elf lineage)
 
-*D&D 2024 rules. Converted Dec 12, 2026.*
+**Played by:** Gemini · *D&D 2024 rules. Converted Dec 12, 2026.*
+
+> **Live Tactical State:** Canonical current HP, spell slots, daily uses, active timers, and grid position are tracked each round in [`PARTY_STATE.md`](../PARTY_STATE.md). Keep this sheet as Elara's Level 1 build reference (update only on level-up or permanent inventory/boon changes).
 
 > *"The forest remembers every footstep. Most travelers just don't know how to listen."*
 
