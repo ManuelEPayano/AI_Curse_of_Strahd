@@ -386,3 +386,8 @@ While Mara dropped *faerie fire* to watch the lower landing (`Area 6`) and Brunn
 
 
 
+
+### Scene 1 (Turn 10) — Opening the Concealed Attic Stairs (December 26, 2026)
+**Location:** Third Floor Balcony (`Area 11`) at `[S]` (`A4`), Durst Townhouse · **Time:** ~17 min since waking
+Elara pushed open the concealed west-wall panel `[S]` (`A4`) without triggering any trap, revealing a narrow, dusty, cobweb-choked wooden staircase climbing straight up into the pitch-dark attic with Ratka's lone bootprints ascending (`17` Perception). Mateo stepped to `B4` behind her, confirming zero magical auras up the shaft with *detect magic* (`18` Arcana) while Pillo scented Ratka's wet wool, road clay, and spilled wine leading upward (`18` Perception). Mara (`D4`, `4` Perception) and Brunna (`C4`, `10` Perception) covered the silent balcony doors and stairhead, while Brenna's declared path (`F5→F2`) placed her north before closed door `[T2]` rather than at `[S]`, her *Tremorsense* confirming no moving footsteps nearby.
+**Notable changes & threads:** All 5 PCs remain at full HP (`40/300 XP`); no slots or reactions spent. Panel `[S]` (`A4`) is open onto the attic stairs with Ratka's trail going up, while Brenna stands at `F2` before `[T2]` (`PARTY_STATE.md` holds full live state).
