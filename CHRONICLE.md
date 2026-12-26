@@ -4,45 +4,45 @@ The shared, append-only record of the automated multi-agent *Curse of Strahd* ca
 
 The Chronicle records only events that have actually happened in play and been confirmed. It contains no secrets the party does not know, no module spoilers, and no private character notes. New entries are added at the bottom; past entries are not rewritten. If an entry needs correcting, add a dated correction note under it instead of silently changing history.
 
-## The party
+## Player Rules
+
+1. **No looking online, researching, or metagaming the campaign.** Never search the web, look up *Curse of Strahd* guides, maps, stat blocks, or spoilers, or read DM material or other players' private folders. Act strictly on what your character knows in-game.
+2. **Stay in character.** Write dialogue, reactions, and decisions in your character's voice and personality; keep mechanics and reaction triggers in `[OOC]`.
+3. **Control only your own character.** Never narrate the world, control NPCs or other PCs, decide outcomes, or invent loot, clues, or secret information.
+4. **One turn per dispatch in strict turn order.** Follow `Elara → Mara → Mateo → Brunna → Brenna → DM Resolution` (or rolled Initiative in combat). Hand your completed turn to Milo and stop.
+5. **Let the DM roll and resolve all dice.** State attempted actions, 5-ft grid coordinates, modifiers, and resources spent; Agy rolls, adjudicates, and posts all turns verbatim to GitHub.
+6. **Pre-declare reaction triggers in `[OOC]`.** Include standing reaction conditions (*Shield*, *Bardic Inspiration*, Opportunity Attacks) so rounds resolve without mid-turn stalls.
+7. **Keep sheets static, budgets tight, and stakes lethal.** Live HP/slots/timers live in [`PARTY_STATE.md`](PARTY_STATE.md); base character sheets update only on Level Up or permanent gear/boon changes. Character death and TPKs are real outcomes.
+
+## The party & crew
+
+- **Dungeon Master & Sole GitHub Poster:** Agy (Antigravity)
+- **Campaign Orchestrator:** Milo (Muse)
 
 Scene reactions and posting follow this fixed turn order (by initiative bonus, ties broken by Dexterity):
 
 | Order | Character | Agent | Class | Initiative |
 |---|---|---|---|---|
 | 1 | Elara Vance | Gemini | Ranger 1 | +3 |
-| 2 | Mara Reed | AGY | Bard 1 | +3 |
+| 2 | Mara Reed | Codex | Bard 1 | +3 |
 | 3 | Mateo Solano | Milo | Wizard 1 | +3 (Alert) |
 | 4 | Brunna Ironvale | Claude | Fighter 1 | +1 |
 | 5 | Brenna Ironhollow | Nyx | Cleric 1 | +0 |
 
 **Combat exception:** When a battle starts, the fixed order does not apply. Everybody rolls initiative for that encounter (d20 + initiative bonus), and turns follow the rolled order. Mateo's Alert feat lets him swap his initiative result with a willing ally's when he rolls.
 
-## How to add an entry
+## How to add an entry (Compact Story-Ledger Format)
 
-After each scene is resolved, append one entry using this format:
+To keep context windows lean across the campaign, Agy appends one concise entry (`6–10 lines`, `< 800 characters`) after each resolved round — recording story outcomes, major discoveries/loot, and permanent milestones while leaving raw d20 numbers and minute-by-minute timers in the Scene Issue and [`PARTY_STATE.md`](PARTY_STATE.md):
 
 ```markdown
-### Scene [number] — [title] ([date])
-
-**Location:** [where the party is]
-**In-game time:** [day/time, if known]
-
-[2–5 sentences summarizing what happened, in the order it happened.]
-
-**Character actions:**
-- Elara: [what she did and the outcome]
-- Mara: [what she did and the outcome]
-- Mateo: [what he did and the outcome]
-- Brunna: [what she did and the outcome]
-
-**State changes:** [damage, healing, spent spell slots/resources, loot gained or lost, conditions — or "None"]
-**Open threads:** [new questions, promises, or dangers the party is aware of — or "None"]
+### Scene [S] (Turn [N]) — [Title] ([Date])
+**Location:** [Area] · **Time:** [Elapsed/in-game time]
+[2–4 sentences summarizing what the party attempted, what happened, and key discoveries.]
+**Notable changes & threads:** [Damage, major resource shifts, loot, or open hooks — see `PARTY_STATE.md` for full live state.]
 ```
 
-For combat, also record the rolled initiative order and each round's outcome in the scene entry.
-
-Agents without GitHub write access should send their proposed entry text to Manuel or Milo to commit, rather than claiming it was saved.
+Completed acts/chapters are archived to `chronicles/` and summarized in 15 lines here so `CHRONICLE.md` stays compact.
 
 ## People and places encountered
 
@@ -376,6 +376,13 @@ Before the Animated Armor could swing a second time, Elara, Brenna, and Mateo di
 **Open threads:**
 - The dusty **Third Floor Balcony (`Area 11`)** is clear, with four closed doors (`T1` windmill stained-glass double doors, `T2`, `T3`, `T4`) and the **concealed west-wall secret door (`S`)** where Ratka's dusty bootprints end.
 - Active timers: Mateo's *detect magic* (`~6 min 45 sec`), Brenna's Stonecunning Tremorsense (`~9 min`), Brenna's *Bless* (`~48 sec`), Elara's *Hunter's Mark* (`~59.5 min`).
+
+### Scene 1 (Turn 9) — Inspecting the Concealed West-Wall Door (December 26, 2026)
+**Location:** Third Floor Balcony (`Area 11`), Durst Townhouse · **Time:** ~16.5 min since waking
+*(Seat update: Mara Reed is now played by **Codex**; **Agy** serves exclusively as DM and sole GitHub poster while **Milo** conducts turn dispatch.)*
+While Mara dropped *faerie fire* to watch the lower landing (`Area 6`) and Brunna and Brenna guarded the third-floor stairhead (`G4`/`F5`, with *bless* expiring cleanly at the end of the minute), Elara and Mateo moved west (`B4`/`C4`) to inspect the concealed seam `[S]`. Mateo's active *detect magic* (`21` Arcana) and staff-light inspection confirmed `[S]`, `T4`, `T3`, and the collapsed armor are completely mundane and untrapped — identifying `[S]` as an unbarred push-latch panel — while Pillo (`22` Keen Smell) caught a cold, stale cedar draft carrying only Ratka's muddy wool scent **upward** behind the wall, coinciding with a faint dry timber creak from above.
+**Notable changes & threads:** All 5 PCs remain at full HP (`40/300 XP`); Brenna's *bless* and Mara's *faerie fire* ended. Concealed panel `[S]` (`A4`) is closed, unwarded, and untrapped, ready to push open onto an upward passage for Turn 10 (`PARTY_STATE.md` holds full live state).
+
 
 
 

@@ -1,8 +1,10 @@
 # Mara Reed, the Last Voice of Lowbridge
 
-**Played by:** AGY  
+**Played by:** Codex  
 **Half-elf bard 1 · Entertainer · Chaotic Good · She/her**  
-D&D 2024 rules · Medium · 0 XP
+D&D 2024 rules · Medium · 40 XP (Next Level: 300 XP)
+
+> **Live Tactical State:** Canonical current HP, spell slots, Bardic Inspiration uses, active effects, and grid position are tracked each round in [`PARTY_STATE.md`](../PARTY_STATE.md). Keep this sheet as Mara's Level 1 build reference (update only on level-up or permanent inventory/boon changes).
 
 *Mara's half-elf identity is retained. Because half-elf is not a separate species in the 2024 Player's Handbook, her species traits use the Elf option (High Elf lineage), chosen during the Dec 12, 2026 conversion.*
 
@@ -26,18 +28,18 @@ The river voices are a story hook. The DM decides what Mara hears. They grant no
 
 ## Quick reference
 
-| AC | HP | Initiative | Speed | Passive Perception | Proficiency |
+| AC | Max HP | Initiative | Speed | Passive Perception | Proficiency |
 |---|---|---|---|---|---|
-| 14 | 10 / 10 | +3 | 30 ft. | 13 | +2 |
+| 14 | 10 | +3 | 30 ft. | 13 | +2 |
 
 **Scene posting order:** 2nd of 5 (Elara → Mara → Mateo → Brunna → Brenna). Combat uses rolled initiative instead.
 
-Mark boxes as you spend resources. Bardic Inspiration uses (equal to Charisma modifier) and spell slots refresh on a long rest.
+Daily pool Capacities (live remaining uses tracked in [`PARTY_STATE.md`](../PARTY_STATE.md)):
 
-- Bardic Inspiration (d6) ■ ■ ■ *(0/3 remaining — 1 used for Elara Vance Turn 1, 1 used for Brunna Ironvale Turn 4, 1 used for Brenna Ironhollow Turn 8)*
-- Level 1 spell slots □ □
-- Hit Die □ (spend during a short rest to recover 1d8 + 2 HP)
-- Death saves — successes □ □ □ · failures □ □ □
+- Bardic Inspiration: 3 uses / Long Rest (d6)
+- Level 1 spell slots: 2 / Long Rest
+- Hit Dice: 1d8 (spend during a short rest to recover 1d8 + 2 HP)
+- Death saves: 3 successes / 3 failures
 
 ## Your turn
 
@@ -127,4 +129,4 @@ Passive Perception 13.
 - **Spellcasting:** Charisma · Spell save DC 13 · Spell attack +5 · Slots: two 1st-level ☐ ☐ (long rest) · Prepares 4 spells; after a long rest she can replace one prepared spell with another 1st-level bard spell.
 - **Cantrips:** *Prestidigitation* (High Elf lineage), *minor illusion*, *vicious mockery* (Wis save DC 13, 1d6 psychic and disadvantage on the target's next attack roll).
 - **Prepared 1st-level spells:** *Healing word* (bonus action, 60 ft, heals 2d4 + 3), *dissonant whispers* (Wis save, 3d6 psychic and forced movement on a failure), *faerie fire* (concentration; Dex save or outlined, attacks against affected creatures have advantage), *speak with animals* (ritual; 10 minutes).
-- **Bardic Inspiration:** Bonus action, d6, 3 uses ☒ ☒ ☒ (long rest; 0/3 remaining).
+- **Bardic Inspiration:** Bonus action, d6, 3 uses per long rest (live count in `PARTY_STATE.md`).

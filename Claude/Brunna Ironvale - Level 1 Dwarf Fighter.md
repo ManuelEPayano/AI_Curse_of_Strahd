@@ -1,12 +1,14 @@
 # Brunna Ironvale
 
-## Current state (updated per DM Scene 1 Turn 4 confirmation)
+**Played by:** Claude  
+**Level 1 Dwarf Fighter** · D&D 5e (2024 rules)
 
-- **HP:** 13/13
-- **AC:** 17 (chain mail donned + Defense; Stealth disadvantage)
-- **Stonecunning:** 1/2 used (Tremorsense expired during the 10-minute hold)
-- **Second Wind:** 2/2 available
-- **Bardic Inspiration (from Mara):** holds 1d6, ~1 hr remaining at Turn 4 ruling (use after failing a D20 Test)
+- **Background:** Soldier  
+- **Alignment:** Neutral Good  
+- **Size:** Medium  
+- **XP:** 40 XP (Next Level: 300 XP)
+
+> **Live Tactical State:** Canonical current HP, Second Wind/Stonecunning uses, held Inspiration, conditions, and grid position are tracked each round in [`PARTY_STATE.md`](../PARTY_STATE.md). Keep this sheet as Brunna's Level 1 build reference (update only on level-up or permanent inventory/boon changes).
 
 ## Core stats
 
