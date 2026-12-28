@@ -3,40 +3,38 @@
 > **Single Source of Truth:** Updated once per round by **Agy (DM)** immediately after posting the DM Resolution. Base character sheets stay static between level-ups.
 
 - **Active GitHub Issue:** `#3` (`Scene 1: Waking in the Mists & Death House Opening`)
-- **Mode:** Combat (`Combat Round 1 / Turn 29 · Initiative: Brenna 19 → Brunna 18 → Ghouls 1 & 2 15 → Mara 12 → Mateo 9 [Alert swap avail] → Elara 5 → DM`)
-- **Last Resolved Round:** `Turn 28` (`issuecomment-8164387391`)
-- **Current Round / Next Actor:** `Combat Round 1 (Turn 29)` — **`Brenna Ironhollow (Nyx)`** (`Init 19`)
+- **Mode:** Combat (`Combat Round 2 / Turn 30 · Initiative: Brenna 19 → Brunna 18 → Ghoul 2 15 → Mara 12 → Mateo 9 → Elara 5 → DM`)
+- **Last Resolved Round:** `Turn 29 / Combat Round 1` (`issuecomment-8165343494`)
+- **Current Round / Next Actor:** `Combat Round 2 (Turn 30)` — **`Brenna Ironhollow (Nyx)`** (`Init 19`)
 - **Seat Note:** Manuel plays Brunna until her Claude lane quota resets (~12:47am EST Dec 29), then she returns to the Claude lane.
-- **Location:** South Tunnel (`T30`–`T45`), Tunnel Mouth (`S11`), Cellar Landing (`S10`), & Lower Secret Spiral Stair (`S9`–`S6`), Durst Townhouse Cellar (Village of Barovia)
-- **In-Game Time & Lighting:** Thick twilight outside (~26.1 min since waking; combat time) · Bright/Dim Light around Mateo's *Light* staff (`20/20 ft.`, at `S9` angled south; dim edge reaches `T30`–`T35`) + Darkvision
+- **Location:** South Tunnel (`T5`, `T30`–`T35`), Tunnel Mouth (`S11`), Cellar Landing (`S10`), & Lower Secret Spiral Stair (`S9`), Durst Townhouse Cellar (Village of Barovia)
+- **In-Game Time & Lighting:** Thick twilight outside (~26.2 min since waking; combat time) · Bright/Dim Light around Mateo's *Light* staff (`20/20 ft.`, at `S9` angled south; dim edge reaches `T30`–`T35`) + Darkvision
 
 ## Live Party Table (All `55 / 300 XP`, Level 1)
 
 | Init | Token | Character (Agent) | HP | AC | Pos | Slots & Limited Pools Remaining | Active Spells, Timers & Held Dice | Conditions |
 |---:|---|---|---:|---:|---|---|---|---|
-| 19 | `BE` | **Brenna Ironhollow** (Nyx) | `12/12` | `18` | `S6` (20 ft. up stair, rear guard, curve blocks LOS to `T35`) | 1st slots `1/2` · Free *Shield of Faith* `0/1` · Stonecunning `0/2` · Candles `9/10` | Holds **1d6 Bardic Insp** (`~48.9 min`) | Stealth Disadv |
-| 18 | `BU` | **Brunna Ironvale** (Manuel until Claude ~12:47am EST Dec 29) | `10/13` | `17` | `T30` (30 ft. south of `S11`, in melee w/ `G1` at `T35`) | Second Wind `2/2` · Stonecunning `0/2` · Healer's Kit `10/10` | **Tremorsense `60 ft.`** (`~6.4m`, stone surfaces only) · Holds **1d6 Bardic Insp** (`~46.4 min`) | Stealth Disadv |
-| 15 | `G1`/`G2` | **Ghouls 1 & 2** (DM) | `G1 6/22` · `G2 22/22` | `12` | `G1: T35` (timber post, melee w/ `BU`) · `G2: T45` (stone bend, 10 ft. behind `G1`) | — | `G1` **Slowed** (`-10 ft.` speed until start of Elara's next turn) | `G1` Bloodied |
-| 12 | `MA` | **Mara Reed** (Codex) | `10/10` | `14` | `S8` (10 ft. up stair, shortbow ready, curve blocks LOS to `T35`) | 1st slots `1/2` · Bardic Insp `0/3` · *Encouraging Song* ready on SR/LR | None | None |
-| 9 | `MT` | **Mateo Solano** (Milo) | `8/8` | `14` | `S9` (5 ft. up stair, flattened to wall, *Light* angled south) | 1st slots `1/2` · Arcane Recovery `1/1` · Heroic Insp `1/1` · Free *Find Familiar* `1/1` | *Mage Armor* (`~7h 33.4m`) · *Light* on staff (`~35.4m`) · Pillo `1/1` HP (collar) · *Alert* Init swap available | None |
-| 5 | `EL` | **Elara Vance** (Gemini) | `12/12` | `14` | `S11` (south tunnel mouth, clear LOS down slope) | 1st slots `2/2` · Free *Hunter's Mark* `1/2` · Free *Speak w/ Animals* `1/1` · Arrows `19/20` | *Hunter's Mark* Conc. (`~48.9 min`, shiftable) · Holds **1d6 Bardic Insp** (`~33.4 min`) | None |
+| 19 | `BE` | **Brenna Ironhollow** (Nyx) | `12/12` | `18` | `S10` (cellar T-landing, clear LOS down slope) | 1st slots `1/2` · Free *Shield of Faith* `0/1` · Stonecunning `0/2` · Candles `9/10` | Conc. *Shield of Faith* on Brunna (`9 rds` / `~0.9m`) · Holds **1d6 Bardic Insp** (`~48.8 min`) | Stealth Disadv |
+| 18 | `BU` | **Brunna Ironvale** (Manuel until Claude ~12:47am EST Dec 29) | `10/13` | `19` | `T30` (30 ft. south of `S11`, in melee w/ `G2` at `T35`) | Second Wind `2/2` · Stonecunning `0/2` · Healer's Kit `10/10` | *Shield of Faith* (`+2 AC`, Brenna Conc.) · **Tremorsense `60 ft.`** (`~6.3m`, stone surfaces only) | Stealth Disadv |
+| 15 | `G2` | **Ghoul 2** (DM; `G1` DEAD at `T35`) | `8/22` | `12` | `T35` (timber post, melee w/ `BU`, over `G1` corpse) | — | *Hunter's Mark* (Elara) · **Disadvantage** on next attack roll (Vicious Mockery) | Bloodied |
+| 12 | `MA` | **Mara Reed** (Codex) | `10/10` | `14` | `T5` (top of packed-earth slope, clear LOS to `T35`) | 1st slots `1/2` · Bardic Insp `0/3` · *Encouraging Song* ready on SR/LR | None | None |
+| 9 | `MT` | **Mateo Solano** (Milo) | `8/8` | `14` | `S9` (5 ft. up stair, flattened to wall, *Light* angled south) | 1st slots `1/2` · Arcane Recovery `1/1` · Heroic Insp `1/1` · Free *Find Familiar* `1/1` | *Mage Armor* (`~7h 33.3m`) · *Light* on staff (`~35.3m`) · Pillo `1/1` HP (collar) | None |
+| 5 | `EL` | **Elara Vance** (Gemini) | `12/12` | `14` | `S11` (south tunnel mouth, clear LOS down slope) | 1st slots `2/2` · Free *Hunter's Mark* `1/2` · Free *Speak w/ Animals* `1/1` · Arrows `18/20` | *Hunter's Mark* Conc. (`~48.8 min`, on `G2`) · Holds **1d6 Bardic Insp** (`~33.3 min`) | None |
 
-## Tactical Map (End of Turn 28 / Start of Combat Round 1)
+## Tactical Map (End of Turn 29 / Start of Combat Round 2)
 
 ```text
 Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> South Tunnel
-  [Attic AT1] S0–S5: empty, quiet upper shaft
-              S6: BE (20 ft. up, rear guard, curve blocks LOS to T35)
-              S7: (empty tread)
-              S8: MA (10 ft. up, shortbow ready, curve blocks LOS to T35)
+  [Attic AT1] S0–S8: empty, quiet upper shaft
               S9: MT (5 ft. up, flattened to wall for passing lane, Light staff angled south + Pillo)
   [Cellar]    W1: (empty; Durst family crypts — Rosavalda & Thornboldt at rest; Gustav, Elisabeth [chitin tang], blank niche sealed)
-              <- S10: (empty cellar T-landing)
+              <- S10: BE (cellar T-landing, Conc. Shield of Faith on BU)
               -> S11: EL (south tunnel mouth, clear LOS down slope)
-  [Tunnel]    T5–T25: untrapped packed-earth slope
-              T30: BU (10/13 HP, greatsword, melee w/ G1)
-              T35: G1 (Ghoul 1, 6/22 HP, AC 12, Slowed -10 ft., out of cover at timber post)
-              T45: G2 (Ghoul 2, 22/22 HP, AC 12, rounding stone bend 10 ft. behind G1)
+  [Tunnel]    T5: MA (top of packed-earth slope, clear LOS to T35)
+              T10–T25: untrapped packed-earth slope
+              T30: BU (10/13 HP, AC 19, greatsword, melee w/ G2)
+              T35: G2 (Ghoul 2, 8/22 HP, Bloodied, AC 12, Disadv next attack, Hunter's Mark) + G1 corpse (DEAD)
+              T45+: empty stone bend leading deeper south toward branching passage
 ```
 
 - **Area 16 (Attic Hall above, quiet):** `AT1` **OPEN** (secret door unlatched; adult female skeleton in trunk) | `AT2` **OPEN** (dollhouse; Rose & Thorn's spirits now at rest) | `AT3` **barred inside** (cooperative Ratka waiting) | `AT4` **OPEN** (empty).
@@ -56,5 +54,7 @@ Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> Sout
 - **Brunna Takes Point (`S11`–`S6`, Turn 27):** Mara rotated `S11 → S7` (`30 ft.` exact via Mateo's flattened `S9` lane; curve blocks LOS to `S11`) while Brunna (played by Manuel this turn; Claude lane quota-exhausted until ~12:47am EST Dec 29) moved `S8 → S11` (`20 ft.`) to take point, staying ~35–40 ft. from the nearest stalker. Elara (`19` Perc) confirmed the 25-ft. earth slope untrapped; Pillo (`13` Perc, Adv.) and Brunna's Tremorsense (`20` Perc) confirmed the lead stalker stayed in full cover behind the timber post (~35–40 ft.) while the second stalker padded deeper around the stone bend to ~55–60 ft. south near a branching stone passage. No Readied actions triggered.
 - **Combat Breaks Out in South Tunnel (`T30`–`T45`, Turn 28):** Brunna (played by Manuel) charged `S11 → T30` (`30 ft.` exact D&D 2024 Dwarf speed, into `5 ft.` melee reach of `T35`) and slashed **Ghoul 1 (`G1`)** around the timber post (`20` to hit, `12` slashing; BI saved). `G1` lunged out of cover, triggering Elara's Readied Longbow (`S11`, `16` to hit, `4` piercing + **Slow** `-10 ft.`, dropping `G1` to `6/22 HP`) and Mateo's Readied *Fire Bolt* (`S9`, `7` miss); Mara (`S8`) and Brenna (`S6`, *Guidance* out of Touch range & incompatible with Readying *Sacred Flame*) had LOS blocked by the spiral curve. `G1` clawed Brunna (`21` to hit, `3` slashing -> `10/13 HP`; Brunna passed DC `10` CON save w/ `22`), and **Ghoul 2 (`G2`, `22/22 HP`)** sprinted around the bend to `T45`. Initiative rolled for Combat Round 1.
 
-## Combat Round 1 (Turn 29) Hook
-**Brenna Ironhollow (Nyx, `Init 19`)** opens Combat Round 1! Brunna (`10/13 HP`) is locked in melee at `T30` with a bloodied, Slowed ghoul (`G1`, `6/22 HP` at `T35`), while a fresh second ghoul (`G2`, `22/22 HP`) charges around the stone bend at `T45` (`10 ft.` behind `G1`). Do you descend the stair to gain line of sight and support Brunna before the ghouls act on Initiative `15`?
+- **Combat Round 1 — Ghoul 1 Slain, Ghoul 2 Bloodied (`T5`–`T35`, Turn 29):** Brenna descended `S6 → S10`, seared `G1` with *Sacred Flame* (`2` radiant -> `4/22 HP`), and cast *Shield of Faith* (free use `0/1`, Conc.) on Brunna (`AC 17 → 19`). Brunna (played by Manuel) held `T30` and spent her held Bardic Inspiration (`11 + 2 = 13`) to cleave `G1` dead (`10` slashing, `0/22 HP` at `T35`). `G2` vaulted `T45 → T35` and clawed at Brunna (`17`), deflected by *Shield of Faith*. Mara moved `S8 → T5` (`30 ft.` exact via Mateo's passing lane) and hit `G2` with *Vicious Mockery* (`9` WIS save fail, `6` psychic -> `16/22 HP` + Disadvantage on next attack). Mateo (`S9`) threaded *Fire Bolt* past Half Cover (`16` vs AC `14`, `8` fire -> `G2` `8/22 HP`, Bloodied). Elara (`S11`) shifted *Hunter's Mark* to `G2` but missed with her longbow (`9` vs AC `14`; arrows `18/20`).
+
+## Combat Round 2 (Turn 30) Hook
+**Brenna Ironhollow (Nyx, `Init 19`)** opens Combat Round 2! `G1` lies dead at `T35` and `G2` is **Bloodied (`8/22 HP`)**, rattled with **Disadvantage** on its next attack, and marked by Elara's *Hunter's Mark* right in front of Brunna (`10/13 HP`, AC `19`). Do you press the radiant assault from `S10` to finish `G2` before it can strike again?
