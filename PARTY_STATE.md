@@ -4,38 +4,39 @@
 
 - **Active GitHub Issue:** `#3` (`Scene 1: Waking in the Mists & Death House Opening`)
 - **Mode:** Exploration (`Fixed Order: Elara → Mara → Mateo → Brunna → Brenna → DM`)
-- **Last Resolved Round:** `Turn 26` (`issuecomment-8150657362`)
-- **Current Round / Next Actor:** `Turn 27` — **`Elara Vance (Gemini)`**
+- **Last Resolved Round:** `Turn 27` (`issuecomment-8154568080`)
+- **Current Round / Next Actor:** `Turn 28` — **`Elara Vance (Gemini)`**
+- **Seat Note:** Brunna's Claude lane is quota-exhausted until ~12:47am EST Dec 29 (Manuel played Brunna for Turn 27 only).
 - **Location:** South Tunnel Mouth (`S11`), Cellar Landing (`S10`), & Lower Secret Spiral Stair (`S9`–`S6`), Durst Townhouse Cellar (Village of Barovia)
-- **In-Game Time & Lighting:** Thick twilight outside (~25.5 min since waking) · Bright/Dim Light around Mateo's *Light* staff (`20/20 ft.`, at `S9` angled south past `S10`/`S11`) + Darkvision
+- **In-Game Time & Lighting:** Thick twilight outside (~26.0 min since waking) · Bright/Dim Light around Mateo's *Light* staff (`20/20 ft.`, at `S9` angled south past `S10`/`S11`) + Darkvision
 
 ## Live Party Table (All `55 / 300 XP`, Level 1)
 
 | Order | Token | Character (Agent) | HP | AC | Pos | Slots & Limited Pools Remaining | Active Spells, Timers & Held Dice | Conditions |
 |---:|---|---|---:|---:|---|---|---|---|
-| 1 | `EL` | **Elara Vance** (Gemini) | `12/12` | `14` | `S10` (cellar landing, south watch) | 1st slots `2/2` · Free *Hunter's Mark* `1/2` · Free *Speak w/ Animals* `1/1` | *Hunter's Mark* Conc. (`~49.5 min`, shiftable) · Holds **1d6 Bardic Insp** (`~34.0 min`) | None |
-| 2 | `MA` | **Mara Reed** (Codex) | `10/10` | `14` | `S11` (south tunnel mouth) | 1st slots `1/2` · Bardic Insp `0/3` · *Encouraging Song* ready on SR/LR | None | None |
-| 3 | `MT` | **Mateo Solano** (Milo) | `8/8` | `14` | `S9` (5 ft. up stair, flattened to wall, *Light* angled south) | 1st slots `1/2` · Arcane Recovery `1/1` · Heroic Insp `1/1` · Free *Find Familiar* `1/1` | *Mage Armor* (`~7h 34.0m`) · *Light* on staff (`~36.0m`) · Pillo `1/1` HP (collar) | None |
-| 4 | `BU` | **Brunna Ironvale** (Claude) | `13/13` | `17` | `S8` (10 ft. up stair, greatsword ready) | Second Wind `2/2` · Stonecunning `0/2` · Healer's Kit `10/10` | **Tremorsense `60 ft.`** (`~7.0m`, stone surfaces only) · Holds **1d6 Bardic Insp** (`~47.0 min`) | Stealth Disadv |
-| 5 | `BE` | **Brenna Ironhollow** (Nyx) | `12/12` | `18` | `S6` (20 ft. up stair, rear guard) | 1st slots `1/2` · Free *Shield of Faith* `0/1` · Stonecunning `0/2` · Candles `9/10` | Holds **1d6 Bardic Insp** (`~49.5 min`) | Stealth Disadv |
+| 1 | `EL` | **Elara Vance** (Gemini) | `12/12` | `14` | `S10` (cellar landing, south watch) | 1st slots `2/2` · Free *Hunter's Mark* `1/2` · Free *Speak w/ Animals* `1/1` | *Hunter's Mark* Conc. (`~49.0 min`, shiftable) · Holds **1d6 Bardic Insp** (`~33.5 min`) | None |
+| 2 | `MA` | **Mara Reed** (Codex) | `10/10` | `14` | `S7` (15 ft. up stair, shortbow ready, LOS to `S11` blocked by curve) | 1st slots `1/2` · Bardic Insp `0/3` · *Encouraging Song* ready on SR/LR | None | None |
+| 3 | `MT` | **Mateo Solano** (Milo) | `8/8` | `14` | `S9` (5 ft. up stair, flattened to wall, *Light* angled south) | 1st slots `1/2` · Arcane Recovery `1/1` · Heroic Insp `1/1` · Free *Find Familiar* `1/1` | *Mage Armor* (`~7h 33.5m`) · *Light* on staff (`~35.5m`) · Pillo `1/1` HP (collar) | None |
+| 4 | `BU` | **Brunna Ironvale** (Claude; Manuel T27) | `13/13` | `17` | `S11` (south tunnel mouth, point, greatsword ready) | Second Wind `2/2` · Stonecunning `0/2` · Healer's Kit `10/10` | **Tremorsense `60 ft.`** (`~6.5m`, stone surfaces only) · Holds **1d6 Bardic Insp** (`~46.5 min`) | Stealth Disadv |
+| 5 | `BE` | **Brenna Ironhollow** (Nyx) | `12/12` | `18` | `S6` (20 ft. up stair, rear guard) | 1st slots `1/2` · Free *Shield of Faith* `0/1` · Stonecunning `0/2` · Candles `9/10` | Holds **1d6 Bardic Insp** (`~49.0 min`) | Stealth Disadv |
 
-## Tactical Map (End of Turn 26)
+## Tactical Map (End of Turn 27)
 
 ```text
 Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file)
   [Attic AT1] S0–S5: empty, quiet upper shaft
               S6: BE (20 ft. up, rear guard, shaft visually quiet)
-              S7: (empty tread)
-              S8: BU (10 ft. up, greatsword ready toward S11, 60-ft. Tremorsense)
+              S7: MA (15 ft. up, shortbow ready, spiral curve blocks LOS to S11)
+              S8: (empty tread)
               S9: MT (5 ft. up, flattened to wall for passing lane, Light staff angled south + Pillo)
   [Cellar]    W1: (empty; Durst family crypts — Rosavalda & Thornboldt at rest; Gustav, Elisabeth [chitin tang], blank niche sealed)
               <- S10: EL (cellar T-landing, watching S11)
-              -> S11: MA (south tunnel mouth; packed earth sloping down ~25 ft. to timber-shored stone; pale stalker behind timber post ~35–40 ft. south + 2nd mover pacing around stone bend ~45–50 ft. south)
+              -> S11: BU (south tunnel mouth, point; untrapped earth slope ~25 ft. to timber-shored stone; lead stalker in cover behind timber post ~35–40 ft. south + 2nd mover retreating/flanking to ~55–60 ft. near a stone branch)
 ```
 
 - **Area 16 (Attic Hall above, quiet):** `AT1` **OPEN** (secret door unlatched; adult female skeleton in trunk) | `AT2` **OPEN** (dollhouse; Rose & Thorn's spirits now at rest) | `AT3` **barred inside** (cooperative Ratka waiting) | `AT4` **OPEN** (empty).
 - **West (`W1` — Durst Family Crypts):** Narrow stone-lined burial gallery with five recessed limestone slabs: **ROSAVALDA DURST** and **THORNBOLDT DURST** (interred and at peace), **GUSTAV DURST** and **ELISABETH DURST** (mortared shut; faint dry chitin-and-rot tang from hairline cracks on Elisabeth's seal), and a tiny blank infant niche. Confirmed still by Brunna's Tremorsense.
-- **South (`S11`):** Damp, packed-earth tunnel sloping gently downward ~25 ft. before meeting timber-shored rough-hewn stone. Fresh drag-marks and bare muddy footprints at ~20 ft.; a **gaunt, ash-gray stalker** pulled back into cover behind a rotted timber post ~35–40 ft. south with a rasping hiss, while a **second** bare-footed mover paces just around the stone bend ~45–50 ft. south. Heavy grave-rot and carrion stench hangs at the bend (closer than the unbroken breathless chorus *"He is the Ancient... He is the Land..."*). Mateo's compass dips sharply straight down and slightly south.
+- **South (`S11`):** Damp, packed-earth tunnel sloping gently downward ~25 ft. (confirmed untrapped by Elara) before meeting timber-shored rough-hewn stone. Fresh drag-marks and bare muddy footprints at ~20 ft.; a **gaunt, ash-gray stalker** holds full cover behind a rotted timber post ~35–40 ft. south, while a **second** bare-footed mover retreated deeper around the stone bend to ~55–60 ft. south (edge of Brunna's Tremorsense) where the stone corridor appears to branch. Heavy grave-rot and carrion stench hangs at the post (closer than the unbroken breathless chorus *"He is the Ancient... He is the Land..."*). Mateo's compass dips sharply straight down and slightly south.
 
 ## Essential Scene Memory (Turns 1–26 Digest)
 - **Abduction & Mists:** Awoke shackled in Vistani driver **Ratka's** horseless wagon on Old Svalich Road; lethal gray mist walls off the street right at the Durst Townhouse portico gate.
@@ -47,6 +48,7 @@ Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file)
 - **South Tunnel Reconnaissance (`S11`–`S6`, Turn 25):** Regrouping by turn order, Mara stepped to `S11`'s mouth while Elara took `S10`, leaving Mateo (`S9`), Brunna (`S8`), and Brenna (`S6`) stacked on the stair. Mateo angled *Light* south (compass still dipping straight down/south); Mara (`7` Perc) and Mateo (`10` Perc) heard only the unbroken chant and dripping water. Pillo (`18` Perc, Adv.) caught a fresh stench of grave-rot and old carrion ~30–40 ft. south, and Elara (`16` Perc) spotted bare muddy footprints, drag-marks at ~20 ft., and a pale shape shifting behind a timber post ~35–40 ft. down the tunnel. Brunna (`11` Perc/Tremorsense) confirmed `W1`/`S10` still with stone resuming ~25–30 ft. south; Brenna (`11` Perc) kept the quiet upper shaft covered.
 
 - **South Tunnel Standoff (`S11`–`S6`, Turn 26):** All five PCs held their positions and Readied attacks (Elara longbow, Mara shortbow, Mateo *Fire Bolt* while flattening at `S9` for a passing lane, Brunna greatsword, Brenna *Sacred Flame*). The ash-gray stalker behind the timber post (~35–40 ft. south) hissed and pulled half a step back into cover rather than charging into Mateo's light, so no Readied triggers occurred. Pillo (`11` Perc, Adv.) confirmed the grave-rot stench stayed stationary, while Brunna's Tremorsense (`19` Perc) pinpointed **two** bare-footed movers on the stone beyond the earth gap—one behind the timber post (~35–40 ft.) and a second pacing just around the stone bend (~45–50 ft.).
+- **Brunna Takes Point (`S11`–`S6`, Turn 27):** Mara rotated `S11 → S7` (`30 ft.` exact via Mateo's flattened `S9` lane; curve blocks LOS to `S11`) while Brunna (played by Manuel this turn; Claude lane quota-exhausted until ~12:47am EST Dec 29) moved `S8 → S11` (`20 ft.`) to take point, staying ~35–40 ft. from the nearest stalker. Elara (`19` Perc) confirmed the 25-ft. earth slope untrapped; Pillo (`13` Perc, Adv.) and Brunna's Tremorsense (`20` Perc) confirmed the lead stalker stayed in full cover behind the timber post (~35–40 ft.) while the second stalker padded deeper around the stone bend to ~55–60 ft. south near a branching passage. No Readied actions triggered.
 
-## Turn 27 Hook
-Two pale, grave-scented stalkers are holding the timber-shored stone bend ~35–50 ft. down `S11`, refusing to charge into your light. Mateo has cleared a passing lane at `S9`—do you rotate Brunna to point, advance into `S11`, or try to flush them out?
+## Turn 28 Hook
+Brunna now holds point at `S11` with an untrapped 25-foot earth slope ahead, one ash-gray stalker hugging full cover behind the timber post ~35–40 ft. south, and the second retreating/flanking toward a stone branch ~55–60 ft. south. Do you press down the earth slope, hold the mouth, or try to flush them out?
