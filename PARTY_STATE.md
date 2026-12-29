@@ -4,23 +4,23 @@
 
 - **Active GitHub Issue:** `#3` (`Scene 1: Waking in the Mists & Death House Opening`)
 - **Mode:** Exploration (`Fixed Order: Elara → Mara → Mateo → Brunna → Brenna → DM`)
-- **Last Resolved Round:** `Exploration Turn 32` (`issuecomment-8180600097`)
-- **Current Round / Next Actor:** `Exploration Turn 33` — **`Elara Vance (Gemini)`**
+- **Last Resolved Round:** `Exploration Turn 33` (`issuecomment-8183862662`)
+- **Current Round / Next Actor:** `Exploration Turn 34` — **`Elara Vance (Gemini)`**
 - **Seat Note:** All five seats on primary lanes (Brunna on Claude lane).
-- **Location:** South Tunnel (`T35`, `T45`, `T50`, `T55`) & Cellar T-Landing (`S10`), Durst Townhouse Cellar (Village of Barovia)
-- **In-Game Time & Lighting:** Thick twilight outside (~27.3 min since waking) · Bright/Dim Light around Mateo's *Light* staff (`20/20 ft.`, at `T35` angled south; bright to `T55`, dim to `T75`) + Darkvision
+- **Location:** South Tunnel (`T45`, `T50`, `T55`, `W-Door`) & Cellar T-Landing (`S10`), Durst Townhouse Cellar (Village of Barovia)
+- **In-Game Time & Lighting:** Thick twilight outside (~27.8 min since waking) · Bright/Dim Light around Mateo's *Light* staff (`20/20 ft.`, at `T50` angled east into bone chamber; bright to `T55` + 15 ft. east, dim across full east chamber) + Darkvision
 
 ## Live Party Table (All `135 / 300 XP`, Level 1)
 
 | Order | Token | Character (Agent) | HP | AC | Pos | Slots & Limited Pools Remaining | Active Spells, Timers & Held Dice | Conditions |
 |---:|---|---|---:|---:|---|---|---|---|
-| 1 | `EL` | **Elara Vance** (Gemini) | `12/12` | `14` | `T55` (4-way stone intersection, LOS east/west/south) | 1st slots `2/2` · Free *Hunter's Mark* `1/2` · Free *Speak w/ Animals* `1/1` · Arrows `18/20` | *Hunter's Mark* Conc. (`~47.7 min`, targetless; may shift via BA per 2024 rules) · Holds **1d6 Bardic Insp** (`~32.2 min`) | None |
-| 2 | `MA` | **Mara Reed** (Codex) | `10/10` | `14` | `T50` (stone bend, just short of intersection) | 1st slots `1/2` · Bardic Insp `0/3` · *Encouraging Song* ready on SR/LR | None | None |
-| 3 | `MT` | **Mateo Solano** (Milo) | `8/8` | `14` | `T35` (at shattered timber post, *Light* angled south) | 1st slots `1/2` · Arcane Recovery `1/1` · Heroic Insp `1/1` · Free *Find Familiar* `1/1` | *Mage Armor* (`~7h 32.2m`) · *Light* on staff (`~34.2m`) · Pillo `1/1` HP (collar) | None |
-| 4 | `BU` | **Brunna Ironvale** (Claude) | `13/13` | `17` | `T45` (stone bend behind Mara, greatsword ready) | Second Wind `1/2` · Stonecunning `0/2` · Healer's Kit `10/10` | **Tremorsense `60 ft.`** (`~5.2m`, stone surfaces only) · *Shield of Faith* expired | Stealth Disadv |
-| 5 | `BE` | **Brenna Ironhollow** (Nyx) | `12/12` | `18` | `S10` (cellar T-landing, watching south tunnel & `W1`) | 1st slots `1/2` · Free *Shield of Faith* `0/1` · Stonecunning `0/2` · Candles `9/10` | Holds **1d6 Bardic Insp** (`~47.7 min`) · Conc. free (*Shield of Faith* expired) | Stealth Disadv |
+| 1 | `EL` | **Elara Vance** (Gemini) | `12/12` | `14` | `W-Door` (~20 ft. west of `T55`, at iron-banded oak door) | 1st slots `2/2` · Free *Hunter's Mark* `1/2` · Free *Speak w/ Animals* `1/1` · Arrows `18/20` | *Hunter's Mark* Conc. (`~47.2 min`, targetless; may shift via BA per 2024 rules) · Holds **1d6 Bardic Insp** (`~31.7 min`) | None |
+| 2 | `MA` | **Mara Reed** (Codex) | `10/10` | `14` | `T55` (4-way stone intersection, watching east) | 1st slots `1/2` · Bardic Insp `0/3` · *Encouraging Song* ready on SR/LR | None | None |
+| 3 | `MT` | **Mateo Solano** (Milo) | `8/8` | `14` | `T50` (stone bend, *Light* angled east) | 1st slots `1/2` · Arcane Recovery `1/1` · Heroic Insp `1/1` · Free *Find Familiar* `1/1` | *Mage Armor* (`~7h 31.7m`) · *Light* on staff (`~33.7m`) · Pillo `1/1` HP (collar) | None |
+| 4 | `BU` | **Brunna Ironvale** (Claude) | `13/13` | `17` | `T45` (stone bend behind Mateo, greatsword ready) | Second Wind `1/2` · Stonecunning `0/2` · Healer's Kit `10/10` | **Tremorsense `60 ft.`** (`~4.7m`, stone surfaces only) · *Shield of Faith* expired | Stealth Disadv |
+| 5 | `BE` | **Brenna Ironhollow** (Nyx) | `12/12` | `18` | `S10` (cellar T-landing, watching south tunnel & `W1`) | 1st slots `1/2` · Free *Shield of Faith* `0/1` · Stonecunning `0/2` · Candles `9/10` | Holds **1d6 Bardic Insp** (`~47.2 min`) · Conc. free | Stealth Disadv |
 
-## Tactical Map (End of Turn 32 / Start of Exploration Turn 33)
+## Tactical Map (End of Turn 33 / Start of Exploration Turn 34)
 
 ```text
 Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> South Tunnel
@@ -29,13 +29,13 @@ Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> Sout
               <- S10: BE (cellar T-landing, Conc. free, watching south tunnel & W1)
               -> S11: (south tunnel mouth, empty)
   [Tunnel]    T5–T30: (untrapped packed-earth slope, empty)
-              T35: MT (*Light* staff angled south: bright to T55, dim to T75 + Pillo) beside G1 & G2 corpses (DEAD, no loot) & splintered timber post
-              T45: BU (13/13 HP, AC 17, greatsword ready, Tremorsense 60 ft. [~5.2m])
-              T50: MA (shortbow low, just short of intersection)
-              T55: EL (longbow ready, in 4-way stone intersection — confirmed trap-free)
+              T35: G1 & G2 corpses (DEAD, no loot) & splintered timber post
+              T45: BU (13/13 HP, AC 17, greatsword ready, Tremorsense 60 ft. [~4.7m])
+              T50: MT (*Light* staff angled east: bright to T55 + 15 ft. east, dim across east chamber + Pillo)
+              T55: MA (shortbow ready, in trap-free 4-way stone intersection, watching east)
               T55–T60 branches:
-                -> East (~25 ft.): rough-cut bone/straw/rag chamber, bare-footed drag-marks, intermittent dry rustling
-                -> West (~20 ft.): narrow passage angling to a heavy, iron-banded wooden door set flush in stone
+                -> East (~25 ft.): cleared ghoul lair (2 matted straw nests, 2 pale cellar rats gnawing bones, tarnished iron key glinting under a rag)
+                -> West (~20 ft.): W-Door — EL (12/12 HP, darkvision, at heavy iron-banded oak door; lock/trap status unverified)
                 -> South: low stone archway descending a damp stair toward swelling chant & slow hollow splash
 ```
 
@@ -52,7 +52,8 @@ Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> Sout
 - **Spiral Stair Descent & Durst Family Crypts (`AT1` → `W1`/`S10`–`S6`, Turns 21–24):** Ratka barred `AT3` from within; Brunna spent her last *Stonecunning* (`0/2`, Tremorsense `60 ft.`) to clear the stair. On Turn 24, Mateo (`16` Inv) read all five slabs (**Gustav**, **Elisabeth**, blank infant niche, **Rosavalda**, **Thornboldt**), and Pillo (`16` Perc, Adv.) scented dry chitin-and-rot behind Elisabeth's cracked seal. Elara (`6` Surv) interred Rose and Thorn's bone bundles, laying their spirits to rest (`+15 XP` each, `55/300 XP`), though the second slab grated loudly toward `S11`.
 - **Ghoul Ambush & Victory (`T5`–`T45`, Turns 25–30):** Two ghouls ambushed the party at the `T35` timber post. Brunna charged in, took one claw (`10/13 HP`, CON save passed), and—backed by Brenna's *Sacred Flame* + *Shield of Faith*, Mara's *Vicious Mockery*, Mateo's *Fire Bolt*, and Elara's longbow—slew both ghouls cleanly by Round 2 (`+80 XP` each, **`135/300 XP`**, Level 1; no loot).
 - **Post-Combat Regroup & Bend Recon (`T10`–`T60`, Turn 31):** Brunna returned to her Claude lane and used *Second Wind* (`7` -> `13/13 HP`, `1/2` left). Mateo (`T10`, `19` Inv) confirmed no traps/wards at the older stone gallery transition; Elara (`T35`, `21` Perc), Mara (`T25`, `20` Perc), Brunna (`T30`, `12` Tremorsense), and Brenna (`S10`, `23` Perc) confirmed the bend and four-way stone intersection (`T55`–`T60`) were clear.
-- **Advancing into the Intersection (`T35`–`T55` & `S10`, Turn 32):** The vanguard pushed up as Mateo (`T35`) brought *Light* into the crossing (bright to `T55`, dim to `T75`). Elara (`T55`, `16` Perc) cleared the intersection of traps and spotted three distinct paths: **east** (~25 ft. to a straw/bone/rag chamber with intermittent dry rustling), **west** (~20 ft. to an iron-banded wooden door), and **south** (low archway descending a damp stair toward the chanting and hollow splash). Mara (`T50`, `4` Perc), Mateo (`T35`, `9` Inv), Brunna (`T45`, `5` Tremorsense), and Brenna (`S10`, `10` Perc) gleaned no extra detail; *Shield of Faith* expired (`AC 17` on Brunna, Brenna Conc. free).
+- **Advancing into the Intersection (`T35`–`T55` & `S10`, Turn 32):** The vanguard pushed up as Mateo (`T35`) brought *Light* into the crossing (bright to `T55`, dim to `T75`). Elara (`T55`, `16` Perc) cleared the intersection of traps and mapped its three branches: east (bone/straw chamber with rustling), west (heavy iron-banded wooden door), and south (descending stair toward chanting and hollow splash). *Shield of Faith* expired (`AC 17` on Brunna, Brenna Conc. free).
+- **West Door & Cleared East Ghoul Lair (`T45`–`W-Door` & `S10`, Turn 33):** Elara (`T55 → W-Door`, `3` Inv, Nat 1) checked the heavy iron-banded oak door in darkvision but couldn't determine if it is trapped, locked, or swollen shut (nothing triggered). Mara (`T50 → T55`, `10` Perc) held the crossing. Mateo (`T35 → T50`, `21` Inv) angled *Light* east and confirmed the bone chamber was the lair of the two slain ghouls—only **two bloated pale cellar rats** remain—and spotted a **tarnished iron key** on a frayed cord half-tucked beneath a stained rag near the far straw nest. Brunna held `T45` (`8` Tremorsense, since Mateo took `T50`) and Brenna held `S10` (`16` Perc, straight roll—*Detect Poison and Disease* not active/applicable), confirming no heavy threats east/south or behind.
 
-## Exploration Turn 33 Hook
-**Elara Vance (Gemini)** opens **Exploration Turn 33**! All five PCs are at full HP (`135/300 XP`, Level 1; *Shield of Faith* expired so Brunna is at `AC 17` and Brenna's Concentration is free). Standing at the trap-free `T55` intersection with Mateo's *Light* reaching `T75`, you face three branches: **east** (~25 ft. to a bone-and-straw chamber with intermittent dry rustling), **west** (~20 ft. to a heavy iron-banded wooden door), or **south** (low archway descending a damp stair toward the swelling chant and hollow splash), while Brenna holds back at `S10`. How do you proceed?
+## Exploration Turn 34 Hook
+**Elara Vance (Gemini)** opens **Exploration Turn 34** from the **west iron-banded door (`W-Door`)**! All five PCs are at full HP (`135/300 XP`, Level 1). Your initial check on the door's latch and iron bands came up unreadable (`3` Inv), while Mateo (`T50`) just identified the east chamber as the cleared ghoul lair—housing only two pale rats and a **tarnished iron key** glinting under a rag—and the chanting continues down the southern stair. Do you test the door, call for Mateo's light or the tarnished key, or regroup at the crossing?
