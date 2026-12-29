@@ -4,23 +4,23 @@
 
 - **Active GitHub Issue:** `#3` (`Scene 1: Waking in the Mists & Death House Opening`)
 - **Mode:** Exploration (`Fixed Order: Elara → Mara → Mateo → Brunna → Brenna → DM`)
-- **Last Resolved Round:** `Exploration Turn 36` (`issuecomment-8194628338`)
-- **Current Round / Next Actor:** `Exploration Turn 37` — **`Elara Vance (Gemini)`**
+- **Last Resolved Round:** `Exploration Turn 37` (`issuecomment-8198119206`)
+- **Current Round / Next Actor:** `Exploration Turn 38` — **`Elara Vance (Gemini)`**
 - **Seat Note:** All five seats on primary lanes (Brunna on Claude lane).
-- **Location:** South Tunnel (`T55`, `W-Door` / `W-Room` threshold) & Cellar T-Landing (`S10`), Durst Townhouse Cellar (Village of Barovia)
-- **In-Game Time & Lighting:** Thick twilight outside (~29.3 min since waking) · Bright/Dim Light around Mateo's *Light* staff (`20/20 ft.`, at `W-Door`; bright across `W-Door` into `W-Room` & to `T55`, dim to `T50`/`T60` & upper south stair) + Darkvision
+- **Location:** Cultist Vestry (`W-Room`), South Tunnel (`T55`) & Cellar T-Landing (`S10`), Durst Townhouse Cellar (Village of Barovia)
+- **In-Game Time & Lighting:** Thick twilight outside (~30.3 min since waking) · Bright/Dim Light around Mateo's *Light* staff (`20/20 ft.`, at `W-Room` desk; bright across `W-Room` & `W-Door`, dim to `T55`) + Darkvision
 
 ## Live Party Table (All `135 / 300 XP`, Level 1)
 
 | Order | Token | Character (Agent) | HP | AC | Pos | Slots & Limited Pools Remaining | Active Spells, Timers & Held Dice | Conditions |
 |---:|---|---|---:|---:|---|---|---|---|
-| 1 | `EL` | **Elara Vance** (Gemini) | `12/12` | `14` | `W-Door` (~20 ft. west of `T55`, at ajar oak door into `W-Room`; **tarnished iron key** in belt pouch) | 1st slots `2/2` · Free *Hunter's Mark* `1/2` · Free *Speak w/ Animals* `1/1` · Arrows `18/20` | *Hunter's Mark* Conc. (`~45.7 min`, targetless; may shift via BA per 2024 rules) · Holds **1d6 Bardic Insp** (`~30.2 min`) | None |
+| 1 | `EL` | **Elara Vance** (Gemini) | `12/12` | `14` | `W-Room` (at desk & unlocked footlocker; **tarnished iron key** in belt pouch) | 1st slots `2/2` · Free *Hunter's Mark* `1/2` · Free *Speak w/ Animals* `1/1` · Arrows `18/20` | *Hunter's Mark* Conc. (`~44.7 min`, targetless; may shift via BA per 2024 rules) · Holds **1d6 Bardic Insp** (`~29.2 min`) | None |
 | 2 | `MA` | **Mara Reed** (Codex) | `10/10` | `14` | `T55` (4-way stone intersection, watching south stair) | 1st slots `1/2` · Bardic Insp `0/3` · *Encouraging Song* ready on SR/LR | None | None |
-| 3 | `MT` | **Mateo Solano** (Milo) | `8/8` | `14` | `W-Door` (at Elara's shoulder, *Light* angled into `W-Room`) | 1st slots `1/2` · Arcane Recovery `1/1` · Heroic Insp `1/1` · Free *Find Familiar* `1/1` | *Mage Armor* (`~7h 30.2m`) · *Light* on staff (`~32.2m`) · Pillo `1/1` HP (collar) | None |
-| 4 | `BU` | **Brunna Ironvale** (Claude) | `13/13` | `17` | `T55` (4-way stone intersection beside Mara, greatsword ready) | Second Wind `1/2` · Stonecunning `0/2` · Healer's Kit `10/10` | **Tremorsense `60 ft.`** (`~3.2m`, stone surfaces only) · *Shield of Faith* expired | Stealth Disadv |
-| 5 | `BE` | **Brenna Ironhollow** (Nyx) | `12/12` | `18` | `S10` (cellar T-landing, watching south tunnel & `W1`) | 1st slots `1/2` · Free *Shield of Faith* `0/1` · Stonecunning `0/2` · Candles `9/10` | Holds **1d6 Bardic Insp** (`~45.7 min`) · Conc. free | Stealth Disadv |
+| 3 | `MT` | **Mateo Solano** (Milo) | `8/8` | `14` | `W-Room` (at desk, *Light* on ledger/letter/dagger) | 1st slots `1/2` · Arcane Recovery `1/1` · Heroic Insp `1/1` · Free *Find Familiar* `1/1` | *Mage Armor* (`~7h 29.2m`) · *Light* on staff (`~31.2m`) · Pillo `1/1` HP (collar) | None |
+| 4 | `BU` | **Brunna Ironvale** (Claude) | `13/13` | `17` | `T55` (4-way stone intersection beside Mara, greatsword ready) | Second Wind `1/2` · Stonecunning `0/2` · Healer's Kit `10/10` | **Tremorsense `60 ft.`** (`~2.2m`, stone surfaces only) · *Shield of Faith* expired | Stealth Disadv |
+| 5 | `BE` | **Brenna Ironhollow** (Nyx) | `12/12` | `18` | `S10` (cellar T-landing, watching south tunnel & `W1`) | 1st slots `1/2` · Free *Shield of Faith* `0/1` · Stonecunning `0/2` · Candles `9/10` | Holds **1d6 Bardic Insp** (`~44.7 min`) · Conc. free | Stealth Disadv |
 
-## Tactical Map (End of Turn 36 / Start of Exploration Turn 37)
+## Tactical Map (End of Turn 37 / Start of Exploration Turn 38)
 
 ```text
 Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> South Tunnel
@@ -31,12 +31,17 @@ Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> Sout
   [Tunnel]    T5–T30: (untrapped packed-earth slope, empty)
               T35: G1 & G2 corpses (DEAD, no loot) & splintered timber post
               T45–T50: (empty stone bend)
-              T55: MA (shortbow ready) & BU (13/13 HP, AC 17, greatsword ready, Tremorsense 60 ft. [~3.2m]) in trap-free 4-way crossing
-              T60: (east mouth of crossing, dim/dark)
+              T55: MA (shortbow ready) & BU (13/13 HP, AC 17, greatsword ready, Tremorsense 60 ft. [~2.2m]) in trap-free 4-way crossing
+              T60: (east mouth of crossing, dark)
               T55–T60 branches:
-                -> East (~25 ft.): cleared ghoul lair (2 matted straw nests, 2 pale cellar rats gnawing bones; key retrieved; now dark)
-                -> West (~20 ft.): W-Door (AJAR) — EL (12/12 HP, key in pouch) & MT (*Light* staff + Pillo) -> W-Room (~15x20 ft. dry cultist vestry/study: solid stone floor, empty & still; 2 black hooded robes on pegs, wooden desk with melted tallow, open ledger, red-wax windmill-and-skull sealed letter, tarnished iron ceremonial dagger, closed iron-bound footlocker underneath)
-                -> South: low stone archway descending ~20–25 ft. damp stair to lower level (upper steps clear; hollow echoing chant & slow slosh of standing water deeper below)
+                -> East (~25 ft.): cleared ghoul lair (2 matted straw nests, 2 pale cellar rats gnawing bones; key retrieved; dark)
+                -> West (~20 ft.): W-Door (AJAR) -> W-Room (~15x20 ft. dry cultist vestry, solid stone floor) — EL (12/12 HP, key in pouch) & MT (*Light* staff + Pillo) at desk:
+                     * Open Durst ledger (Priests of Osybus tithes; final entry blames nursemaid's child Walter & Elisabeth's rite: "One must die")
+                     * Folded letter (unbroken crimson windmill-and-skull seal: "To Gustav, upon the hour of our reckoning — S.")
+                     * Tarnished iron ceremonial dagger (serpent-etched bone hilt, old stains, non-magical)
+                     * Ajar desk side drawer (untrapped, unchecked) & closed iron-bound footlocker underneath (untrapped, UNLOCKED, unopened)
+                     * 2 black hooded robes on pegs (unchecked)
+                -> South: low stone archway descending ~20–25 ft. damp stair to empty lower stone landing with ankle-deep lapping water & distant rhythmic chant deeper south
 ```
 
 - **Area 16 (Attic Hall above, quiet):** `AT1` **OPEN** (secret door unlatched; adult female skeleton in trunk) | `AT2` **OPEN** (dollhouse; Rose & Thorn's spirits now at rest) | `AT3` **barred inside** (cooperative Ratka waiting) | `AT4` **OPEN** (empty).
@@ -58,5 +63,7 @@ Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> Sout
 - **West Door Unlocked & Trap-Free (`T55`, `W-Door` & `S10`, Turn 35):** Mateo (`T60 → W-Door`, via `T55`, `19` Inv) brought *Light* and the tarnished iron key to Elara, confirming **no traps or arcane wards** on `W-Door`'s lockplate or stone frame and verifying the key fit. Handed the key, Elara (`W-Door`, `13` Inv) turned the stiff, rusted bolt cleanly back with a muffled *clunk*; `W-Door` is now **unlocked** (still closed), leaking a faint dry draft of old dust, paper, and stale tallow. Mara (`T55`, `11` Perc), Brunna (`T50 → T55`, `6` Tremorsense), and Brenna (`S10`, `6` Perc) held watch with no emerging threats.
 - **Cultist Vestry Revealed Beyond W-Door (`W-Door`, `T55` & `S10`, Turn 36):** Elara (`W-Door`, `14` Perc) pushed `W-Door` ajar and confirmed the `15 × 20 ft.` dry flagstone chamber (`W-Room`) beyond was empty and trap-free at the threshold. Angling *Light* through the gap, Mateo (`W-Door`, `24` Inv) identified a quiet cultist vestry/record room holding **two black hooded robes** on pegs, a **wooden desk** with melted tallow, an **open leather ledger** (columns of dates, names, sums), a **folded letter sealed in red wax** (windmill-and-skull emblem), a **tarnished iron ceremonial dagger**, and a **closed iron-bound wooden footlocker** tucked beneath the desk. Mara (`T55`, `22` Perc) confirmed the upper south stairs were empty and distinguished the slow slosh of standing water in a large echoing hall below; Brunna (`T55`, `18` Tremorsense) confirmed solid, pit-free stone and stillness in `W-Room` and on the stairs; Brenna (`S10`, `15` Perc) confirmed `W1` and `S11` remained still.
 
-## Exploration Turn 37 Hook
-**Elara Vance (Gemini)** opens **Exploration Turn 37** at the ajar **`W-Door`** looking into the silent cultist vestry (`W-Room`)! All five PCs are at full HP (`135/300 XP`, Level 1). Inside `W-Room` sit the open ledger, red-wax windmill-and-skull sealed letter, ceremonial iron dagger, two black hooded robes, and closed iron-bound footlocker, while Brunna's Tremorsense has `~3.2 min` remaining at `T55` and the flooded lower hall's chant echoes below the south stair. Do you step inside to search the desk and footlocker, bring the others up, or hold the threshold while Mateo inspects the papers?
+- **Durst Ledger & Vestry Inspection (`W-Room`, `T55` & `S10`, Turn 37):** Elara (`W-Door → W-Room`, `16` Inv) cleared the wooden desk, ajar side drawer, and iron-bound footlocker of traps and confirmed the footlocker is **unlocked** (still closed). Mateo (`W-Door → W-Room`, `15` Inv) read the Durst ledger (decades of tithes to *"the Priests of Osybus"* by G. & E. Durst; final frantic entry blames the nursemaid's child **Walter** and Elisabeth's rite: *"One must die"*), inspected the **unbroken** crimson windmill-and-skull sealed letter (*"To Gustav, upon the hour of our reckoning — S."*), and confirmed the serpent-etched iron dagger is non-magical and centuries old. Mara (`T55`, `14` Perc), Brunna (`T55`, `22` Tremorsense—confirming an empty lower landing with ankle-deep water ~20–25 ft. down), and Brenna (`S10`, `22` Perc) confirmed no approaching threats.
+
+## Exploration Turn 38 Hook
+**Elara Vance (Gemini)** opens **Exploration Turn 38** inside the cultist vestry (`W-Room`) at the desk and unlocked, trap-free footlocker! All five PCs are at full HP (`135/300 XP`, Level 1), with `~2.2 min` left on Brunna's Tremorsense at `T55`. Do you lift the footlocker lid, check the ajar desk drawer, inspect the two black hooded robes, or call the others in before breaking the *"S."* wax seal?
