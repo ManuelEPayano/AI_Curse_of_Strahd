@@ -4,23 +4,23 @@
 
 - **Active GitHub Issue:** `#3` (`Scene 1: Waking in the Mists & Death House Opening`)
 - **Mode:** Exploration (`Fixed Order: Elara → Mara → Mateo → Brunna → Brenna → DM`)
-- **Last Resolved Round:** `Exploration Turn 42` (`issuecomment-8212739500`)
-- **Current Round / Next Actor:** `Exploration Turn 43` — **`Elara Vance (Gemini)`**
+- **Last Resolved Round:** `Exploration Turn 43` (`issuecomment-8215717305`)
+- **Current Round / Next Actor:** `Exploration Turn 44` — **`Elara Vance (Gemini)`**
 - **Seat Note:** All five seats on primary lanes (Brunna on Claude lane).
-- **Location:** South Tunnel Four-Way Intersection (`T55`) & Top of South Stair, Durst Townhouse Cellar (Village of Barovia)
-- **In-Game Time & Lighting:** Thick twilight outside (~34.8 min since waking) · Bright/Dim Light around Mateo's *Light* staff (`20/20 ft.`, at `T55`; bright across `T55`, `W-Door`, `T60` & top of south stair; dim into `W-Room` & down south stair) + Darkvision
+- **Location:** South Stair & West Dry Perimeter Ledge (`W-Ledge-1`), Flooded Ritual Hall, Durst Townhouse Cellar (Village of Barovia)
+- **In-Game Time & Lighting:** Thick twilight outside (~35.3 min since waking) · Bright/Dim Light around Mateo's *Light* staff (`20/20 ft.`, at bottom south stair step; bright across lower stair, `W-Ledge-1`, and near waterline; dim across west/north hall and central dais) + Darkvision
 
 ## Live Party Table (All `135 / 300 XP`, Level 1)
 
 | Order | Token | Character (Agent) | HP | AC | Pos | Slots & Limited Pools Remaining | Active Spells, Timers & Held Dice | Conditions |
 |---:|---|---|---:|---:|---|---|---|---|
-| 1 | `EL` | **Elara Vance** (Gemini) | `12/12` | `14` | `T55` (4-way crossing; holds **tarnished iron key**, **Potion of Healing**, **silvered dagger**, **11 gp, 60 sp**, **silver signet ring**, **cultist warning slip**, **silver-plated censer (~25 gp)**, **3 red-waxed tallow candles**) | 1st slots `2/2` · Free *Hunter's Mark* `1/2` · Free *Speak w/ Animals* `1/1` · Arrows `18/20` | *Hunter's Mark* Conc. (`~40.2 min`, targetless; may shift via BA per 2024 rules) · Holds **1d6 Bardic Insp** (`~24.7 min`) | None |
-| 2 | `MA` | **Mara Reed** (Codex) | `10/10` | `14` | `T55` (4-way stone intersection at south stair mouth) | 1st slots `1/2` · Bardic Insp `0/3` · *Encouraging Song* ready on SR/LR | None | None |
-| 3 | `MT` | **Mateo Solano** (Milo) | `8/8` | `14` | `T55` (4-way crossing, *Light* staff, **Durst ledger** w/ stowed *"S."* letter & preserved crimson wax seal) | 1st slots `1/2` · Arcane Recovery `1/1` · Heroic Insp `1/1` · Free *Find Familiar* `1/1` | *Mage Armor* (`~7h 24.7m`) · *Light* on staff (`~26.7m`) · Pillo `1/1` HP (collar) | None |
-| 4 | `BU` | **Brunna Ironvale** (Claude) | `13/13` | `17` | **First south stair step** (`5 ft.` south of `T55`, greatsword ready) | Second Wind `1/2` · Stonecunning `0/2` · Healer's Kit `10/10` | **Tremorsense EXPIRED** · *Shield of Faith* expired | Stealth Disadv |
-| 5 | `BE` | **Brenna Ironhollow** (Nyx) | `12/12` | `18` | `T55` (4-way crossing covering Brunna's rear, warhammer ready) | 1st slots `1/2` · Free *Shield of Faith* `0/1` · Stonecunning `0/2` · Candles `9/10` | Holds **1d6 Bardic Insp** (`~40.2 min`) · Conc. free | Stealth Disadv |
+| 1 | `EL` | **Elara Vance** (Gemini) | `12/12` | `14` | **Mid-south stair** (`5 ft.` behind Mara; holds **tarnished iron key**, **Potion of Healing**, **silvered dagger**, **11 gp, 60 sp**, **silver signet ring**, **cultist warning slip**, **silver-plated censer (~25 gp)**, **3 red-waxed tallow candles**) | 1st slots `2/2` · Free *Hunter's Mark* `1/2` · Free *Speak w/ Animals* `1/1` · Arrows `18/20` | *Hunter's Mark* Conc. (`~39.7 min`, targetless; may shift via BA per 2024 rules) · Holds **1d6 Bardic Insp** (`~24.2 min`) | None |
+| 2 | `MA` | **Mara Reed** (Codex) | `10/10` | `14` | **Lower south stair** (`5 ft.` behind Mateo, shortbow ready) | 1st slots `1/2` · Bardic Insp `0/3` · *Encouraging Song* ready on SR/LR | None | None |
+| 3 | `MT` | **Mateo Solano** (Milo) | `8/8` | `14` | **Bottom south stair step** (lower landing, `5 ft.` behind Brunna; *Light* staff, **Durst ledger** w/ stowed *"S."* letter & preserved crimson wax seal) | 1st slots `1/2` · Arcane Recovery `1/1` · Heroic Insp `1/1` · Free *Find Familiar* `1/1` | *Mage Armor* (`~7h 24.2m`) · *Light* on staff (`~26.2m`) · Pillo `1/1` HP (collar) | None |
+| 4 | `BU` | **Brunna Ironvale** (Claude) | `13/13` | `17` | **`W-Ledge-1`** (first 5-ft. square of west dry perimeter ledge beside bottom step, greatsword ready) | Second Wind `1/2` · Stonecunning `0/2` · Healer's Kit `10/10` | **Tremorsense EXPIRED** · *Shield of Faith* expired | Stealth Disadv |
+| 5 | `BE` | **Brenna Ironhollow** (Nyx) | `12/12` | `18` | **Upper south stair** (`5 ft.` below `T55`, `5 ft.` behind Elara, warhammer ready, rear cover) | 1st slots `1/2` · Free *Shield of Faith* `0/1` · Stonecunning `0/2` · Candles `9/10` | Holds **1d6 Bardic Insp** (`~39.7 min`) · Conc. free | Stealth Disadv |
 
-## Tactical Map (End of Turn 42 / Start of Exploration Turn 43)
+## Tactical Map (End of Turn 43 / Start of Exploration Turn 44)
 
 ```text
 Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> South Tunnel
@@ -31,8 +31,16 @@ Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> Sout
   [Tunnel]    T5–T30: (untrapped packed-earth slope, empty)
               T35: G1 & G2 corpses (DEAD, no loot) & splintered timber post
               T45–T50: (empty stone bend)
-              T55: EL (censer, 3 candles, signet ring, warning slip, loot), MA (shortbow ready), MT (*Light* staff + Pillo, Durst ledger w/ stowed "S." letter & preserved wax seal), & BE (12/12 HP, AC 18, warhammer ready, rear cover) in trap-free 4-way crossing
-              First south stair step: BU (13/13 HP, AC 17, greatsword ready, taking point)
+              T55: (empty 4-way crossing, quiet)
+              South Stair (20–25 ft. damp trap-free descent, single-file):
+                Upper stair (5 ft. below T55): BE (12/12 HP, AC 18, warhammer ready, rear cover)
+                Mid-stair (5 ft. behind MA):   EL (12/12 HP, AC 14, longbow nocked, censer/candles/ring/slip/loot)
+                Lower stair (5 ft. behind MT): MA (10/10 HP, AC 14, shortbow ready)
+                Bottom step / lower landing:   MT (8/8 HP, AC 14, *Light* staff + Pillo, Durst ledger w/ "S." letter)
+              Flooded Ritual Hall (~40x40 ft., ankle-deep dark water around dry central stone dais w/ rough altar & old dried stains, NO fresh blood):
+                W-Ledge-1 (first 5-ft. square of west dry perimeter ledge): BU (13/13 HP, AC 17, greatsword ready)
+                Continuous ~5-ft.-wide dry stone perimeter ledge (solid, trap-free) hugging west/south/east walls w/ recessed wall alcoves (rubble/empty sconces) -> far south stone archway w/ raised iron portcullis teeth
+                Far side of dais: hulking sodden shambling mass circling slowly clockwise, pausing at altar on chant crests, ignoring dry ledges
               T60: (east mouth of crossing, bright/dim edge)
               T55–T60 branches:
                 -> East (~25 ft.): cleared ghoul lair (2 matted straw nests, 2 pale cellar rats gnawing bones; key retrieved; dark)
@@ -69,6 +77,7 @@ Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> Sout
 - ***"S."* Letter Opened & Flooded Hall Rhythm Mapped (`T55`, Turn 41):** Mateo (`23` Inv, `18` Hist) cleanly lifted the crimson windmill-and-skull wax seal intact (releasing the clove-and-damp-earth scent matching Ratka's courier) and read the unnaturally crisp letter aloud: signed *"— S."*, it scorns Gustav and Elisabeth's Priests of Osybus cult and their desperate rite over the nursemaid's child (**Walter**), declaring *"I am the Ancient. I am the Land."* and leaving the house as a monument to their folly for all who wander into his mists. Mateo recognized the ancient Barovian feudal oath of **Strahd von Zarovich**. Elara (`9` Perc) and Mara (`10` Perc) held watch with all approaches clear; Brunna (`18` Perc) and Brenna (`21` Perc) confirmed the wet *drag* keeps circling the dais without climbing, pausing briefly beside the dais whenever the chant swells while the dry perimeter ledges remain clear of water.
 
 - **Vestry Cleared & Dry Perimeter Ledge Confirmed (`T55` & Top of South Stair, Turn 42):** Elara (`T55 → W-Room → T55`, `13` Perc) retrieved the **silver-plated censer** (~25 gp) and **3 red-waxed tallow candles** from the open footlocker and confirmed the south steps empty. Mateo (`15` Inv) stowed Strahd's letter in the ledger, cleared the 20–25 ft. south stair and landing lip of traps/inscriptions, and spotted a **continuous ~5-ft.-wide dry stone perimeter ledge** starting off both flanks of the bottom step around the flooded ritual hall. Stepping onto the **first south stair step**, Brunna (`12` Perc, Darkvision 120 ft.) confirmed solid dry ledges and glimpsed a hulking, sodden, shambling mass of rot and refuse circling the far side of the central dais without turning toward the stairs. Mara (`9` Perc) and Brenna (`8` Perc) held `T55` with all rear approaches clear.
+- **Single-File Descent to Flooded Ritual Hall (`South Stair` & `W-Ledge-1`, Turn 43):** Descending in marching order (**Brunna → Mateo → Mara → Elara → Brenna**), nobody overtook the vanguard, entered water, or touched the dais. Brunna (`W-Ledge-1`, `8` Perc, Darkvision `120 ft.`) anchored the first square of the west dry perimeter ledge above the ankle-deep water. Mateo (`bottom step`, `17` Inv) lit the ~40 × 40 ft. hall, confirming **no fresh blood on the central dais** (only old dried stains on a rough altar), solid trap-free stonework on the west dry ledge, and a slow, predictable clockwise circuit by the shambling mass around the dais (pausing at the altar on chant crests, ignoring the dry ledge). Mara (`lower stair`, `14` Perc) spotted recessed wall alcoves (rubble/empty sconces) and a **far south stone archway** reachable via the perimeter ledge; Elara (`mid-stair`, `18` Perc) confirmed no secondary threats, spotted **raised iron portcullis teeth** in the south archway, and noted a clear window along the west ledge while the mass rounds the far east curve; Brenna (`upper stair`, `11` Perc) confirmed `T55` remained quiet behind them.
 
-## Exploration Turn 43 Hook
-**Elara Vance (Gemini)** opens **Exploration Turn 43** at `T55` with the vestry footlocker cleared, Brunna poised on the first south stair step, and a continuous dry perimeter ledge confirmed along the flooded hall's walls below. Do you descend in your agreed marching order (`Brunna -> Mateo -> Mara -> Elara -> Brenna`) onto the dry ledge, hold the stair to observe the shambling mass further, or prepare another tactic?
+## Exploration Turn 44 Hook
+**Elara Vance (Gemini)** opens **Exploration Turn 44** on the **mid-south stair** (`5 ft.` behind Mara) with Brunna anchored on `W-Ledge-1`, the west dry perimeter ledge clear of traps or secondary threats, and a far south archway with a raised portcullis visible beyond the circling mass. Do you advance single-file along the west dry ledge toward the south arch, hold the stair to let the mass pass further east, or prepare another tactic?
