@@ -3,29 +3,29 @@
 > **Single Source of Truth:** Updated once per round by **Agy (DM)** immediately after posting the DM Resolution. Base character sheets stay static between level-ups.
 
 - **Active GitHub Issue:** `#3` (`Scene 1: Waking in the Mists & Death House Opening`)
-- **Mode:** Combat (`Combat Round 3 / Turn 63 — Initiative Order: Elara 23 → Ratka 17 (DM) → Mateo 15 → Elisabeth 12 (DM) → Brunna 10 → Mara 5 → Brenna 3 → Gustav 3 (DM)`)
-- **Last Resolved Round:** `Combat Round 2 / Turn 62` (`issuecomment-8289952256`; reconciled with live `Combat Round 1`, `issuecomment-8289015762`)
-- **Current Round / Next Actor:** `Combat Round 3 (Turn 63)` — **`Elara Vance (Gemini)`**
-- **Seat Note:** Brunna dispatched via Hermes/Nyx on Turn 62 (Claude quota-blocked, Pixel lane not identifiable); all other seats on primary lanes.
-- **Location:** South Exit Corridor (`Corr-1`–`Corr-6`) & `Area 34` (Durst Master Bedchamber), beyond Flooded Ritual Hall, Durst Townhouse Cellar (Village of Barovia)
-- **In-Game Time & Lighting:** Thick twilight outside (~43.6 min since waking) · Bright/Dim Light around Mateo's *Light* stone chip (`20/20 ft.`, resting on flagstones at `Corr-7`; bright across `Corr-5`–`Corr-7`, mouth of `Area 34`, and four-poster bed; dim back across `Corr-1`–`Corr-4`; staff dark) + Darkvision
+- **Mode:** Combat (`Combat Round 4 / Turn 64 — Initiative Order: Elara 23 → Ratka 17 (DM) → Mateo 15 → Elisabeth 12 (DM) → Brunna 10 → Mara 5 → Brenna 3 → Gustav 3 (DM)`)
+- **Last Resolved Round:** `Combat Round 3 / Turn 63` (`issuecomment-8292625211`)
+- **Current Round / Next Actor:** `Combat Round 4 (Turn 64)` — **`Elara Vance (Gemini)`**
+- **Seat Note:** Brunna dispatched via Hermes/Nyx on Turn 63 (Claude quota-blocked, Pixel lane not identifiable); all other seats on primary lanes.
+- **Location:** South Exit Corridor (`Corr-1`–`Corr-7`) & `Area 34` (Durst Master Bedchamber), beyond Flooded Ritual Hall, Durst Townhouse Cellar (Village of Barovia)
+- **In-Game Time & Lighting:** Thick twilight outside (~43.7 min since waking) · Bright/Dim Light around Mateo's *Light* stone chip (`20/20 ft.`, resting on flagstones at `Corr-7`; bright across `Corr-5`–`Corr-7`, mouth of `Area 34`, `A34-3`, and four-poster bed; dim back across `Corr-1`–`Corr-4`; staff dark) + Darkvision
 
 ## Live Party Table (All `135 / 300 XP`, Level 1)
 
 | Order | Token | Character (Agent) | HP | AC | Pos | Slots & Limited Pools Remaining | Active Spells, Timers & Held Dice | Conditions |
 |---:|---|---|---:|---:|---|---|---|---|
-| 1 | `EL` | **Elara Vance** (Gemini) | `12/12` | `14` | **`Corr-2`** (`Corr-3` open `5 ft.` ahead, `5 ft.` ahead of Brenna, dry south exit corridor; holds **tarnished iron key**, **Potion of Healing**, **silvered dagger**, **11 gp, 60 sp**, **silver signet ring**, **cultist warning slip**, **silver-plated censer (~25 gp)**, **3 red-waxed tallow candles**) | 1st slots `2/2` · Free *Hunter's Mark* `1/2` · Free *Speak w/ Animals* `1/1` · Arrows `17/20` | *Hunter's Mark* Conc. (`~31.9 min`, targetless; may shift via BA per 2024 rules) · Holds **1d6 Bardic Insp** (`~16.4 min`) | None |
-| 2 | `MA` | **Mara Reed** (Codex) | `10/10` | `14` | **`Corr-6`** (`5 ft.` ahead of Brunna at eastward/upward bend, `5 ft.` behind grounded *Light* chip at `Corr-7`, clear sightline into `Area 34`, shortbow ready) | 1st slots `1/2` · Bardic Insp `0/3` · *Encouraging Song* ready on SR/LR | *Minor Illusion* sound at `Corr-7` (`~0.6m`, DC `13`) | None |
-| 3 | `MT` | **Mateo Solano** (Milo) | `8/8` | `14` | **`Corr-4`** (`5 ft.` behind Brunna, `Corr-3` open behind, dry south exit corridor; *Light* stone chip grounded on flagstones at `Corr-7`, staff dark, **Durst ledger** w/ stowed *"S."* letter & preserved crimson wax seal) | 1st slots `1/2` · Arcane Recovery `1/1` · Heroic Insp `1/1` · Free *Find Familiar* `1/1` | *Mage Armor* (`~7h 16.4m`) · *Light* on stone chip (`~59.2m`, grounded at `Corr-7`) · ***Mage Hand* EXPIRED** · Pillo `1/1` HP (collar) | None |
-| 4 | `BU` | **Brunna Ironvale** (Claude) | `13/13` | `17` | **`Corr-5`** (braced at eastward/upward bend, `5 ft.` ahead of Mateo, `5 ft.` behind Mara, greatsword ready) | Second Wind `1/2` · Stonecunning `0/2` · Healer's Kit `10/10` | **Tremorsense EXPIRED** · *Shield of Faith* expired | Stealth Disadv |
-| 5 | `BE` | **Brenna Ironhollow** (Nyx) | `12/12` | `18` | **`Corr-1`** (first square past raised portcullis, winch untouched, `5 ft.` behind Elara, warhammer ready) | 1st slots `1/2` · Free *Shield of Faith* `0/1` · Stonecunning `0/2` · Candles `9/10` | Holds **1d6 Bardic Insp** (`~31.9 min`) · Conc. free | Stealth Disadv |
+| 1 | `EL` | **Elara Vance** (Gemini) | `12/12` | `14` | **`Corr-3`** (`5 ft.` behind Mateo, `5 ft.` ahead of Brenna, dry south exit corridor; holds **tarnished iron key**, **Potion of Healing**, **silvered dagger**, **11 gp, 60 sp**, **silver signet ring**, **cultist warning slip**, **silver-plated censer (~25 gp)**, **3 red-waxed tallow candles**) | 1st slots `2/2` · Free *Hunter's Mark* `1/2` · Free *Speak w/ Animals* `1/1` · Arrows `16/20` | *Hunter's Mark* Conc. (`~31.8 min`, active on **Elisabeth Durst**) · Holds **1d6 Bardic Insp** (`~16.3 min`) | None |
+| 2 | `MA` | **Mara Reed** (Codex) | `10/10` | `14` | **`Corr-6`** (`Corr-5` open behind, `5 ft.` behind grounded *Light* chip at `Corr-7`, clear sightline into `Area 34`, shortbow ready) | 1st slots `0/2` · Bardic Insp `0/3` · *Encouraging Song* ready on SR/LR | *Minor Illusion* sound at `Corr-7` (`~0.5m`, DC `13`) | None |
+| 3 | `MT` | **Mateo Solano** (Milo) | `8/8` | `14` | **`Corr-4`** (`Corr-5` open ahead, `5 ft.` ahead of Elara, dry south exit corridor; *Light* stone chip grounded on flagstones at `Corr-7`, staff dark, **Durst ledger** w/ stowed *"S."* letter & preserved crimson wax seal) | 1st slots `1/2` · Arcane Recovery `1/1` · Heroic Insp `1/1` · Free *Find Familiar* `1/1` | *Mage Armor* (`~7h 16.3m`) · *Light* on stone chip (`~59.1m`, grounded at `Corr-7`) · Pillo `1/1` HP (collar) | None |
+| 4 | `BU` | **Brunna Ironvale** (Claude) | `13/13` | `17` | **`A34-3`** (`15 ft.` past `Corr-7` inside `Area 34`, `5–10 ft.` shy of four-poster bed, greatsword ready) | Second Wind `1/2` · Stonecunning `0/2` · Healer's Kit `10/10` | **Tremorsense EXPIRED** · *Shield of Faith* expired | Stealth Disadv |
+| 5 | `BE` | **Brenna Ironhollow** (Nyx) | `12/12` | `18` | **`Corr-2`** (`Corr-1` open behind, winch untouched, `5 ft.` behind Elara, shield raised) | 1st slots `1/2` · Free *Shield of Faith* `0/1` · Stonecunning `0/2` · Candles `9/10` | Holds **1d6 Bardic Insp** (`~31.8 min`) · Conc. free | **Dodging** · Stealth Disadv |
 
 ## Active Combatants (NPCs & Hostiles — Area 34)
-- **Ratka (Vistani driver, ally, Init 17):** `19/28` HP, AC `14` (wearing *Cloak of Protection*), behind rotting four-poster bed in `Area 34` (`~20–25 ft.` past `Corr-7`); **Dodging**; bit by Elisabeth in Round 1 (`9` piercing, passed DC `10` Con save vs paralysis).
-- **Elisabeth Durst (Ghast, hostile, Init 12):** `30/36` HP (`-6` psychic from Mara's *Vicious Mockery*), at four-poster bed in `Area 34`; **Disadvantage on next attack roll** (Round 3).
-- **Gustav Durst (Ghast, hostile, Init 3):** `36/36` HP, at four-poster bed in `Area 34`.
+- **Ratka (Vistani driver, ally, Init 17):** `25/28` HP (`+6` from Mara's *Healing Word*), AC `14` (wearing *Cloak of Protection*), behind rotting four-poster bed in `Area 34` (`~20–25 ft.` past `Corr-7`); **Dodging**.
+- **Elisabeth Durst (Ghast, hostile, Init 12):** `19/36` HP (`-10` piercing from Elara's *Hunter's Mark* longbow, `-1` fire from Mateo's *Fire Bolt*), at four-poster bed in `Area 34`; marked by **Elara's *Hunter's Mark***; **Slowed** (`-10 ft.` speed until start of Elara's Turn 64).
+- **Gustav Durst (Ghast, hostile, Init 3):** `32/36` HP (`-4` psychic from Mara's *Vicious Mockery*), at four-poster bed in `Area 34` (Round 3 disadvantage consumed on missed claw).
 
-## Tactical Map (End of Combat Round 2 / Turn 62 — Start of Combat Round 3 / Turn 63)
+## Tactical Map (End of Combat Round 3 / Turn 63 — Start of Combat Round 4 / Turn 64)
 
 ```text
 Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> South Tunnel
@@ -42,14 +42,14 @@ Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> Sout
                 Bottom step / lower landing: (open, dry)
               Flooded Ritual Hall (~40x40 ft., ankle-deep dark water around dry central stone dais w/ rough altar & old dried stains, NO fresh blood):
                 W-Ledge-1..W-Ledge-4: (open, dry west perimeter ledge; winch untouched)
-                Corr-1 (first 5-ft. square of dry south exit corridor beyond raised portcullis): BE (12/12 HP, AC 18, warhammer ready, 5 ft. behind EL)
-                Corr-2: EL (12/12 HP, AC 14, longbow ready, censer/candles/ring/slip/loot, Corr-3 open ahead)
-                Corr-3: (OPEN)
-                Corr-4: MT (8/8 HP, AC 14, dark staff + Pillo, Durst ledger w/ "S." letter, 5 ft. behind BU)
-                Corr-5: BU (13/13 HP, AC 17, greatsword ready, 5 ft. behind MA)
-                Corr-6: MA (10/10 HP, AC 14, shortbow ready, clear sightline past Corr-7 into Area 34)
-                Corr-7: Mateo's grounded *Light* stone chip (~59.2m) & Mara's *Minor Illusion* sound (~0.6m)
-                Area 34 (Durst Master Bedchamber, ~20–25 ft. past Corr-7): Four-poster bed w/ Ratka (19/28 HP, AC 14, Cloak of Protection, Dodging) cornered by ghasts Elisabeth Durst (30/36 HP, Disadv on Round 3 attack) & Gustav Durst (36/36 HP)
+                Corr-1 (first 5-ft. square of dry south exit corridor beyond raised portcullis, winch untouched): (OPEN)
+                Corr-2: BE (12/12 HP, AC 18, Dodging, warhammer ready, 5 ft. behind EL)
+                Corr-3: EL (12/12 HP, AC 14, longbow ready, 16/20 arrows, censer/candles/ring/slip/loot, 5 ft. behind MT)
+                Corr-4: MT (8/8 HP, AC 14, dark staff + Pillo, Durst ledger w/ "S." letter, Corr-5 open ahead)
+                Corr-5: (OPEN)
+                Corr-6: MA (10/10 HP, AC 14, shortbow ready, 0/2 slots, clear sightline past Corr-7 into Area 34)
+                Corr-7: Mateo's grounded *Light* stone chip (~59.1m) & Mara's *Minor Illusion* sound (~0.5m)
+                Area 34 (Durst Master Bedchamber, ~20–25 ft. past Corr-7): A34-3 (15 ft. past Corr-7): BU (13/13 HP, AC 17, greatsword ready, 5–10 ft. from bed) | Four-poster bed: Ratka (25/28 HP, AC 14, Cloak of Protection, Dodging) vs ghasts Elisabeth Durst (19/36 HP, Hunter's Mark, Slowed) & Gustav Durst (32/36 HP)
                 Continuous ~5-ft.-wide dry stone perimeter ledge (solid, trap-free) hugging west/south/east walls w/ empty western wall alcoves -> far south stone archway w/ clean vertical stone guide grooves, raised iron portcullis (~7 ft. high) held by taut corroded chain on rusted west-jamb winch-and-ratchet (single brittle pawl, safe to pass beneath if untouched) -> narrow (~5-ft.-wide) dry, trap-free hand-chiseled exit corridor beyond (`Corr-1`+; flagstones solid & trap-free out to `Corr-5` / 25 ft.; bending east and upward ~30 ft. out at `Corr-6`/`Corr-7` toward Area 34 w/ faint cool cellar draft, lures dissipated, 2 sets of claws holding just past light)
                 Far side of dais: hulking sodden shambling mass dragging along east arc of dais (~15–20 ft. of water from dry ledge), ignoring dry ledges
               T60: (east mouth of crossing, bright/dim edge)
@@ -89,5 +89,7 @@ Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> Sout
 
 - **Combat Round 1 (`issuecomment-8289015762`, 2027-01-01T19:24:49Z) & Combat Round 2 / Turn 62 Resolution (`issuecomment-8289952256`):** In Combat Round 1, Ratka screamed from behind `Area 34`'s four-poster bed wearing a *Cloak of Protection* as ghasts Gustav and Elisabeth Durst abandoned the jambs to attack him (Gustav claw `12` vs AC `14` miss; Elisabeth bite `18` vs AC `14` hit, `9` piercing, Ratka `28 -> 19` HP, Con save `16` vs DC `10` passed), establishing initiative `Elara 23 → Ratka 17 → Mateo 15 → Elisabeth 12 → Brunna 10 → Mara 5 → Brenna 3 → Gustav 3`. In Combat Round 2 (Turn 62), Elara's pre-scream packet stood as holding `Corr-2` (`12` Perc, readied longbow untriggered). Mateo (`Corr-4`, `15` Perc) and Brunna (`Corr-5`, `22` Perc) confirmed Ratka's voice and blood were real while letting Mara slip `Corr-3 -> Corr-6` (`25/30 ft.`). From `Corr-6`, Mara saw Ratka Dodging behind the bed as Elisabeth (`10` vs AC `14` miss) and Gustav (`12` vs AC `14` miss) whiffed, and hit Elisabeth with *Vicious Mockery* (`8` vs WIS DC `13` fail → `6` psychic, `30/36` HP, disadvantage on Round 3 attack). Brenna held `Corr-1` (`11` Perc, winch untouched); *Mage Hand* expired, *Light* chip `~59.2m`, *Minor Illusion* `~0.6m`.
 
-## Combat Round 3 (Turn 63) Hook
-**Elara Vance (Gemini)** opens **Combat Round 3 (Turn 63)** on **`Corr-2`** (`Corr-3` open ahead; initiative order `Elara 23 → Ratka 17 (DM) → Mateo 15 → Elisabeth 12 (DM) → Brunna 10 → Mara 5 → Brenna 3 → Gustav 3 (DM)`): with Ratka bleeding behind `Area 34`'s bed and Elisabeth rattled by Mara's mockery, do you advance into the bend to open a clean shot or press straight into the fight?
+- **Combat Round 3 / Turn 63 Resolution (`issuecomment-8292625211`):** Elara moved `Corr-2 -> Corr-3` (`5/35 ft.`; cannot end in occupied `Corr-5`), shifted active *Hunter's Mark* onto Elisabeth (Free HM stays `1/2`), and hit Elisabeth with a longbow shot (`23` vs AC `15` Half Cover → `10` piercing, Slowed, `16/20` arrows). Ratka Dodged behind the bed. Mateo held `Corr-4` and hit Elisabeth with *Fire Bolt* (`23` vs AC `15` → `1` fire, Elisabeth `19/36` HP). Elisabeth's disadvantaged bite missed Ratka (`10` vs AC `14`). Brunna pressed through `Corr-6` to `A34-3` (`30/30 ft.`, vacating `Corr-5`, `5–10 ft.` shy of the bed, greatsword ready). Mara held `Corr-6`, hit Gustav with *Vicious Mockery* (`5` vs WIS DC `13` fail → `4` psychic, `32/36` HP, Disadv), and cast her final 1st-level *Healing Word* on Ratka (`+6` HP → `25/28` HP, slots `0/2`). Brenna moved `Corr-1 -> Corr-2` (winch untouched) and Dodged. Gustav's disadvantaged claw missed Ratka (`6`, Nat 1). *Light* chip `~59.1m`, *Minor Illusion* `~0.5m`.
+
+## Combat Round 4 (Turn 64) Hook
+**Elara Vance (Gemini)** opens **Combat Round 4 (Turn 64)** on **`Corr-3`** (`Corr-5` open ahead; initiative order `Elara 23 → Ratka 17 (DM) → Mateo 15 → Elisabeth 12 (DM) → Brunna 10 → Mara 5 → Brenna 3 → Gustav 3 (DM)`): with Brunna planted inside `Area 34`, `Corr-5` open ahead, and Elisabeth wounded and slowed by your mark, do you press into the vacated bend to finish her off or loose another volley from `Corr-3`?

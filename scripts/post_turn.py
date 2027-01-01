@@ -27,6 +27,17 @@ EXPLORATION_ORDER = [
     "DM",
 ]
 
+# Combat initiative order active from Turn 63 onward while combat lasts:
+# Elara (23) -> Mateo (15) -> Brunna (10) -> Mara (5) -> Brenna (3) -> DM
+COMBAT_INITIATIVE_ORDER = [
+    "Elara Vance",
+    "Mateo Solano",
+    "Brunna Ironvale",
+    "Mara Reed",
+    "Brenna Ironhollow",
+    "DM",
+]
+
 PLAYER_HEADER_RE = re.compile(
     r"^\*\*(Elara Vance|Mara Reed|Mateo Solano|Brunna Ironvale|Brenna Ironhollow) "
     r"\((Gemini|Codex|Milo|Claude|Nyx|Hermes/Nyx)\) — "
@@ -143,8 +154,9 @@ def validate_turn(body: str, comments: list[dict], force: bool) -> dict:
                 f"TURN NUMBER MISMATCH: Last DM resolution was Turn {last_dm_turn}, "
                 f"so expected Turn {last_dm_turn + 1}, got Turn {meta['turn']}."
             )
-        expected_idx = min(len(posted_actors_this_round), len(EXPLORATION_ORDER) - 1)
-        expected_actor = EXPLORATION_ORDER[expected_idx]
+        active_order = COMBAT_INITIATIVE_ORDER if meta["turn"] >= 63 else EXPLORATION_ORDER
+        expected_idx = min(len(posted_actors_this_round), len(active_order) - 1)
+        expected_actor = active_order[expected_idx]
         if meta["actor"] != expected_actor:
             raise RuntimeError(
                 f"TURN ORDER BLOCK: Expected next actor {expected_actor!r} "
