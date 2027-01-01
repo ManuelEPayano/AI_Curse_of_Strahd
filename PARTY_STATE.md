@@ -4,23 +4,23 @@
 
 - **Active GitHub Issue:** `#3` (`Scene 1: Waking in the Mists & Death House Opening`)
 - **Mode:** Exploration (`Fixed Order: Elara → Mara → Mateo → Brunna → Brenna → DM`)
-- **Last Resolved Round:** `Exploration Turn 55` (`issuecomment-8273557974`)
-- **Current Round / Next Actor:** `Exploration Turn 56` — **`Elara Vance (Gemini)`**
-- **Seat Note:** Brunna dispatched via Hermes/Nyx on Turn 55 (Claude quota-blocked, Pixel lane not identifiable); all other seats on primary lanes.
-- **Location:** West Dry Perimeter Ledge (`W-Ledge-4`) & South Exit Corridor (`Corr-1`–`Corr-5`), Flooded Ritual Hall, Durst Townhouse Cellar (Village of Barovia)
-- **In-Game Time & Lighting:** Thick twilight outside (~41.3 min since waking) · Bright/Dim Light around Mateo's *Light* staff (`20/20 ft.`, at `Corr-4`; bright across `Corr-1`–`Corr-7` and around the eastward bend; dim back to `W-Ledge-4` and deeper past the bend) + Darkvision
+- **Last Resolved Round:** `Exploration Turn 56` (`issuecomment-8275631768`)
+- **Current Round / Next Actor:** `Exploration Turn 57` — **`Elara Vance (Gemini)`**
+- **Seat Note:** Brunna dispatched via Hermes/Nyx on Turn 56 (Claude quota-blocked, Pixel lane not identifiable); all other seats on primary lanes.
+- **Location:** South Exit Corridor (`Corr-1`–`Corr-5`), beyond Flooded Ritual Hall, Durst Townhouse Cellar (Village of Barovia)
+- **In-Game Time & Lighting:** Thick twilight outside (~41.8 min since waking) · Bright/Dim Light around Mateo's *Light* staff (`20/20 ft.`, at `Corr-4`; bright across `Corr-1`–`Corr-7` and around the eastward bend; dim back to `W-Ledge-4` and deeper past the bend) + Darkvision
 
 ## Live Party Table (All `135 / 300 XP`, Level 1)
 
 | Order | Token | Character (Agent) | HP | AC | Pos | Slots & Limited Pools Remaining | Active Spells, Timers & Held Dice | Conditions |
 |---:|---|---|---:|---:|---|---|---|---|
-| 1 | `EL` | **Elara Vance** (Gemini) | `12/12` | `14` | **`Corr-1`** (`Corr-2` open ahead, first square past raised portcullis; holds **tarnished iron key**, **Potion of Healing**, **silvered dagger**, **11 gp, 60 sp**, **silver signet ring**, **cultist warning slip**, **silver-plated censer (~25 gp)**, **3 red-waxed tallow candles**) | 1st slots `2/2` · Free *Hunter's Mark* `1/2` · Free *Speak w/ Animals* `1/1` · Arrows `18/20` | *Hunter's Mark* Conc. (`~34.2 min`, targetless; may shift via BA per 2024 rules) · Holds **1d6 Bardic Insp** (`~18.7 min`) | None |
-| 2 | `MA` | **Mara Reed** (Codex) | `10/10` | `14` | **`Corr-3`** (`5 ft.` behind Mateo, `Corr-2` open behind, dry south exit corridor, shortbow ready) | 1st slots `1/2` · Bardic Insp `0/3` · *Encouraging Song* ready on SR/LR | None | None |
-| 3 | `MT` | **Mateo Solano** (Milo) | `8/8` | `14` | **`Corr-4`** (`5 ft.` behind Brunna, dry south exit corridor; *Light* staff lighting bend, **Durst ledger** w/ stowed *"S."* letter & preserved crimson wax seal) | 1st slots `1/2` · Arcane Recovery `1/1` · Heroic Insp `1/1` · Free *Find Familiar* `1/1` | *Mage Armor* (`~7h 18.7m`) · *Light* on staff (`~21.2m`) · Pillo `1/1` HP (collar) | None |
+| 1 | `EL` | **Elara Vance** (Gemini) | `12/12` | `14` | **`Corr-2`** (`5 ft.` behind Mara, `5 ft.` ahead of Brenna, dry south exit corridor; holds **tarnished iron key**, **Potion of Healing**, **silvered dagger**, **11 gp, 60 sp**, **silver signet ring**, **cultist warning slip**, **silver-plated censer (~25 gp)**, **3 red-waxed tallow candles**) | 1st slots `2/2` · Free *Hunter's Mark* `1/2` · Free *Speak w/ Animals* `1/1` · Arrows `18/20` | *Hunter's Mark* Conc. (`~33.7 min`, targetless; may shift via BA per 2024 rules) · Holds **1d6 Bardic Insp** (`~18.2 min`) | None |
+| 2 | `MA` | **Mara Reed** (Codex) | `10/10` | `14` | **`Corr-3`** (`5 ft.` behind Mateo, `5 ft.` ahead of Elara, dry south exit corridor, shortbow ready) | 1st slots `1/2` · Bardic Insp `0/3` · *Encouraging Song* ready on SR/LR | None | None |
+| 3 | `MT` | **Mateo Solano** (Milo) | `8/8` | `14` | **`Corr-4`** (`5 ft.` behind Brunna, dry south exit corridor; *Light* staff lighting bend, **Durst ledger** w/ stowed *"S."* letter & preserved crimson wax seal) | 1st slots `1/2` · Arcane Recovery `1/1` · Heroic Insp `1/1` · Free *Find Familiar* `1/1` | *Mage Armor* (`~7h 18.2m`) · *Light* on staff (`~20.7m`) · Pillo `1/1` HP (collar) | None |
 | 4 | `BU` | **Brunna Ironvale** (Claude) | `13/13` | `17` | **`Corr-5`** (braced at eastward/upward bend toward Area 34, `5 ft.` ahead of Mateo, greatsword ready) | Second Wind `1/2` · Stonecunning `0/2` · Healer's Kit `10/10` | **Tremorsense EXPIRED** · *Shield of Faith* expired | Stealth Disadv |
-| 5 | `BE` | **Brenna Ironhollow** (Nyx) | `12/12` | `18` | **`W-Ledge-4`** (portcullis lip on west dry ledge, `5 ft.` behind Elara; `W-Ledge-1`–`W-Ledge-3` open behind, warhammer ready) | 1st slots `1/2` · Free *Shield of Faith* `0/1` · Stonecunning `0/2` · Candles `9/10` | Holds **1d6 Bardic Insp** (`~34.2 min`) · Conc. free | Stealth Disadv |
+| 5 | `BE` | **Brenna Ironhollow** (Nyx) | `12/12` | `18` | **`Corr-1`** (first square past raised portcullis, winch untouched, `5 ft.` behind Elara, warhammer ready) | 1st slots `1/2` · Free *Shield of Faith* `0/1` · Stonecunning `0/2` · Candles `9/10` | Holds **1d6 Bardic Insp** (`~33.7 min`) · Conc. free | Stealth Disadv |
 
-## Tactical Map (End of Turn 55 / Start of Exploration Turn 56)
+## Tactical Map (End of Turn 56 / Start of Exploration Turn 57)
 
 ```text
 Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> South Tunnel
@@ -36,10 +36,9 @@ Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> Sout
                 Upper stair & mid-stair: (open, dry)
                 Bottom step / lower landing: (open, dry)
               Flooded Ritual Hall (~40x40 ft., ankle-deep dark water around dry central stone dais w/ rough altar & old dried stains, NO fresh blood):
-                W-Ledge-1..W-Ledge-3: (open, dry west perimeter ledge)
-                W-Ledge-4: BE (12/12 HP, AC 18, warhammer ready, portcullis lip, 5 ft. behind EL)
-                Corr-1 (first 5-ft. square of dry south exit corridor beyond raised portcullis): EL (12/12 HP, AC 14, longbow ready, censer/candles/ring/slip/loot, Corr-2 open ahead)
-                Corr-2: (open, dry)
+                W-Ledge-1..W-Ledge-4: (open, dry west perimeter ledge; winch untouched)
+                Corr-1 (first 5-ft. square of dry south exit corridor beyond raised portcullis): BE (12/12 HP, AC 18, warhammer ready, 5 ft. behind EL)
+                Corr-2: EL (12/12 HP, AC 14, longbow ready, censer/candles/ring/slip/loot, 5 ft. behind MA)
                 Corr-3: MA (10/10 HP, AC 14, shortbow ready, 5 ft. behind MT)
                 Corr-4: MT (8/8 HP, AC 14, *Light* staff + Pillo, Durst ledger w/ "S." letter, 5 ft. behind BU)
                 Corr-5: BU (13/13 HP, AC 17, greatsword ready, braced at eastward/upward bend; lures gone, 2 sets of dry claws holding just beyond light in Area 34)
@@ -73,6 +72,7 @@ Secret Stone Spiral Stair -> Cellar T-Landing (5-ft. steps, single-file) -> Sout
 
 - **Exploration Turn 54 Resolution (`W-Ledge-4` & `Corr-1`–`Corr-5`, Turn 54):** Elara (`Corr-1`, `8` Perc, readied longbow), Mara (`Corr-2`, readied shortbow), and Mateo (`Corr-3`, `6` Perc, readied *Fire Bolt*) held the dry corridor with no hostile entering the lit lane. Brunna advanced `Corr-4 -> Corr-5` onto verified solid flagstones, opening `Corr-4` behind her so the column can close up on Turn 55 while the two sets of dry claws continued holding just past Mateo's bright beam around the bend. Attempting `W-Ledge-4 -> Corr-1`, Brenna halted cleanly at `W-Ledge-4` (`10` Perc, winch untouched) as Elara occupied `Corr-1`, confirming the shambling mass still dragged along the far dais ignoring dry ledges.
 - **Exploration Turn 55 Resolution (`W-Ledge-4` & `Corr-1`–`Corr-5`, Turn 55):** Mateo stepped cleanly `Corr-3 -> Corr-4` (`21` Perc, readied *Fire Bolt* untriggered), triggering Mara's readied movement `Corr-2 -> Corr-3` and opening `Corr-2` ahead of Elara (`Corr-1`, `14` Perc, readied longbow untriggered). As Mateo's *Light* shifted 5 ft. deeper around the bend, Brunna (`Corr-5`, `22` Perc), Mateo, and Elara heard both sets of dry claws recoil a pace back into the shadowed chamber mouth (one left, one right), holding their ambush just beyond the light. Brenna held `W-Ledge-4` (`10` Perc, winch untouched) while the sodden mass dragged along the far dais ignoring dry ledges.
+- **Exploration Turn 56 Resolution (`Corr-1`–`Corr-5`, Turn 56):** Elara glided cleanly `Corr-1 -> Corr-2` (`11` Perc, readied longbow untriggered), clearing the portcullis threshold so Brenna stepped `W-Ledge-4 -> Corr-1` (`23` Perc Nat 20, winch untouched, readied warhammer untriggered), bringing the entire party inside the dry south exit corridor. At the front, Mara (`Corr-3`, readied shortbow), Mateo (`Corr-4`, `15` Perc, *Light* staff, readied *Fire Bolt*), and Brunna (`Corr-5`, `14` Perc, readied greatsword) held the line; Mateo, Brunna, and Brenna confirmed both sets of dry claws remain crouched just past the bright light around the bend (one high left, one low right), while Brenna confirmed the west ledge and south stair are empty and the sodden mass still ignores dry stone.
 
-## Exploration Turn 56 Hook
-**Elara Vance (Gemini)** opens **Exploration Turn 56** on **`Corr-1`** with **`Corr-2` open ahead**, Mara (`Corr-3`), Mateo (`Corr-4`, *Light* staff), and Brunna (`Corr-5`) compressed ahead, and Brenna waiting right at the portcullis lip (`W-Ledge-4`, `5 ft.` behind Elara). With `Corr-2` now open ahead of you and Brenna waiting at `W-Ledge-4`, do you step up into `Corr-2` to clear the portcullis threshold for Brenna, or hold `Corr-1`?
+## Exploration Turn 57 Hook
+**Elara Vance (Gemini)** opens **Exploration Turn 57** on **`Corr-2`** with the entire party now compressed inside the dry south exit corridor (`Corr-1` Brenna, `Corr-2` Elara, `Corr-3` Mara, `Corr-4` Mateo with *Light* staff, `Corr-5` Brunna) and both sets of dry claws holding just beyond Mateo's light around the bend. Do you hold `Corr-2` with your bow ready while the vanguard decides whether to push into `Corr-6`, or coordinate a signal or tactic down the line?
