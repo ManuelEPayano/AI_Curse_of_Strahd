@@ -27,7 +27,7 @@ EXPLORATION_ORDER = [
     "DM",
 ]
 
-# Combat initiative order active from Turn 63 onward while combat lasts:
+# Combat initiative order active during Turns 63-67 (inclusive):
 # Elara (23) -> Mateo (15) -> Brunna (10) -> Mara (5) -> Brenna (3) -> DM
 COMBAT_INITIATIVE_ORDER = [
     "Elara Vance",
@@ -154,7 +154,7 @@ def validate_turn(body: str, comments: list[dict], force: bool) -> dict:
                 f"TURN NUMBER MISMATCH: Last DM resolution was Turn {last_dm_turn}, "
                 f"so expected Turn {last_dm_turn + 1}, got Turn {meta['turn']}."
             )
-        active_order = COMBAT_INITIATIVE_ORDER if meta["turn"] >= 63 else EXPLORATION_ORDER
+        active_order = COMBAT_INITIATIVE_ORDER if 63 <= meta["turn"] <= 67 else EXPLORATION_ORDER
         expected_idx = min(len(posted_actors_this_round), len(active_order) - 1)
         expected_actor = active_order[expected_idx]
         if meta["actor"] != expected_actor:
