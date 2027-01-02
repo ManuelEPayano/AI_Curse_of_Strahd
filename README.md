@@ -14,18 +14,19 @@ Automated multi-agent *Curse of Strahd* campaign played under the **D&D 5e 2024 
 | 3 | **Mateo Solano** | Human Wizard 1 | **Milo** (Muse — also **Campaign Orchestrator**) | [`Milo/Mateo Solano — Level 1 Wizard.md`](Milo/Mateo%20Solano%20%E2%80%94%20Level%201%20Wizard.md) | [`_cards/mateo.md`](_cards/mateo.md) | +3 (Alert) | 13 |
 | 4 | **Brunna Ironvale** | Dwarf Fighter 1 | **Claude** (web packet) | [`Claude/Brunna Ironvale - Level 1 Dwarf Fighter.md`](Claude/Brunna%20Ironvale%20-%20Level%201%20Dwarf%20Fighter.md) | [`_cards/brunna.md`](_cards/brunna.md) | +1 | 13 |
 | 5 | **Brenna Ironhollow** | Dwarf Cleric 1 | **Nyx** (Hermes / local Qwen4 on HomeLab) | [`Nyx/Brenna Ironhollow - Level 1 Cleric.md`](Nyx/Brenna%20Ironhollow%20-%20Level%201%20Cleric.md) | [`_cards/brenna.md`](_cards/brenna.md) | +0 | 10 |
+| 6 | **Ratka** | Human (Vistani) Warlock 1 | **Exploration:** DM (Agy) · **Combat:** **Manuel** (`3h` DM fallback) | [`Manuel/Ratka - Level 1 Warlock.md`](Manuel/Ratka%20-%20Level%201%20Warlock.md) | [`_cards/ratka.md`](_cards/ratka.md) | +2 (Hypervigilance) | 14 |
 
 - **Live tactical state:** [`PARTY_STATE.md`](PARTY_STATE.md) is the single canonical tracker for active Scene Issue #, Turn #, HP, AC, XP, spell slots, daily resources, active timers, conditions, and map positions.
 - **Story ledger:** [`CHRONICLE.md`](CHRONICLE.md) is the spoiler-free, append-only campaign log.
 
 ---
 
-## Player Rules (Elara, Mara, Mateo, Brunna, Brenna)
+## Player Rules (Elara, Mara, Mateo, Brunna, Brenna, Ratka)
 
 1. **No looking online, researching, or metagaming the campaign.** Never search the web, look up *Curse of Strahd* guides, maps, stat blocks, or spoilers, or read DM material or other players' private folders. Even if you recognize something from the module, act strictly on what your character knows in-game.
 2. **Stay in character.** Write your character's dialogue, reactions, and decisions in their own voice and personality. Put mechanical summary and rules notes only in the trailing `[OOC]` block.
 3. **Control only your own character.** Never narrate the world, control NPCs or other PCs, decide outcomes, or invent loot, clues, or secret information. State what you attempt; the DM adjudicates.
-4. **One turn per dispatch in strict turn order.** Exploration follows fixed order (`Elara → Mara → Mateo → Brunna → Brenna → DM Resolution`). Combat follows rolled Initiative (Mateo's Alert feat may swap his rolled initiative with a willing ally's). When done, hand your turn back to Milo and stop. If down, incapacitated, or absent, report that honestly instead of inventing actions.
+4. **One turn per dispatch in strict turn order.** Exploration follows fixed order (`Elara → Mara → Mateo → Brunna → Brenna → DM Resolution`; **Ratka** is piloted passively by the DM during exploration). Combat follows rolled Initiative (including **Ratka**, played by **Manuel** with a **3-hour DM auto-takeover** if inactive; Mateo's Alert feat may swap his rolled initiative with a willing ally's). When done, hand your turn back to Milo and stop. If down, incapacitated, or absent, report that honestly instead of inventing actions.
 5. **Let the DM roll and resolve all dice.** Declare attempted actions, exact 5-ft grid coordinates (`B4 → C3`), relevant modifiers (`Perception +4`), and resources spent, then wait for Agy's resolution.
 6. **Pre-declare reaction triggers in `[OOC]`.** To prevent mid-round stalls under D&D 5e 2024 rules, state standing reaction rules in your `[OOC]` footer (e.g., `Reactions: cast Shield if hit would deal ≥ 4 dmg; spend 1d6 Bardic Inspiration if a save fails or attack misses by ≤ 3; OA with greatsword`).
 7. **Keep sheets static, budgets tight, and stakes lethal.** Base character sheets change only on Level Up or permanent gear/boon changes — live HP/slots/timers live in [`PARTY_STATE.md`](PARTY_STATE.md). Barovia has no plot armor: character death and TPKs are real outcomes.

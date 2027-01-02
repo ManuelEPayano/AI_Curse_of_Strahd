@@ -19,9 +19,10 @@
 | 3 | `MT` | **Mateo Solano** (Milo) | `8/8` | `14` | **`A34-1`** (`5 ft.` past `Corr-7` inside `Area 34` threshold, `A34-2` open ahead, staff dark, **Durst ledger** w/ stowed *"S."* letter & preserved crimson wax seal; reserved 1x chest potion + yellow spellbook still at `A34-5`) | 1st slots `1/2` · Arcane Recovery `1/1` · Heroic Insp `1/1` · Free *Find Familiar* `1/1` | *Mage Armor* (`~7h 14.2m`) · *Light* on stone chip (`~57.0m`, grounded at `Corr-7`) · Pillo `1/1` HP (collar) | None |
 | 4 | `BU` | **Brunna Ironvale** (Claude) | `13/13` | `17` | **`A34-4`** (`20 ft.` past `Corr-7` inside `Area 34`, adjacent to four-poster bed, crouching beside Ratka over Gustav's corpse) | Second Wind `1/2` · Stonecunning `0/2` · Healer's Kit `9/10` | **Tremorsense EXPIRED** · *Shield of Faith* expired | Stealth Disadv |
 | 5 | `BE` | **Brenna Ironhollow** (Nyx) | `12/12` | `18` | **`A34-3`** (`15 ft.` past `Corr-7` inside `Area 34`, `5 ft.` behind Brunna, shield & warhammer ready; winch untouched behind) | 1st slots `1/2` · Free *Shield of Faith* `0/1` · Stonecunning `0/2` · Candles `9/10` | Holds **1d6 Bardic Insp** (`~29.7 min`) · Conc. free | Stealth Disadv |
-| 6 | `RK` | **Ratka** (Vistani Warlock 1 / DM [Agy] / Manuel [Combat 3h fallback]) | `7/13` | `14` | **`Area 34`** (behind rotting four-poster bed, wearing attuned *Cloak of Protection*, dual familiars Rose & Thorn at side) | Pact slot `1/1` · Lucky `2/LR` · Helpful Friend `2/LR` · Steel Yourself `1/LR` | *Armor of Agathys* available · Dual skeletons Rose & Thorn (`15/15 HP` each) | Bloodied, bandaged (Healer's Kit used) |
+| 6 | `RK` | **Ratka** (Exploration: DM · Combat: Manuel [`3h` fallback]) | `7/13` | `14` (`19` w/ *Shield*) | **`Area 34`** (behind rotting four-poster bed, `~20–25 ft.` past `Corr-7`; wearing attuned *Cloak of Protection*) | Pact Slot `1/1` · Lucky `2/2` · Helpful Friend `2/2` · Survivor `1/1` · MI *Shield* `1/1` · *Find Familiar* free `1/1` | **Rose & Thorn** (`15/15` HP each, AC `14`, Small 2024 Skeletons) · Bleeding staunched (Healer's Kit) | Bloodied, Bandaged |
 
-## Slain Hostiles (Area 34)
+## Slain Hostiles & Area 34 Status
+- **Ratka:** **Joined the party** as a **Level 1 Human (Vistani) Warlock** (see row 6 above; formerly `7/28` NPC HP → synced to `13` max HP PC, `7/13` bloodied/bandaged, pending Turn 72 healing potion).
 - **Elisabeth Durst (Ghast, hostile):** `0/36` HP — **DEAD** (slain Turn 65 by Elara's longbow + Mateo's *Fire Bolt*).
 - **Gustav Durst (Ghast, hostile):** `0/36` HP — **DEAD** (slain Turn 67 by Brunna's greatsword).
 

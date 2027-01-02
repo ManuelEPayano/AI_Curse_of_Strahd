@@ -27,6 +27,7 @@ PLAYERS = {
     "mateo": ("Mateo Solano", "Milo", "Brunna Ironvale (Claude)"),
     "brunna": ("Brunna Ironvale", "Claude", "Brenna Ironhollow (Nyx)"),
     "brenna": ("Brenna Ironhollow", "Nyx", "DM (Agy) resolution"),
+    "ratka": ("Ratka", "Manuel", "next initiative actor"),
 }
 
 

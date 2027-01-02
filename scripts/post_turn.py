@@ -39,8 +39,8 @@ COMBAT_INITIATIVE_ORDER = [
 ]
 
 PLAYER_HEADER_RE = re.compile(
-    r"^\*\*(Elara Vance|Mara Reed|Mateo Solano|Brunna Ironvale|Brenna Ironhollow) "
-    r"\((Gemini|Codex|Milo|Claude|Nyx|Hermes/Nyx)\) — "
+    r"^\*\*(Elara Vance|Mara Reed|Mateo Solano|Brunna Ironvale|Brenna Ironhollow|Ratka) "
+    r"\((Gemini|Codex|Milo|Claude|Nyx|Hermes/Nyx|Manuel|DM/Agy)\) — "
     r"(Turn (\d+)|Combat Round (\d+) \(Initiative (-?\d+)\))\*\*$"
 )
 DM_HEADER_RE = re.compile(
