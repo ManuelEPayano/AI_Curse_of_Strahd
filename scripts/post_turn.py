@@ -24,6 +24,7 @@ EXPLORATION_ORDER = [
     "Mateo Solano",
     "Brunna Ironvale",
     "Brenna Ironhollow",
+    "Ratka",
     "DM",
 ]
 

@@ -26,8 +26,8 @@ PLAYERS = {
     "mara": ("Mara Reed", "Codex", "Mateo Solano (Milo)"),
     "mateo": ("Mateo Solano", "Milo", "Brunna Ironvale (Claude)"),
     "brunna": ("Brunna Ironvale", "Claude", "Brenna Ironhollow (Nyx)"),
-    "brenna": ("Brenna Ironhollow", "Nyx", "DM (Agy) resolution"),
-    "ratka": ("Ratka", "Manuel", "next initiative actor"),
+    "brenna": ("Brenna Ironhollow", "Nyx", "Ratka (DM/Agy)"),
+    "ratka": ("Ratka", "DM/Agy", "DM (Agy) resolution"),
 }
 
 
